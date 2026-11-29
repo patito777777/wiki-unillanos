@@ -1,0 +1,29 @@
+---
+---
+@import "minima";
+
+.infobox {
+  float: right;
+  width: 300px;
+  margin: 0 0 1rem 1.5rem;
+  border: 1px solid #c8ccd1;
+  background: #f8f9fa;
+  font-size: 0.9rem;
+}
+.infobox-title {
+  background: #cfe3ff;
+  color: #1a1a1a;
+  text-align: center;
+  font-weight: bold;
+  padding: 0.5rem;
+}
+.infobox figure { margin: 0; padding: 0.5rem 0; }
+.infobox img { display: block; max-width: 100%; margin: 0 auto; }
+.infobox figcaption { font-size: 0.75rem; text-align: center; color: #555; }
+.infobox table { width: 100%; border-collapse: collapse; margin: 0; }
+.infobox th, .infobox td { padding: 0.35rem 0.5rem; vertical-align: top; text-align: left; border-top: 1px solid #e1e4e8; }
+.infobox th { width: 35%; font-weight: 600; }
+
+@media (max-width: 600px) {
+  .infobox { float: none; width: 100%; margin: 0 0 1rem 0; }
+}

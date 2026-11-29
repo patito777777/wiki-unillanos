@@ -1,0 +1,17 @@
+<aside class="infobox">
+  <div class="infobox-title">{{ include.nombre }}</div>
+  {% if include.foto %}
+  <figure>
+    <img src="{{ include.foto }}" alt="{{ include.nombre }}">
+    {% if include.foto_fuente %}<figcaption>Foto: <a href="{{ include.foto_fuente }}">fuente</a></figcaption>{% endif %}
+  </figure>
+  {% endif %}
+  <table>
+    {% if include.facultad %}<tr><th>Facultad</th><td>{{ include.facultad }}</td></tr>{% endif %}
+    {% if include.programa %}<tr><th>Programa</th><td>{{ include.programa }}</td></tr>{% endif %}
+    {% if include.vinculacion %}<tr><th>Vinculación</th><td>{{ include.vinculacion }}</td></tr>{% endif %}
+    {% if include.formacion %}<tr><th>Formación</th><td>{{ include.formacion }}</td></tr>{% endif %}
+    {% if include.cursos %}<tr><th>Cursos {{ include.semestre }}</th><td>{{ include.cursos }}</td></tr>{% endif %}
+    {% if include.correo %}<tr><th>Correo</th><td><a href="mailto:{{ include.correo }}">{{ include.correo }}</a></td></tr>{% endif %}
+  </table>
+</aside>

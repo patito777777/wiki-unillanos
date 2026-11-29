@@ -7,6 +7,11 @@ baseurl: /wiki-unillanos
 plugins:
   - jekyll-sitemap
 
+# Menú superior fijo (así "Profesores" no aparece solo en el menú)
+header_pages:
+  - index.md
+  - rutas.md
+
 # Todo lo que esté en profesores/ no se indexa ni entra al sitemap
 defaults:
   - scope:

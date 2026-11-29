@@ -6,3 +6,11 @@ url: https://patito777777.github.io
 baseurl: /wiki-unillanos
 plugins:
   - jekyll-sitemap
+
+# Todo lo que esté en profesores/ no se indexa ni entra al sitemap
+defaults:
+  - scope:
+      path: "profesores"
+    values:
+      noindex: true
+      sitemap: false

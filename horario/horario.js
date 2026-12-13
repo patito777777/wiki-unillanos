@@ -46,6 +46,45 @@ class HorarioArmado {
 
 // ---------- Utilidades ----------
 const hhmm = m => String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0');
+
+// Restaura en memoria los valores predeterminados omitidos del JSON compacto.
+function completarBloque(bloque, tipo) {
+  bloque.inicio ??= hhmm(bloque.horaInicio);
+  bloque.fin ??= hhmm(bloque.horaFin);
+  bloque.tipo ??= tipo;
+  bloque.salonSiau ??= tipo === 'LABORATORIO' ? '-' : '';
+  bloque.idLugarReal ??= '';
+  bloque.salonVariable ??= false;
+  bloque.confirmado ??= false;
+  bloque.fechaConfirmacion ??= '';
+}
+
+function completarDatos(datos) {
+  for (const lugar of datos.lugares) lugar.edificio ??= '';
+
+  for (const materia of datos.materias) {
+    materia.notas ??= '';
+    materia.prerrequisitos ??= [];
+
+    for (const grupo of materia.grupos) {
+      grupo.estado ??= 'abierto';
+      grupo.notas ??= '';
+
+      for (const bloque of grupo.bloquesTeoria) {
+        completarBloque(bloque, 'TEORIA');
+      }
+
+      for (const subgrupo of grupo.subgrupos) {
+        subgrupo.existeEnPractica ??= true;
+        subgrupo.notas ??= '';
+
+        for (const bloque of subgrupo.bloques) {
+          completarBloque(bloque, 'LABORATORIO');
+        }
+      }
+    }
+  }
+}
 const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
 const INI = 6 * 60, FIN = 20 * 60, PX_H = 44;
 
@@ -207,6 +246,7 @@ function dibujarResumen() {
 
 // ---------- Carga automática desde materias.json ----------
 fetch('materias.json').then(r => r.json()).then(d => {
+  completarDatos(d);
   DATOS = d; LUGARES = Object.fromEntries(d.lugares.map(l => [l.id, l.nombre]));
   document.getElementById('meta').textContent = d.programa + ' · ' + d.periodo + ' · actualizado ' + d.ultimaActualizacion;
   document.getElementById('aviso').textContent = d.aviso;

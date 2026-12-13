@@ -52,6 +52,24 @@ const INI = 6 * 60, FIN = 20 * 60, PX_H = 44;
 let DATOS = null, LUGARES = {}, ELEGIDAS = new Map();   // codigo -> {grupo, sub}
 const horario = new HorarioArmado();
 
+// ¿'codigo' depende (directa o indirectamente) de 'objetivo'?
+function dependeDe(codigo, objetivo, visto = new Set()) {
+  if (visto.has(codigo)) return false; visto.add(codigo);
+  const m = DATOS.materias.find(x => x.codigo === codigo);
+  if (!m) return false;
+  return (m.prerrequisitos || []).some(p => p === objetivo || dependeDe(p, objetivo, visto));
+}
+// Si no se puede marcar 'codigo' junto a lo ya elegido, devuelve el motivo; si sí se puede, ''
+function motivoBloqueo(codigo) {
+  for (const otra of ELEGIDAS.keys()) {
+    if (otra === codigo) continue;
+    const nom = DATOS.materias.find(x => x.codigo === otra).nombre;
+    if (dependeDe(codigo, otra)) return 'Requiere ' + nom + ' (no se pueden a la vez)';
+    if (dependeDe(otra, codigo)) return 'Es prerrequisito de ' + nom + ' (no se pueden a la vez)';
+  }
+  return '';
+}
+
 function subgruposValidos(g) { return g.subgrupos.filter(s => s.existeEnPractica); }
 
 function elegir(codigo, on) {
@@ -91,9 +109,12 @@ function dibujarLista() {
       const caja = el('div', 'materia');
       const lab = el('label', 'titulo');
       const cb = el('input'); cb.type = 'checkbox'; cb.checked = ELEGIDAS.has(m.codigo);
+      const bloqueo = cb.checked ? '' : motivoBloqueo(m.codigo);
+      if (bloqueo) { cb.disabled = true; caja.classList.add('bloqueada'); }
       cb.addEventListener('change', () => elegir(m.codigo, cb.checked));
       lab.append(cb, document.createTextNode(' ' + m.nombre));
       caja.appendChild(lab);
+      if (bloqueo) caja.appendChild(el('div', 'nota', '🔒 ' + bloqueo));
       const sel = ELEGIDAS.get(m.codigo);
       if (sel) {
         const fila = el('div', 'selectores');
@@ -191,7 +212,7 @@ fetch('materias.json').then(r => r.json()).then(d => {
   document.getElementById('aviso').textContent = d.aviso;
   try {
     const g = JSON.parse(localStorage.getItem('horario_unillanos') || '[]');
-    for (const [c, s] of g) { const m = d.materias.find(x => x.codigo === c); if (m && m.grupos.some(x => x.numero === s.grupo)) ELEGIDAS.set(c, s); }
+    for (const [c, s] of g) { const m = d.materias.find(x => x.codigo === c); if (m && m.grupos.some(x => x.numero === s.grupo) && !motivoBloqueo(c)) ELEGIDAS.set(c, s); }
   } catch (e) {}
   refrescar();
 }).catch(e => { document.getElementById('aviso').textContent = 'No se pudo cargar materias.json: ' + e; });

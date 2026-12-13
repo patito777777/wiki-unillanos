@@ -1,0 +1,3984 @@
+{
+ "programa": "Ingeniería de Sistemas",
+ "periodo": "2026-2",
+ "ultimaActualizacion": "2026-12-13",
+ "aviso": "Horario ilustrativo hecho por estudiantes. No es el SIAU. Los datos de salas son aportados por estudiantes y pueden cambiar.",
+ "lugares": [
+  {
+   "id": "sala_a",
+   "nombre": "Sala A",
+   "edificio": ""
+  },
+  {
+   "id": "sala_b",
+   "nombre": "Sala B",
+   "edificio": ""
+  },
+  {
+   "id": "sala_d",
+   "nombre": "Sala D",
+   "edificio": ""
+  },
+  {
+   "id": "sala_e",
+   "nombre": "Sala E",
+   "edificio": ""
+  },
+  {
+   "id": "sala_gc1",
+   "nombre": "Sala GC1",
+   "edificio": ""
+  },
+  {
+   "id": "sala_gc2",
+   "nombre": "Sala GC2",
+   "edificio": ""
+  },
+  {
+   "id": "sala_mca",
+   "nombre": "Sala MCA",
+   "edificio": ""
+  },
+  {
+   "id": "sala_redes",
+   "nombre": "Sala de Redes",
+   "edificio": ""
+  },
+  {
+   "id": "audiovisuales_2",
+   "nombre": "Sala de Audiovisuales 2",
+   "edificio": ""
+  },
+  {
+   "id": "lab_fisica",
+   "nombre": "Laboratorio de física (sala variable)",
+   "edificio": ""
+  },
+  {
+   "id": "lab_electronica",
+   "nombre": "Laboratorio de electrónica (sala por confirmar)",
+   "edificio": ""
+  }
+ ],
+ "materias": [
+  {
+   "codigo": "603101",
+   "nombre": "Algoritmia y Programación",
+   "semestre": 1,
+   "tipo": "obligatoria",
+   "notas": "Repitentes: tomar G.2 (G.1 y G.3 reservados a estudiantes nuevos). Informe de estudiante, sin confirmar con la universidad.",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "reservado_nuevos",
+     "notas": "Puede no aparecer al inscribir: según estudiantes, el semestre 1 se reserva para nuevos. Sin confirmar.",
+     "bloquesTeoria": [
+      {
+       "dia": "LUNES",
+       "horaInicio": 360,
+       "horaFin": 480,
+       "inicio": "06:00",
+       "fin": "08:00",
+       "tipo": "TEORIA",
+       "salonSiau": "B18-3",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "MARTES",
+       "horaInicio": 360,
+       "horaFin": 480,
+       "inicio": "06:00",
+       "fin": "08:00",
+       "tipo": "TEORIA",
+       "salonSiau": "B18-3",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "JUEVES",
+         "horaInicio": 360,
+         "horaFin": 480,
+         "inicio": "06:00",
+         "fin": "08:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_d",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "VIERNES",
+         "horaInicio": 360,
+         "horaFin": 480,
+         "inicio": "06:00",
+         "fin": "08:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_d",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 3,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "MIERCOLES",
+         "horaInicio": 360,
+         "horaFin": 480,
+         "inicio": "06:00",
+         "fin": "08:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_d",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 2,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "LUNES",
+       "horaInicio": 360,
+       "horaFin": 480,
+       "inicio": "06:00",
+       "fin": "08:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-303",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "MARTES",
+       "horaInicio": 360,
+       "horaFin": 480,
+       "inicio": "06:00",
+       "fin": "08:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-303",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "JUEVES",
+         "horaInicio": 360,
+         "horaFin": 480,
+         "inicio": "06:00",
+         "fin": "08:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_mca",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 3,
+     "estado": "reservado_nuevos",
+     "notas": "Puede no aparecer al inscribir: según estudiantes, el semestre 1 se reserva para nuevos. Sin confirmar.",
+     "bloquesTeoria": [
+      {
+       "dia": "LUNES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-304",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "MARTES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-304",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "MIERCOLES",
+         "horaInicio": 780,
+         "horaFin": 900,
+         "inicio": "13:00",
+         "fin": "15:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_gc1",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "JUEVES",
+         "horaInicio": 720,
+         "horaFin": 840,
+         "inicio": "12:00",
+         "fin": "14:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_gc1",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 3,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "VIERNES",
+         "horaInicio": 720,
+         "horaFin": 840,
+         "inicio": "12:00",
+         "fin": "14:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_gc1",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "603102",
+   "nombre": "Introducción a la Ingeniería de Sistemas",
+   "semestre": 1,
+   "tipo": "obligatoria",
+   "notas": "Quien la pierde queda a la espera de matrícula automática en G.3 Lab.3 (caso de un conocido). Sin confirmar.",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "reservado_nuevos",
+     "notas": "Puede no aparecer al inscribir: según estudiantes, el semestre 1 se reserva para nuevos. Sin confirmar.",
+     "bloquesTeoria": [
+      {
+       "dia": "MARTES",
+       "horaInicio": 600,
+       "horaFin": 720,
+       "inicio": "10:00",
+       "fin": "12:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-301",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "VIERNES",
+       "horaInicio": 480,
+       "horaFin": 600,
+       "inicio": "08:00",
+       "fin": "10:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-301",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "VIERNES",
+         "horaInicio": 600,
+         "horaFin": 720,
+         "inicio": "10:00",
+         "fin": "12:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_d",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "LUNES",
+         "horaInicio": 600,
+         "horaFin": 720,
+         "inicio": "10:00",
+         "fin": "12:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_gc2",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 3,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "MARTES",
+         "horaInicio": 480,
+         "horaFin": 600,
+         "inicio": "08:00",
+         "fin": "10:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_gc2",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 3,
+     "estado": "asignacion_automatica",
+     "notas": "Según un conocido, a quien pierde la materia lo matriculan automáticamente en G.3 Lab.3. Sin confirmar.",
+     "bloquesTeoria": [
+      {
+       "dia": "LUNES",
+       "horaInicio": 960,
+       "horaFin": 1080,
+       "inicio": "16:00",
+       "fin": "18:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-304",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "SABADO",
+       "horaInicio": 600,
+       "horaFin": 720,
+       "inicio": "10:00",
+       "fin": "12:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-304",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "MARTES",
+         "horaInicio": 960,
+         "horaFin": 1080,
+         "inicio": "16:00",
+         "fin": "18:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_e",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "JUEVES",
+         "horaInicio": 960,
+         "horaFin": 1080,
+         "inicio": "16:00",
+         "fin": "18:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_e",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 3,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "SABADO",
+         "horaInicio": 780,
+         "horaFin": 900,
+         "inicio": "13:00",
+         "fin": "15:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_d",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "603103",
+   "nombre": "Cálculo Diferencial",
+   "semestre": 1,
+   "tipo": "obligatoria",
+   "notas": "Repitentes: tomar G.2 o buscar equivalencia. Informe de estudiante, sin confirmar.",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "reservado_nuevos",
+     "notas": "Puede no aparecer al inscribir: según estudiantes, el semestre 1 se reserva para nuevos. Sin confirmar.",
+     "bloquesTeoria": [
+      {
+       "dia": "LUNES",
+       "horaInicio": 480,
+       "horaFin": 600,
+       "inicio": "08:00",
+       "fin": "10:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-304",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "MIERCOLES",
+       "horaInicio": 480,
+       "horaFin": 600,
+       "inicio": "08:00",
+       "fin": "10:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-304",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "JUEVES",
+       "horaInicio": 480,
+       "horaFin": 600,
+       "inicio": "08:00",
+       "fin": "10:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-301",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": []
+    },
+    {
+     "numero": 2,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "LUNES",
+       "horaInicio": 480,
+       "horaFin": 600,
+       "inicio": "08:00",
+       "fin": "10:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-103",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "MIERCOLES",
+       "horaInicio": 480,
+       "horaFin": 600,
+       "inicio": "08:00",
+       "fin": "10:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-103",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "JUEVES",
+       "horaInicio": 480,
+       "horaFin": 600,
+       "inicio": "08:00",
+       "fin": "10:00",
+       "tipo": "TEORIA",
+       "salonSiau": "B8-3",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": []
+    },
+    {
+     "numero": 3,
+     "estado": "reservado_nuevos",
+     "notas": "Puede no aparecer al inscribir: según estudiantes, el semestre 1 se reserva para nuevos. Sin confirmar.",
+     "bloquesTeoria": [
+      {
+       "dia": "LUNES",
+       "horaInicio": 720,
+       "horaFin": 840,
+       "inicio": "12:00",
+       "fin": "14:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-304",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "MARTES",
+       "horaInicio": 720,
+       "horaFin": 840,
+       "inicio": "12:00",
+       "fin": "14:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-304",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "SABADO",
+       "horaInicio": 480,
+       "horaFin": 600,
+       "inicio": "08:00",
+       "fin": "10:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-304",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": []
+    }
+   ]
+  },
+  {
+   "codigo": "603104",
+   "nombre": "Procesos Comunicativos",
+   "semestre": 1,
+   "tipo": "obligatoria",
+   "notas": "Repitentes: buscar equivalencia en otra carrera. Informe de estudiante, sin confirmar.",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "reservado_nuevos",
+     "notas": "Puede no aparecer al inscribir: según estudiantes, el semestre 1 se reserva para nuevos. Sin confirmar.",
+     "bloquesTeoria": [
+      {
+       "dia": "MIERCOLES",
+       "horaInicio": 600,
+       "horaFin": 780,
+       "inicio": "10:00",
+       "fin": "13:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-304",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": []
+    },
+    {
+     "numero": 2,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "VIERNES",
+       "horaInicio": 840,
+       "horaFin": 1020,
+       "inicio": "14:00",
+       "fin": "17:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-304",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": []
+    }
+   ]
+  },
+  {
+   "codigo": "603105",
+   "nombre": "Desarrollo del Pensamiento Lógico Matemático",
+   "semestre": 1,
+   "tipo": "obligatoria",
+   "notas": "Repitentes: buscar equivalencia en otra carrera. Informe de estudiante, sin confirmar.",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "reservado_nuevos",
+     "notas": "Puede no aparecer al inscribir: según estudiantes, el semestre 1 se reserva para nuevos. Sin confirmar.",
+     "bloquesTeoria": [
+      {
+       "dia": "JUEVES",
+       "horaInicio": 840,
+       "horaFin": 1020,
+       "inicio": "14:00",
+       "fin": "17:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-304",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": []
+    },
+    {
+     "numero": 2,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "MIERCOLES",
+       "horaInicio": 900,
+       "horaFin": 1080,
+       "inicio": "15:00",
+       "fin": "18:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-304",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": []
+    }
+   ]
+  },
+  {
+   "codigo": "603201",
+   "nombre": "Programación Orientada a Objetos",
+   "semestre": 2,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "LUNES",
+       "horaInicio": 600,
+       "horaFin": 720,
+       "inicio": "10:00",
+       "fin": "12:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-103",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "MARTES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-103",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "MIERCOLES",
+         "horaInicio": 840,
+         "horaFin": 960,
+         "inicio": "14:00",
+         "fin": "16:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_e",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "MIERCOLES",
+         "horaInicio": 600,
+         "horaFin": 720,
+         "inicio": "10:00",
+         "fin": "12:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_e",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 2,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "MARTES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "B17-2",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "MIERCOLES",
+       "horaInicio": 360,
+       "horaFin": 480,
+       "inicio": "06:00",
+       "fin": "08:00",
+       "tipo": "TEORIA",
+       "salonSiau": "SALA 2",
+       "idLugarReal": "audiovisuales_2",
+       "salonVariable": false,
+       "fuenteSalon": "estudiante",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "LUNES",
+         "horaInicio": 360,
+         "horaFin": 480,
+         "inicio": "06:00",
+         "fin": "08:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_d",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 3,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "MARTES",
+       "horaInicio": 960,
+       "horaFin": 1080,
+       "inicio": "16:00",
+       "fin": "18:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-102",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "VIERNES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-102",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "LUNES",
+         "horaInicio": 960,
+         "horaFin": 1080,
+         "inicio": "16:00",
+         "fin": "18:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_d",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "VIERNES",
+         "horaInicio": 960,
+         "horaFin": 1080,
+         "inicio": "16:00",
+         "fin": "18:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_e",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "603202",
+   "nombre": "Sistemas Digitales",
+   "semestre": 2,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "JUEVES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-103",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "JUEVES",
+         "horaInicio": 480,
+         "horaFin": 600,
+         "inicio": "08:00",
+         "fin": "10:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "lab_electronica",
+         "salonVariable": true,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "MIERCOLES",
+         "horaInicio": 720,
+         "horaFin": 840,
+         "inicio": "12:00",
+         "fin": "14:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "lab_electronica",
+         "salonVariable": true,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 3,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "JUEVES",
+         "horaInicio": 360,
+         "horaFin": 480,
+         "inicio": "06:00",
+         "fin": "08:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "lab_electronica",
+         "salonVariable": true,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 3,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "MIERCOLES",
+       "horaInicio": 720,
+       "horaFin": 840,
+       "inicio": "12:00",
+       "fin": "14:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-102",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "MIERCOLES",
+         "horaInicio": 960,
+         "horaFin": 1080,
+         "inicio": "16:00",
+         "fin": "18:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "lab_electronica",
+         "salonVariable": true,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "JUEVES",
+         "horaInicio": 960,
+         "horaFin": 1080,
+         "inicio": "16:00",
+         "fin": "18:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "lab_electronica",
+         "salonVariable": true,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 3,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "JUEVES",
+         "horaInicio": 720,
+         "horaFin": 840,
+         "inicio": "12:00",
+         "fin": "14:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "lab_electronica",
+         "salonVariable": true,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "603203",
+   "nombre": "Cálculo Integral",
+   "semestre": 2,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "LUNES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-103",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "MIERCOLES",
+       "horaInicio": 960,
+       "horaFin": 1080,
+       "inicio": "16:00",
+       "fin": "18:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-103",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "VIERNES",
+       "horaInicio": 600,
+       "horaFin": 720,
+       "inicio": "10:00",
+       "fin": "12:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-101",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": []
+    },
+    {
+     "numero": 3,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "LUNES",
+       "horaInicio": 720,
+       "horaFin": 840,
+       "inicio": "12:00",
+       "fin": "14:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-101",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "MARTES",
+       "horaInicio": 720,
+       "horaFin": 840,
+       "inicio": "12:00",
+       "fin": "14:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-102",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "VIERNES",
+       "horaInicio": 720,
+       "horaFin": 840,
+       "inicio": "12:00",
+       "fin": "14:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-304",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": []
+    }
+   ]
+  },
+  {
+   "codigo": "603204",
+   "nombre": "Álgebra Lineal",
+   "semestre": 2,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "MARTES",
+       "horaInicio": 600,
+       "horaFin": 720,
+       "inicio": "10:00",
+       "fin": "12:00",
+       "tipo": "TEORIA",
+       "salonSiau": "B3-4",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "VIERNES",
+       "horaInicio": 480,
+       "horaFin": 600,
+       "inicio": "08:00",
+       "fin": "10:00",
+       "tipo": "TEORIA",
+       "salonSiau": "B3-3",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": []
+    },
+    {
+     "numero": 2,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "MARTES",
+       "horaInicio": 600,
+       "horaFin": 720,
+       "inicio": "10:00",
+       "fin": "12:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-101",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "VIERNES",
+       "horaInicio": 480,
+       "horaFin": 600,
+       "inicio": "08:00",
+       "fin": "10:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-103",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": []
+    },
+    {
+     "numero": 3,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "JUEVES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-102",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "SABADO",
+       "horaInicio": 480,
+       "horaFin": 600,
+       "inicio": "08:00",
+       "fin": "10:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-102",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": []
+    }
+   ]
+  },
+  {
+   "codigo": "603205",
+   "nombre": "Física Mecánica",
+   "semestre": 2,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "LUNES",
+       "horaInicio": 480,
+       "horaFin": 600,
+       "inicio": "08:00",
+       "fin": "10:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-102",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "MARTES",
+       "horaInicio": 480,
+       "horaFin": 600,
+       "inicio": "08:00",
+       "fin": "10:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-102",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "MIERCOLES",
+         "horaInicio": 720,
+         "horaFin": 840,
+         "inicio": "12:00",
+         "fin": "14:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "lab_fisica",
+         "salonVariable": true,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "VIERNES",
+         "horaInicio": 840,
+         "horaFin": 960,
+         "inicio": "14:00",
+         "fin": "16:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "lab_fisica",
+         "salonVariable": true,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 2,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "MARTES",
+       "horaInicio": 960,
+       "horaFin": 1080,
+       "inicio": "16:00",
+       "fin": "18:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-302",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "SABADO",
+       "horaInicio": 480,
+       "horaFin": 600,
+       "inicio": "08:00",
+       "fin": "10:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-303",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "MIERCOLES",
+         "horaInicio": 480,
+         "horaFin": 600,
+         "inicio": "08:00",
+         "fin": "10:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "lab_fisica",
+         "salonVariable": true,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": false,
+       "notas": "Aparece en el SIAU pero no se usa en la práctica (según estudiante).",
+       "bloques": [
+        {
+         "dia": "SABADO",
+         "horaInicio": 600,
+         "horaFin": 720,
+         "inicio": "10:00",
+         "fin": "12:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "lab_fisica",
+         "salonVariable": true,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 3,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "LUNES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-102",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "SABADO",
+       "horaInicio": 600,
+       "horaFin": 720,
+       "inicio": "10:00",
+       "fin": "12:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-102",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "MARTES",
+         "horaInicio": 840,
+         "horaFin": 960,
+         "inicio": "14:00",
+         "fin": "16:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "lab_fisica",
+         "salonVariable": true,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "MIERCOLES",
+         "horaInicio": 840,
+         "horaFin": 960,
+         "inicio": "14:00",
+         "fin": "16:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "lab_fisica",
+         "salonVariable": true,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "603301",
+   "nombre": "Estructuras de Datos",
+   "semestre": 3,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "MARTES",
+       "horaInicio": 480,
+       "horaFin": 600,
+       "inicio": "08:00",
+       "fin": "10:00",
+       "tipo": "TEORIA",
+       "salonSiau": "B18-3",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "MIERCOLES",
+       "horaInicio": 600,
+       "horaFin": 720,
+       "inicio": "10:00",
+       "fin": "12:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-103",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "MIERCOLES",
+         "horaInicio": 840,
+         "horaFin": 960,
+         "inicio": "14:00",
+         "fin": "16:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_d",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "JUEVES",
+         "horaInicio": 480,
+         "horaFin": 600,
+         "inicio": "08:00",
+         "fin": "10:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_e",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 3,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "MARTES",
+       "horaInicio": 960,
+       "horaFin": 1080,
+       "inicio": "16:00",
+       "fin": "18:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-304",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "MIERCOLES",
+       "horaInicio": 960,
+       "horaFin": 1080,
+       "inicio": "16:00",
+       "fin": "18:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-102",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "JUEVES",
+         "horaInicio": 960,
+         "horaFin": 1080,
+         "inicio": "16:00",
+         "fin": "18:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_b",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "VIERNES",
+         "horaInicio": 960,
+         "horaFin": 1080,
+         "inicio": "16:00",
+         "fin": "18:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_d",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "603302",
+   "nombre": "Máquinas Digitales",
+   "semestre": 3,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "MARTES",
+       "horaInicio": 600,
+       "horaFin": 720,
+       "inicio": "10:00",
+       "fin": "12:00",
+       "tipo": "TEORIA",
+       "salonSiau": "B12-4",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "JUEVES",
+         "horaInicio": 840,
+         "horaFin": 960,
+         "inicio": "14:00",
+         "fin": "16:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_d",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "VIERNES",
+         "horaInicio": 480,
+         "horaFin": 600,
+         "inicio": "08:00",
+         "fin": "10:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_d",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 2,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "MARTES",
+       "horaInicio": 600,
+       "horaFin": 720,
+       "inicio": "10:00",
+       "fin": "12:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-302",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "VIERNES",
+         "horaInicio": 480,
+         "horaFin": 600,
+         "inicio": "08:00",
+         "fin": "10:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_e",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 3,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "SABADO",
+       "horaInicio": 480,
+       "horaFin": 600,
+       "inicio": "08:00",
+       "fin": "10:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-103",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "SABADO",
+         "horaInicio": 600,
+         "horaFin": 720,
+         "inicio": "10:00",
+         "fin": "12:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_e",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "VIERNES",
+         "horaInicio": 720,
+         "horaFin": 840,
+         "inicio": "12:00",
+         "fin": "14:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_e",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "603303",
+   "nombre": "Cálculo Multivariado",
+   "semestre": 3,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "MARTES",
+       "horaInicio": 360,
+       "horaFin": 480,
+       "inicio": "06:00",
+       "fin": "08:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-103",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "MIERCOLES",
+       "horaInicio": 360,
+       "horaFin": 480,
+       "inicio": "06:00",
+       "fin": "08:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-103",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "VIERNES",
+       "horaInicio": 360,
+       "horaFin": 480,
+       "inicio": "06:00",
+       "fin": "08:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-102",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": []
+    },
+    {
+     "numero": 3,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "LUNES",
+       "horaInicio": 960,
+       "horaFin": 1080,
+       "inicio": "16:00",
+       "fin": "18:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-102",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "MIERCOLES",
+       "horaInicio": 720,
+       "horaFin": 840,
+       "inicio": "12:00",
+       "fin": "14:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-301",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "VIERNES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-103",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": []
+    }
+   ]
+  },
+  {
+   "codigo": "603304",
+   "nombre": "Electricidad y Magnetismo",
+   "semestre": 3,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "LUNES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "B8-3",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "MARTES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "B8-3",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "LUNES",
+         "horaInicio": 480,
+         "horaFin": 600,
+         "inicio": "08:00",
+         "fin": "10:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "lab_fisica",
+         "salonVariable": true,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "LUNES",
+         "horaInicio": 720,
+         "horaFin": 840,
+         "inicio": "12:00",
+         "fin": "14:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "lab_fisica",
+         "salonVariable": true,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 3,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "MARTES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-102",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "MIERCOLES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-102",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "JUEVES",
+         "horaInicio": 720,
+         "horaFin": 840,
+         "inicio": "12:00",
+         "fin": "14:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "lab_fisica",
+         "salonVariable": true,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "SABADO",
+         "horaInicio": 600,
+         "horaFin": 720,
+         "inicio": "10:00",
+         "fin": "12:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "lab_fisica",
+         "salonVariable": true,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "603401",
+   "nombre": "Bases de Datos",
+   "semestre": 4,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "LUNES",
+       "horaInicio": 960,
+       "horaFin": 1080,
+       "inicio": "16:00",
+       "fin": "18:00",
+       "tipo": "TEORIA",
+       "salonSiau": "SALA 2",
+       "idLugarReal": "audiovisuales_2",
+       "salonVariable": false,
+       "fuenteSalon": "estudiante",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "MIERCOLES",
+       "horaInicio": 960,
+       "horaFin": 1080,
+       "inicio": "16:00",
+       "fin": "18:00",
+       "tipo": "TEORIA",
+       "salonSiau": "SALA 2",
+       "idLugarReal": "audiovisuales_2",
+       "salonVariable": false,
+       "fuenteSalon": "estudiante",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "JUEVES",
+         "horaInicio": 480,
+         "horaFin": 600,
+         "inicio": "08:00",
+         "fin": "10:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_d",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "JUEVES",
+         "horaInicio": 960,
+         "horaFin": 1080,
+         "inicio": "16:00",
+         "fin": "18:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_d",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 2,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "LUNES",
+       "horaInicio": 960,
+       "horaFin": 1080,
+       "inicio": "16:00",
+       "fin": "18:00",
+       "tipo": "TEORIA",
+       "salonSiau": "B17-3",
+       "idLugarReal": "sala_e",
+       "salonVariable": false,
+       "fuenteSalon": "estudiante",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "MIERCOLES",
+       "horaInicio": 960,
+       "horaFin": 1080,
+       "inicio": "16:00",
+       "fin": "18:00",
+       "tipo": "TEORIA",
+       "salonSiau": "B8-2",
+       "idLugarReal": "sala_e",
+       "salonVariable": false,
+       "fuenteSalon": "estudiante",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "JUEVES",
+         "horaInicio": 960,
+         "horaFin": 1080,
+         "inicio": "16:00",
+         "fin": "18:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_mca",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "603402",
+   "nombre": "Sistemas Operativos",
+   "semestre": 4,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "MARTES",
+       "horaInicio": 480,
+       "horaFin": 600,
+       "inicio": "08:00",
+       "fin": "10:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-103",
+       "idLugarReal": "sala_redes",
+       "salonVariable": false,
+       "fuenteSalon": "estudiante",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "MIERCOLES",
+       "horaInicio": 480,
+       "horaFin": 600,
+       "inicio": "08:00",
+       "fin": "10:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-301",
+       "idLugarReal": "sala_redes",
+       "salonVariable": false,
+       "fuenteSalon": "estudiante",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "MARTES",
+         "horaInicio": 600,
+         "horaFin": 720,
+         "inicio": "10:00",
+         "fin": "12:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_redes",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "MIERCOLES",
+         "horaInicio": 600,
+         "horaFin": 720,
+         "inicio": "10:00",
+         "fin": "12:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_redes",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 2,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "LUNES",
+       "horaInicio": 1080,
+       "horaFin": 1200,
+       "inicio": "18:00",
+       "fin": "20:00",
+       "tipo": "TEORIA",
+       "salonSiau": "-",
+       "idLugarReal": "sala_d",
+       "salonVariable": false,
+       "fuenteSalon": "estudiante",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "MARTES",
+       "horaInicio": 1080,
+       "horaFin": 1200,
+       "inicio": "18:00",
+       "fin": "20:00",
+       "tipo": "TEORIA",
+       "salonSiau": "-",
+       "idLugarReal": "sala_d",
+       "salonVariable": false,
+       "fuenteSalon": "estudiante",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "VIERNES",
+         "horaInicio": 720,
+         "horaFin": 840,
+         "inicio": "12:00",
+         "fin": "14:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_mca",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "603403",
+   "nombre": "Ecuaciones Diferenciales y Modelado Matemático",
+   "semestre": 4,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "MARTES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "B18-3",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "VIERNES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "SALA 2",
+       "idLugarReal": "audiovisuales_2",
+       "salonVariable": false,
+       "fuenteSalon": "estudiante",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": []
+    },
+    {
+     "numero": 2,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "MARTES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "B12-3",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "VIERNES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-303",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": []
+    }
+   ]
+  },
+  {
+   "codigo": "603404",
+   "nombre": "Estadística y Probabilidad",
+   "semestre": 4,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "LUNES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "B17-2",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "MIERCOLES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-101",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "JUEVES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-101",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": []
+    },
+    {
+     "numero": 2,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "LUNES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-303",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "MIERCOLES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-303",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "JUEVES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "B8-3",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": []
+    }
+   ]
+  },
+  {
+   "codigo": "603405",
+   "nombre": "Oscilaciones y Ondas",
+   "semestre": 4,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "MARTES",
+       "horaInicio": 960,
+       "horaFin": 1080,
+       "inicio": "16:00",
+       "fin": "18:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-103",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "VIERNES",
+         "horaInicio": 960,
+         "horaFin": 1080,
+         "inicio": "16:00",
+         "fin": "18:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "lab_fisica",
+         "salonVariable": true,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "VIERNES",
+         "horaInicio": 600,
+         "horaFin": 720,
+         "inicio": "10:00",
+         "fin": "12:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "lab_fisica",
+         "salonVariable": true,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 2,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "VIERNES",
+       "horaInicio": 960,
+       "horaFin": 1080,
+       "inicio": "16:00",
+       "fin": "18:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-103",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "MIERCOLES",
+         "horaInicio": 1080,
+         "horaFin": 1200,
+         "inicio": "18:00",
+         "fin": "20:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "lab_fisica",
+         "salonVariable": true,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "JUEVES",
+         "horaInicio": 1080,
+         "horaFin": 1200,
+         "inicio": "18:00",
+         "fin": "20:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "lab_fisica",
+         "salonVariable": true,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "603501",
+   "nombre": "Ingeniería de Software I",
+   "semestre": 5,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "LUNES",
+       "horaInicio": 480,
+       "horaFin": 600,
+       "inicio": "08:00",
+       "fin": "10:00",
+       "tipo": "TEORIA",
+       "salonSiau": "B18-1",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "MIERCOLES",
+       "horaInicio": 600,
+       "horaFin": 720,
+       "inicio": "10:00",
+       "fin": "12:00",
+       "tipo": "TEORIA",
+       "salonSiau": "B8-3",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "LUNES",
+         "horaInicio": 600,
+         "horaFin": 720,
+         "inicio": "10:00",
+         "fin": "12:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_d",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "MARTES",
+         "horaInicio": 480,
+         "horaFin": 600,
+         "inicio": "08:00",
+         "fin": "10:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_d",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "603502",
+   "nombre": "Pensamiento Sistémico",
+   "semestre": 5,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "MIERCOLES",
+       "horaInicio": 360,
+       "horaFin": 540,
+       "inicio": "06:00",
+       "fin": "09:00",
+       "tipo": "TEORIA",
+       "salonSiau": "B12-1",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": []
+    }
+   ]
+  },
+  {
+   "codigo": "603503",
+   "nombre": "Matemáticas Especiales",
+   "semestre": 5,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "JUEVES",
+       "horaInicio": 360,
+       "horaFin": 480,
+       "inicio": "06:00",
+       "fin": "08:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-101",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "VIERNES",
+       "horaInicio": 360,
+       "horaFin": 480,
+       "inicio": "06:00",
+       "fin": "08:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-101",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": []
+    }
+   ]
+  },
+  {
+   "codigo": "603504",
+   "nombre": "Procesos Estocásticos",
+   "semestre": 5,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "MIERCOLES",
+       "horaInicio": 720,
+       "horaFin": 840,
+       "inicio": "12:00",
+       "fin": "14:00",
+       "tipo": "TEORIA",
+       "salonSiau": "B8-3",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "VIERNES",
+         "horaInicio": 480,
+         "horaFin": 600,
+         "inicio": "08:00",
+         "fin": "10:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_a",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "VIERNES",
+         "horaInicio": 720,
+         "horaFin": 840,
+         "inicio": "12:00",
+         "fin": "14:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_a",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "603505",
+   "nombre": "Sistemas de Comunicación",
+   "semestre": 5,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "JUEVES",
+       "horaInicio": 480,
+       "horaFin": 600,
+       "inicio": "08:00",
+       "fin": "10:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-102",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "LUNES",
+         "horaInicio": 720,
+         "horaFin": 840,
+         "inicio": "12:00",
+         "fin": "14:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_redes",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "VIERNES",
+         "horaInicio": 600,
+         "horaFin": 720,
+         "inicio": "10:00",
+         "fin": "12:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_redes",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "603506",
+   "nombre": "Ciencia, Tecnología y Desarrollo",
+   "semestre": 5,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "MARTES",
+       "horaInicio": 360,
+       "horaFin": 480,
+       "inicio": "06:00",
+       "fin": "08:00",
+       "tipo": "TEORIA",
+       "salonSiau": "B2-2",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": []
+    }
+   ]
+  },
+  {
+   "codigo": "603601",
+   "nombre": "Ingeniería de Software II",
+   "semestre": 6,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "VIERNES",
+       "horaInicio": 720,
+       "horaFin": 840,
+       "inicio": "12:00",
+       "fin": "14:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-102",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "MARTES",
+         "horaInicio": 600,
+         "horaFin": 720,
+         "inicio": "10:00",
+         "fin": "12:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_d",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "LUNES",
+         "horaInicio": 720,
+         "horaFin": 840,
+         "inicio": "12:00",
+         "fin": "14:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_d",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "603602",
+   "nombre": "Métodos Numéricos",
+   "semestre": 6,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "LUNES",
+       "horaInicio": 960,
+       "horaFin": 1080,
+       "inicio": "16:00",
+       "fin": "18:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-302",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "JUEVES",
+         "horaInicio": 840,
+         "horaFin": 960,
+         "inicio": "14:00",
+         "fin": "16:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_gc2",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "JUEVES",
+         "horaInicio": 840,
+         "horaFin": 960,
+         "inicio": "14:00",
+         "fin": "16:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_b",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "603603",
+   "nombre": "Procesamiento de Señales e Imágenes",
+   "semestre": 6,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "MARTES",
+       "horaInicio": 720,
+       "horaFin": 840,
+       "inicio": "12:00",
+       "fin": "14:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-103",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "MARTES",
+         "horaInicio": 960,
+         "horaFin": 1080,
+         "inicio": "16:00",
+         "fin": "18:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_mca",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "603604",
+   "nombre": "Optimización",
+   "semestre": 6,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "VIERNES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "B2-2",
+       "idLugarReal": "sala_mca",
+       "salonVariable": false,
+       "fuenteSalon": "estudiante",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "VIERNES",
+         "horaInicio": 960,
+         "horaFin": 1080,
+         "inicio": "16:00",
+         "fin": "18:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_mca",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": false,
+       "notas": "Aparece en el SIAU pero no se usa en la práctica (según estudiante).",
+       "bloques": [
+        {
+         "dia": "MIERCOLES",
+         "horaInicio": 840,
+         "horaFin": 960,
+         "inicio": "14:00",
+         "fin": "16:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "",
+         "salonVariable": false,
+         "fuenteSalon": "siau",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "603605",
+   "nombre": "Redes de Computadores",
+   "semestre": 6,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "LUNES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-302",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      },
+      {
+       "dia": "MARTES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-302",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "MIERCOLES",
+         "horaInicio": 720,
+         "horaFin": 840,
+         "inicio": "12:00",
+         "fin": "14:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_redes",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "MIERCOLES",
+         "horaInicio": 960,
+         "horaFin": 1080,
+         "inicio": "16:00",
+         "fin": "18:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_redes",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "603606",
+   "nombre": "Administración Financiera para Ingeniería",
+   "semestre": 6,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "JUEVES",
+       "horaInicio": 960,
+       "horaFin": 1080,
+       "inicio": "16:00",
+       "fin": "18:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-102",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": []
+    }
+   ]
+  },
+  {
+   "codigo": "603701",
+   "nombre": "Metodología de la Investigación",
+   "semestre": 7,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "MIERCOLES",
+       "horaInicio": 480,
+       "horaFin": 600,
+       "inicio": "08:00",
+       "fin": "10:00",
+       "tipo": "TEORIA",
+       "salonSiau": "-",
+       "idLugarReal": "sala_d",
+       "salonVariable": false,
+       "fuenteSalon": "estudiante",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "MIERCOLES",
+         "horaInicio": 600,
+         "horaFin": 720,
+         "inicio": "10:00",
+         "fin": "12:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_d",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "603702",
+   "nombre": "Tecnologías Avanzadas",
+   "semestre": 7,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "MARTES",
+       "horaInicio": 480,
+       "horaFin": 600,
+       "inicio": "08:00",
+       "fin": "10:00",
+       "tipo": "TEORIA",
+       "salonSiau": "B18-1",
+       "idLugarReal": "sala_mca",
+       "salonVariable": false,
+       "fuenteSalon": "estudiante",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "MARTES",
+         "horaInicio": 600,
+         "horaFin": 720,
+         "inicio": "10:00",
+         "fin": "12:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_mca",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "MARTES",
+         "horaInicio": 960,
+         "horaFin": 1080,
+         "inicio": "16:00",
+         "fin": "18:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_d",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "603703",
+   "nombre": "Ética y Humanística",
+   "semestre": 7,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "MIERCOLES",
+       "horaInicio": 840,
+       "horaFin": 960,
+       "inicio": "14:00",
+       "fin": "16:00",
+       "tipo": "TEORIA",
+       "salonSiau": "B12-4",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": []
+    }
+   ]
+  },
+  {
+   "codigo": "603704",
+   "nombre": "Sistemas Distribuidos",
+   "semestre": 7,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "MIERCOLES",
+       "horaInicio": 960,
+       "horaFin": 1080,
+       "inicio": "16:00",
+       "fin": "18:00",
+       "tipo": "TEORIA",
+       "salonSiau": "B12-2",
+       "idLugarReal": "sala_mca",
+       "salonVariable": false,
+       "fuenteSalon": "estudiante",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "LUNES",
+         "horaInicio": 960,
+         "horaFin": 1080,
+         "inicio": "16:00",
+         "fin": "18:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_mca",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "603705",
+   "nombre": "Seguridad de la Información",
+   "semestre": 7,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "JUEVES",
+       "horaInicio": 480,
+       "horaFin": 600,
+       "inicio": "08:00",
+       "fin": "10:00",
+       "tipo": "TEORIA",
+       "salonSiau": "-",
+       "idLugarReal": "sala_redes",
+       "salonVariable": false,
+       "fuenteSalon": "estudiante",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": [
+      {
+       "numero": 1,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "LUNES",
+         "horaInicio": 480,
+         "horaFin": 600,
+         "inicio": "08:00",
+         "fin": "10:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_redes",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      },
+      {
+       "numero": 2,
+       "existeEnPractica": true,
+       "notas": "",
+       "bloques": [
+        {
+         "dia": "LUNES",
+         "horaInicio": 600,
+         "horaFin": 720,
+         "inicio": "10:00",
+         "fin": "12:00",
+         "tipo": "LABORATORIO",
+         "salonSiau": "-",
+         "idLugarReal": "sala_redes",
+         "salonVariable": false,
+         "fuenteSalon": "estudiante",
+         "confirmado": false,
+         "fechaConfirmacion": ""
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "603706",
+   "nombre": "Formulación y Gestión de Proyectos",
+   "semestre": 7,
+   "tipo": "obligatoria",
+   "notas": "",
+   "grupos": [
+    {
+     "numero": 1,
+     "estado": "abierto",
+     "notas": "",
+     "bloquesTeoria": [
+      {
+       "dia": "VIERNES",
+       "horaInicio": 360,
+       "horaFin": 540,
+       "inicio": "06:00",
+       "fin": "09:00",
+       "tipo": "TEORIA",
+       "salonSiau": "E4-302",
+       "idLugarReal": "",
+       "salonVariable": false,
+       "fuenteSalon": "siau",
+       "confirmado": false,
+       "fechaConfirmacion": ""
+      }
+     ],
+     "subgrupos": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Armador de horario Unillanos (ilustrativo)</title>
+<meta name="description" content="Armador de horario ilustrativo para Ingeniería de Sistemas de Unillanos: elige grupo y laboratorio y revisa choques. No es el SIAU.">
+<style>
+:root{--bg:#fafafa;--fg:#1c1c1c;--card:#fff;--borde:#d8d8d8;--mal:#b00020;--bien:#1b7a3a}
+@media (prefers-color-scheme:dark){:root{--bg:#161616;--fg:#eee;--card:#222;--borde:#444;--mal:#ff6b81;--bien:#5fd48a}}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.4 system-ui,sans-serif;background:var(--bg);color:var(--fg)}
+header{padding:12px 16px;border-bottom:1px solid var(--borde)}
+h1{margin:0;font-size:20px}
+#aviso{margin:4px 0 0;font-size:13px;opacity:.8}
+main{display:grid;grid-template-columns:320px 1fr;gap:12px;padding:12px 16px}
+@media(max-width:900px){main{grid-template-columns:1fr}}
+#lista,#grillaCaja,#resumen{background:var(--card);border:1px solid var(--borde);border-radius:8px;padding:8px}
+summary{cursor:pointer;font-weight:600;padding:4px 0}
+.materia{padding:4px 0 6px 8px;border-bottom:1px dashed var(--borde)}
+.titulo{font-weight:500;display:block}
+.selectores{display:flex;gap:6px;margin:4px 0 0 22px}
+select{font:inherit;padding:2px 4px;background:var(--card);color:var(--fg);border:1px solid var(--borde);border-radius:4px}
+.aviso-grupo{margin:4px 0 0 22px;font-size:12px;color:var(--mal)}
+.nota{margin:2px 0 0 22px;font-size:12px;opacity:.75}
+#grillaCaja{overflow-x:auto}
+.fila-cab,.cuerpo{display:grid;grid-template-columns:44px repeat(6,minmax(110px,1fr));min-width:760px}
+.dia-cab{text-align:center;font-weight:600;padding:4px}
+.col-dia{position:relative;border-left:1px solid var(--borde)}
+.hora{font-size:11px;opacity:.6;text-align:right;padding-right:4px}
+.linea{position:absolute;left:0;right:0;border-top:1px solid var(--borde);opacity:.5}
+.bloque{position:absolute;left:2px;right:2px;border-radius:4px;border:1px solid rgba(0,0,0,.25);padding:2px 4px;font-size:11px;line-height:1.25;overflow:hidden;color:#111}
+.bloque.choque{border:2px solid var(--mal);box-shadow:0 0 0 1px var(--mal) inset;opacity:.92}
+#resumen{margin-top:12px}
+#resumen table{border-collapse:collapse;width:100%;font-size:13px}
+#resumen th,#resumen td{border-bottom:1px solid var(--borde);padding:3px 6px;text-align:left}
+.mal{color:var(--mal)}.bien{color:var(--bien)}
+button{font:inherit;padding:4px 10px;border:1px solid var(--borde);background:var(--card);color:var(--fg);border-radius:6px;cursor:pointer}
+</style>
+</head>
+<body>
+<header>
+  <h1>Armador de horario · Ingeniería de Sistemas</h1>
+  <div id="meta"></div>
+  <p id="aviso">Cargando…</p>
+  <p style="font-size:13px;margin:4px 0 0">Herramienta ilustrativa. No guarda datos personales ni pide credenciales. <button id="limpiar">Limpiar selección</button></p>
+</header>
+<main>
+  <section id="lista" aria-label="Materias"></section>
+  <section>
+    <div id="grillaCaja"><div id="grilla"></div></div>
+    <div id="resumen"></div>
+  </section>
+</main>
+<script src="horario.js"></script>
+</body>
+</html>

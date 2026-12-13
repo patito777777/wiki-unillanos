@@ -87,6 +87,20 @@ function completarDatos(datos) {
 }
 const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
 const INI = 6 * 60, FIN = 20 * 60, PX_H = 44;
+const MAX_CREDITOS_GENERAL = 18, MAX_CREDITOS_ABSOLUTO = 20;
+
+function creditosDe(materia) {
+  return Number.isInteger(materia.creditos) && materia.creditos > 0 ? materia.creditos : null;
+}
+
+function totalCreditos() {
+  let total = 0;
+  for (const codigo of ELEGIDAS.keys()) {
+    const materia = DATOS.materias.find(m => m.codigo === codigo);
+    if (materia) total += creditosDe(materia) || 0;
+  }
+  return total;
+}
 
 let DATOS = null, LUGARES = {}, ELEGIDAS = new Map();   // codigo -> {grupo, sub}
 const horario = new HorarioArmado();
@@ -115,6 +129,10 @@ function elegir(codigo, on) {
   if (!on) { ELEGIDAS.delete(codigo); }
   else {
     const m = DATOS.materias.find(x => x.codigo === codigo);
+    if (!m || creditosDe(m) === null || totalCreditos() + creditosDe(m) > MAX_CREDITOS_ABSOLUTO) {
+      refrescar();
+      return;
+    }
     const g = m.grupos[0], subs = subgruposValidos(g);
     ELEGIDAS.set(codigo, { grupo: g.numero, sub: subs.length ? subs[0].numero : null });
   }
@@ -139,6 +157,7 @@ function dibujarLista() {
   const abiertos = new Set([...cont.querySelectorAll('details[open]')].map(d => d.dataset.sem));
   cont.textContent = '';
   const semestres = [...new Set(DATOS.materias.map(m => m.semestre))].sort((a, b) => a - b);
+  const creditosActuales = totalCreditos();
   for (const sem of semestres) {
     const det = el('details'); det.dataset.sem = sem;
     if (abiertos.has(String(sem)) || (abiertos.size === 0 && sem === 1)) det.open = true;
@@ -149,11 +168,17 @@ function dibujarLista() {
       const lab = el('label', 'titulo');
       const cb = el('input'); cb.type = 'checkbox'; cb.checked = ELEGIDAS.has(m.codigo);
       const bloqueo = cb.checked ? '' : motivoBloqueo(m.codigo);
-      if (bloqueo) { cb.disabled = true; caja.classList.add('bloqueada'); }
+      const creditosMateria = creditosDe(m);
+      const sinCreditos = creditosMateria === null;
+      const superaLimite = !cb.checked && !sinCreditos && creditosActuales + creditosMateria > MAX_CREDITOS_ABSOLUTO;
+      if (bloqueo || superaLimite || sinCreditos) { cb.disabled = true; caja.classList.add('bloqueada'); }
       cb.addEventListener('change', () => elegir(m.codigo, cb.checked));
-      lab.append(cb, document.createTextNode(' ' + m.nombre));
+      const textoCreditos = sinCreditos ? 'créditos sin definir' : creditosMateria + (creditosMateria === 1 ? ' crédito' : ' créditos');
+      lab.append(cb, document.createTextNode(' ' + m.nombre + ' · ' + textoCreditos));
       caja.appendChild(lab);
       if (bloqueo) caja.appendChild(el('div', 'nota', '🔒 ' + bloqueo));
+      if (superaLimite) caja.appendChild(el('div', 'nota', '⛔ Añadir esta materia superaría el máximo de 20 créditos.'));
+      if (sinCreditos) caja.appendChild(el('div', 'nota', '⛔ No se puede seleccionar hasta registrar sus créditos.'));
       const sel = ELEGIDAS.get(m.codigo);
       if (sel) {
         const fila = el('div', 'selectores');
@@ -221,6 +246,13 @@ function dibujarGrilla() {
 
 function dibujarResumen() {
   const r = document.getElementById('resumen'); r.textContent = '';
+  const creditos = totalCreditos();
+  r.appendChild(el('h3', 'creditos-resumen', 'Créditos inscritos: ' + creditos + ' / ' + (creditos > MAX_CREDITOS_GENERAL ? MAX_CREDITOS_ABSOLUTO : MAX_CREDITOS_GENERAL)));
+  if (creditos > MAX_CREDITOS_GENERAL) {
+    r.appendChild(el('div', 'aviso-creditos', '⚠ Este horario suma ' + creditos + ' créditos. Solo podrás inscribir estas materias tal cual si tu promedio ponderado acumulado de carrera es igual o superior a 4,0. La página no consulta ni verifica tu promedio.'));
+  } else {
+    r.appendChild(el('p', 'nota', 'El límite general es de 18 créditos. Con promedio ponderado acumulado de carrera igual o superior a 4,0, puedes inscribir hasta 20.'));
+  }
   if (!horario.inscripciones.length) { r.appendChild(el('p', null, 'Elige materias en la lista de la izquierda.')); return; }
   const ch = horario.conflictos();
   if (ch.length) {
@@ -232,10 +264,11 @@ function dibujarResumen() {
   const t = horario.horaMasTemprana(), f = horario.horaMasTardia();
   r.appendChild(el('p', null, 'Días en el campus: ' + horario.diasEnCampus() + ' · Entras desde: ' + hhmm(t) + ' · Sales hasta: ' + hhmm(f) + (f > 18 * 60 ? ' (después de la última ruta de las 18:00)' : '')));
   const tabla = el('table');
-  const th = el('tr'); ['Materia', 'Grupo', 'Salones'].forEach(x => th.appendChild(el('th', null, x))); tabla.appendChild(th);
+  const th = el('tr'); ['Materia', 'Créditos', 'Grupo', 'Salones'].forEach(x => th.appendChild(el('th', null, x))); tabla.appendChild(th);
   for (const i of horario.inscripciones) {
     const tr = el('tr');
     tr.appendChild(el('td', null, i.materia.nombre));
+    tr.appendChild(el('td', null, String(i.materia.creditos)));
     tr.appendChild(el('td', null, 'G.' + i.grupo.numero + (i.subgrupo ? ' Lab.' + i.subgrupo.numero : '')));
     const salones = [...new Set(i.bloques.map(b => (b.tipo === 'LABORATORIO' ? 'Lab: ' : 'Teoría: ') + b.salonMostrado()))];
     tr.appendChild(el('td', null, salones.join(' · ')));
@@ -252,7 +285,15 @@ fetch('materias.json').then(r => r.json()).then(d => {
   document.getElementById('aviso').textContent = d.aviso;
   try {
     const g = JSON.parse(localStorage.getItem('horario_unillanos') || '[]');
-    for (const [c, s] of g) { const m = d.materias.find(x => x.codigo === c); if (m && m.grupos.some(x => x.numero === s.grupo) && !motivoBloqueo(c)) ELEGIDAS.set(c, s); }
+    let creditosRestaurados = 0;
+    for (const [c, s] of g) {
+      const m = d.materias.find(x => x.codigo === c);
+      if (!m || !m.grupos.some(x => x.numero === s.grupo)) continue;
+      const creditosMateria = creditosDe(m);
+      if (creditosMateria === null || creditosRestaurados + creditosMateria > MAX_CREDITOS_ABSOLUTO || motivoBloqueo(c)) continue;
+      ELEGIDAS.set(c, s);
+      creditosRestaurados += creditosMateria;
+    }
   } catch (e) {}
   refrescar();
 }).catch(e => { document.getElementById('aviso').textContent = 'No se pudo cargar materias.json: ' + e; });

@@ -1,24 +1,41 @@
 // ---------- Clases con lógica (los datos viven en materias.json) ----------
 const DIAS = ['LUNES', 'MARTES', 'MIERCOLES', 'JUEVES', 'VIERNES', 'SABADO'];
-const DIA_CORTO = { LUNES: 'Lun', MARTES: 'Mar', MIERCOLES: 'Mié', JUEVES: 'Jue', VIERNES: 'Vie', SABADO: 'Sáb' };
+const DIA_NOMBRE = {
+  LUNES: 'Lunes',
+  MARTES: 'Martes',
+  MIERCOLES: 'Miércoles',
+  JUEVES: 'Jueves',
+  VIERNES: 'Viernes',
+  SABADO: 'Sábado'
+};
 
 class Bloque {
   constructor(datos, lugares) {
-    Object.assign(this, datos);          // dia, horaInicio, horaFin, tipo, salonSiau, idLugarReal, ...
+    Object.assign(this, datos);
     this._lugares = lugares;
   }
-  choca(otro) {                          // la ÚNICA regla de choque
-    return this.dia === otro.dia && this.horaInicio < otro.horaFin && otro.horaInicio < this.horaFin;
+
+  choca(otro) {
+    return this.dia === otro.dia &&
+      this.horaInicio < otro.horaFin &&
+      otro.horaInicio < this.horaFin;
   }
+
   salonMostrado() {
-    if (this.idLugarReal && this._lugares[this.idLugarReal]) return this._lugares[this.idLugarReal];
-    return this.salonSiau && this.salonSiau !== '-' ? this.salonSiau + ' (SIAU)' : 'Salón por confirmar';
+    if (this.idLugarReal && this._lugares[this.idLugarReal]) {
+      return this._lugares[this.idLugarReal];
+    }
+    return this.salonSiau && this.salonSiau !== '-'
+      ? this.salonSiau + ' (SIAU)'
+      : 'Salón por confirmar';
   }
 }
 
-class Inscripcion {                      // materia + grupo + subgrupo elegidos
+class Inscripcion {
   constructor(materia, grupo, subgrupo, lugares) {
-    this.materia = materia; this.grupo = grupo; this.subgrupo = subgrupo;
+    this.materia = materia;
+    this.grupo = grupo;
+    this.subgrupo = subgrupo;
     this.bloques = [
       ...grupo.bloquesTeoria.map(b => new Bloque(b, lugares)),
       ...(subgrupo ? subgrupo.bloques.map(b => new Bloque(b, lugares)) : [])
@@ -27,25 +44,67 @@ class Inscripcion {                      // materia + grupo + subgrupo elegidos
 }
 
 class HorarioArmado {
-  constructor() { this.inscripciones = []; }
-  limpiar() { this.inscripciones = []; }
-  agregar(insc) { this.inscripciones.push(insc); }
-  conflictos() {                         // lista de pares {a, b, bloqueA, bloqueB}
-    const out = [];
-    const ins = this.inscripciones;
-    for (let i = 0; i < ins.length; i++) for (let j = i + 1; j < ins.length; j++)
-      for (const x of ins[i].bloques) for (const y of ins[j].bloques)
-        if (x.choca(y)) out.push({ a: ins[i], b: ins[j], x, y });
-    return out;
+  constructor() {
+    this.inscripciones = [];
   }
-  todosLosBloques() { return this.inscripciones.flatMap(i => i.bloques); }
-  diasEnCampus() { return new Set(this.todosLosBloques().map(b => b.dia)).size; }
-  horaMasTemprana() { const t = this.todosLosBloques(); return t.length ? Math.min(...t.map(b => b.horaInicio)) : null; }
-  horaMasTardia() { const t = this.todosLosBloques(); return t.length ? Math.max(...t.map(b => b.horaFin)) : null; }
+
+  limpiar() {
+    this.inscripciones = [];
+  }
+
+  agregar(inscripcion) {
+    this.inscripciones.push(inscripcion);
+  }
+
+  conflictos() {
+    const resultado = [];
+    const inscripciones = this.inscripciones;
+
+    for (let i = 0; i < inscripciones.length; i++) {
+      for (let j = i + 1; j < inscripciones.length; j++) {
+        for (const a of inscripciones[i].bloques) {
+          for (const b of inscripciones[j].bloques) {
+            if (a.choca(b)) {
+              resultado.push({ a: inscripciones[i], b: inscripciones[j], x: a, y: b });
+            }
+          }
+        }
+      }
+    }
+    return resultado;
+  }
+
+  todosLosBloques() {
+    return this.inscripciones.flatMap(i => i.bloques);
+  }
+
+  diasEnCampus() {
+    return new Set(this.todosLosBloques().map(b => b.dia)).size;
+  }
+
+  horaMasTemprana() {
+    const bloques = this.todosLosBloques();
+    return bloques.length ? Math.min(...bloques.map(b => b.horaInicio)) : null;
+  }
+
+  horaMasTardia() {
+    const bloques = this.todosLosBloques();
+    return bloques.length ? Math.max(...bloques.map(b => b.horaFin)) : null;
+  }
 }
 
 // ---------- Utilidades ----------
-const hhmm = m => String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0');
+const hhmm = minutos =>
+  String(Math.floor(minutos / 60)).padStart(2, '0') + ':' +
+  String(minutos % 60).padStart(2, '0');
+
+function hora12(minutos) {
+  const hora24 = Math.floor(minutos / 60) % 24;
+  const minutosHora = minutos % 60;
+  const periodo = hora24 < 12 ? 'a. m.' : 'p. m.';
+  const hora = hora24 % 12 || 12;
+  return hora + ':' + String(minutosHora).padStart(2, '0') + ' ' + periodo;
+}
 
 // Restaura en memoria los valores predeterminados omitidos del JSON compacto.
 function completarBloque(bloque, tipo) {
@@ -60,7 +119,9 @@ function completarBloque(bloque, tipo) {
 }
 
 function completarDatos(datos) {
-  for (const lugar of datos.lugares) lugar.edificio ??= '';
+  for (const lugar of datos.lugares) {
+    lugar.edificio ??= '';
+  }
 
   for (const materia of datos.materias) {
     materia.notas ??= '';
@@ -85,12 +146,24 @@ function completarDatos(datos) {
     }
   }
 }
-const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
-const INI = 6 * 60, FIN = 20 * 60, PX_H = 44;
-const MAX_CREDITOS_GENERAL = 18, MAX_CREDITOS_ABSOLUTO = 20;
+
+const el = (tag, cls, texto) => {
+  const elemento = document.createElement(tag);
+  if (cls) elemento.className = cls;
+  if (texto != null) elemento.textContent = texto;
+  return elemento;
+};
+
+const INI = 6 * 60;
+const FIN = 22 * 60;
+const PX_H = 44;
+const MAX_CREDITOS_GENERAL = 18;
+const MAX_CREDITOS_ABSOLUTO = 20;
 
 function creditosDe(materia) {
-  return Number.isInteger(materia.creditos) && materia.creditos > 0 ? materia.creditos : null;
+  return Number.isInteger(materia.creditos) && materia.creditos > 0
+    ? materia.creditos
+    : null;
 }
 
 function totalCreditos() {
@@ -102,199 +175,465 @@ function totalCreditos() {
   return total;
 }
 
-let DATOS = null, LUGARES = {}, ELEGIDAS = new Map();   // codigo -> {grupo, sub}
+let DATOS = null;
+let LUGARES = {};
+let ELEGIDAS = new Map();
 const horario = new HorarioArmado();
 
 // ¿'codigo' depende (directa o indirectamente) de 'objetivo'?
 function dependeDe(codigo, objetivo, visto = new Set()) {
-  if (visto.has(codigo)) return false; visto.add(codigo);
-  const m = DATOS.materias.find(x => x.codigo === codigo);
-  if (!m) return false;
-  return (m.prerrequisitos || []).some(p => p === objetivo || dependeDe(p, objetivo, visto));
+  if (visto.has(codigo)) return false;
+  visto.add(codigo);
+  const materia = DATOS.materias.find(m => m.codigo === codigo);
+  if (!materia) return false;
+  return (materia.prerrequisitos || []).some(prerrequisito =>
+    prerrequisito === objetivo || dependeDe(prerrequisito, objetivo, visto)
+  );
 }
-// Si no se puede marcar 'codigo' junto a lo ya elegido, devuelve el motivo; si sí se puede, ''
+
 function motivoBloqueo(codigo) {
   for (const otra of ELEGIDAS.keys()) {
     if (otra === codigo) continue;
-    const nom = DATOS.materias.find(x => x.codigo === otra).nombre;
-    if (dependeDe(codigo, otra)) return 'Requiere ' + nom + ' (no se pueden a la vez)';
-    if (dependeDe(otra, codigo)) return 'Es prerrequisito de ' + nom + ' (no se pueden a la vez)';
+    const materiaOtra = DATOS.materias.find(m => m.codigo === otra);
+    if (!materiaOtra) continue;
+    if (dependeDe(codigo, otra)) {
+      return 'Requiere ' + materiaOtra.nombre + ' (no se pueden a la vez)';
+    }
+    if (dependeDe(otra, codigo)) {
+      return 'Es prerrequisito de ' + materiaOtra.nombre + ' (no se pueden a la vez)';
+    }
   }
   return '';
 }
 
-function subgruposValidos(g) { return g.subgrupos.filter(s => s.existeEnPractica); }
+function subgruposValidos(grupo) {
+  return grupo.subgrupos.filter(subgrupo => subgrupo.existeEnPractica);
+}
+
+function crearInscripcion(materia, grupo, subgrupo) {
+  return new Inscripcion(materia, grupo, subgrupo, LUGARES);
+}
+
+// Devuelve el primer cruce de una inscripción candidata con las ya elegidas.
+// Se excluye la propia materia cuando el usuario cambia su grupo o laboratorio.
+function buscarCruce(inscripcionCandidata, codigoExcluir) {
+  for (const [codigo, seleccion] of ELEGIDAS) {
+    if (codigo === codigoExcluir) continue;
+
+    const materiaExistente = DATOS.materias.find(m => m.codigo === codigo);
+    if (!materiaExistente) continue;
+    const grupoExistente = materiaExistente.grupos.find(g => g.numero === seleccion.grupo);
+    if (!grupoExistente) continue;
+    const subgrupoExistente = grupoExistente.subgrupos.find(s => s.numero === seleccion.sub) || null;
+    const inscripcionExistente = crearInscripcion(materiaExistente, grupoExistente, subgrupoExistente);
+
+    for (const bloqueNuevo of inscripcionCandidata.bloques) {
+      for (const bloqueExistente of inscripcionExistente.bloques) {
+        if (bloqueNuevo.choca(bloqueExistente)) {
+          return {
+            materia: materiaExistente,
+            dia: bloqueNuevo.dia,
+            inicio: Math.max(bloqueNuevo.horaInicio, bloqueExistente.horaInicio),
+            fin: Math.min(bloqueNuevo.horaFin, bloqueExistente.horaFin)
+          };
+        }
+      }
+    }
+  }
+  return null;
+}
+
+// Busca una combinación de grupo y laboratorio que no cruce con lo ya elegido.
+function buscarCombinacionCompatible(materia, numeroGrupo = null) {
+  for (const grupo of materia.grupos) {
+    if (numeroGrupo !== null && grupo.numero !== numeroGrupo) continue;
+    if (grupo.estado === 'no_se_activara') continue;
+
+    const subgrupos = subgruposValidos(grupo);
+    const opciones = subgrupos.length ? subgrupos : [null];
+
+    for (const subgrupo of opciones) {
+      const candidata = crearInscripcion(materia, grupo, subgrupo);
+      if (!buscarCruce(candidata, materia.codigo)) {
+        return { grupo, subgrupo };
+      }
+    }
+  }
+  return null;
+}
+
+function puedeSeleccionar(materia) {
+  return creditosDe(materia) !== null &&
+    totalCreditos() + creditosDe(materia) <= MAX_CREDITOS_ABSOLUTO &&
+    !motivoBloqueo(materia.codigo) &&
+    buscarCombinacionCompatible(materia) !== null;
+}
 
 function elegir(codigo, on) {
-  if (!on) { ELEGIDAS.delete(codigo); }
-  else {
-    const m = DATOS.materias.find(x => x.codigo === codigo);
-    if (!m || creditosDe(m) === null || totalCreditos() + creditosDe(m) > MAX_CREDITOS_ABSOLUTO) {
+  if (!on) {
+    ELEGIDAS.delete(codigo);
+  } else {
+    const materia = DATOS.materias.find(m => m.codigo === codigo);
+    if (!materia || !puedeSeleccionar(materia)) {
       refrescar();
       return;
     }
-    const g = m.grupos[0], subs = subgruposValidos(g);
-    ELEGIDAS.set(codigo, { grupo: g.numero, sub: subs.length ? subs[0].numero : null });
+
+    const combinacion = buscarCombinacionCompatible(materia);
+    if (!combinacion) {
+      refrescar();
+      return;
+    }
+
+    ELEGIDAS.set(codigo, {
+      grupo: combinacion.grupo.numero,
+      sub: combinacion.subgrupo ? combinacion.subgrupo.numero : null
+    });
   }
   refrescar();
 }
 
 function refrescar() {
   horario.limpiar();
-  for (const [codigo, sel] of ELEGIDAS) {
-    const m = DATOS.materias.find(x => x.codigo === codigo);
-    const g = m.grupos.find(x => x.numero === sel.grupo);
-    const s = g.subgrupos.find(x => x.numero === sel.sub) || null;
-    horario.agregar(new Inscripcion(m, g, s, LUGARES));
+  for (const [codigo, seleccion] of ELEGIDAS) {
+    const materia = DATOS.materias.find(m => m.codigo === codigo);
+    const grupo = materia.grupos.find(g => g.numero === seleccion.grupo);
+    if (!grupo) continue;
+    const subgrupo = grupo.subgrupos.find(s => s.numero === seleccion.sub) || null;
+    horario.agregar(crearInscripcion(materia, grupo, subgrupo));
   }
-  try { localStorage.setItem('horario_unillanos', JSON.stringify([...ELEGIDAS])); } catch (e) {}
-  dibujarLista(); dibujarGrilla(); dibujarResumen();
+
+  try {
+    localStorage.setItem('horario_unillanos', JSON.stringify([...ELEGIDAS]));
+  } catch (e) {}
+
+  dibujarLista();
+  dibujarGrilla();
+  dibujarResumen();
 }
 
-// ---------- Lista de materias (se genera sola desde el JSON) ----------
+// ---------- Lista de materias ----------
 function dibujarLista() {
-  const cont = document.getElementById('lista'); 
-  const abiertos = new Set([...cont.querySelectorAll('details[open]')].map(d => d.dataset.sem));
-  cont.textContent = '';
-  const semestres = [...new Set(DATOS.materias.map(m => m.semestre))].sort((a, b) => a - b);
+  const contenedor = document.getElementById('lista');
+  const abiertos = new Set(
+    [...contenedor.querySelectorAll('details[open]')].map(detalle => detalle.dataset.sem)
+  );
+  contenedor.textContent = '';
+
+  const semestres = [...new Set(DATOS.materias.map(m => m.semestre))]
+    .sort((a, b) => a - b);
   const creditosActuales = totalCreditos();
-  for (const sem of semestres) {
-    const det = el('details'); det.dataset.sem = sem;
-    if (abiertos.has(String(sem)) || (abiertos.size === 0 && sem === 1)) det.open = true;
-    const nSel = DATOS.materias.filter(m => m.semestre === sem && ELEGIDAS.has(m.codigo)).length;
-    det.appendChild(el('summary', null, 'Semestre ' + sem + (nSel ? ' · ' + nSel + ' elegida(s)' : '')));
-    for (const m of DATOS.materias.filter(x => x.semestre === sem)) {
-      const caja = el('div', 'materia');
-      const lab = el('label', 'titulo');
-      const cb = el('input'); cb.type = 'checkbox'; cb.checked = ELEGIDAS.has(m.codigo);
-      const bloqueo = cb.checked ? '' : motivoBloqueo(m.codigo);
-      const creditosMateria = creditosDe(m);
-      const sinCreditos = creditosMateria === null;
-      const superaLimite = !cb.checked && !sinCreditos && creditosActuales + creditosMateria > MAX_CREDITOS_ABSOLUTO;
-      if (bloqueo || superaLimite || sinCreditos) { cb.disabled = true; caja.classList.add('bloqueada'); }
-      cb.addEventListener('change', () => elegir(m.codigo, cb.checked));
-      const textoCreditos = sinCreditos ? 'créditos sin definir' : creditosMateria + (creditosMateria === 1 ? ' crédito' : ' créditos');
-      lab.append(cb, document.createTextNode(' ' + m.nombre + ' · ' + textoCreditos));
-      caja.appendChild(lab);
-      if (bloqueo) caja.appendChild(el('div', 'nota', '🔒 ' + bloqueo));
-      if (superaLimite) caja.appendChild(el('div', 'nota', '⛔ Añadir esta materia superaría el máximo de 20 créditos.'));
-      if (sinCreditos) caja.appendChild(el('div', 'nota', '⛔ No se puede seleccionar hasta registrar sus créditos.'));
-      const sel = ELEGIDAS.get(m.codigo);
-      if (sel) {
-        const fila = el('div', 'selectores');
-        const sg = el('select');
-        for (const g of m.grupos) { const o = el('option', null, 'Grupo ' + g.numero); o.value = g.numero; sg.appendChild(o); }
-        sg.value = sel.grupo;
-        sg.addEventListener('change', () => {
-          const g = m.grupos.find(x => x.numero === +sg.value), subs = subgruposValidos(g);
-          ELEGIDAS.set(m.codigo, { grupo: g.numero, sub: subs.length ? subs[0].numero : null }); refrescar();
-        });
-        fila.appendChild(sg);
-        const g = m.grupos.find(x => x.numero === sel.grupo), subs = subgruposValidos(g);
-        if (subs.length) {
-          const ss = el('select');
-          for (const s of subs) { const o = el('option', null, 'Lab.' + s.numero); o.value = s.numero; ss.appendChild(o); }
-          ss.value = sel.sub;
-          ss.addEventListener('change', () => { sel.sub = +ss.value; refrescar(); });
-          fila.appendChild(ss);
-        }
-        caja.appendChild(fila);
-        if (g.estado !== 'abierto' || g.notas) caja.appendChild(el('div', 'aviso-grupo', '⚠ ' + (g.notas || 'Grupo reservado.')));
-        if (m.notas) caja.appendChild(el('div', 'nota', m.notas));
-      }
-      det.appendChild(caja);
+
+  for (const semestre of semestres) {
+    const detalle = el('details');
+    detalle.dataset.sem = semestre;
+    if (abiertos.has(String(semestre)) || (abiertos.size === 0 && semestre === 1)) {
+      detalle.open = true;
     }
-    cont.appendChild(det);
+
+    const seleccionadas = DATOS.materias.filter(m =>
+      m.semestre === semestre && ELEGIDAS.has(m.codigo)
+    ).length;
+    detalle.appendChild(el(
+      'summary',
+      null,
+      'Semestre ' + semestre + (seleccionadas ? ' · ' + seleccionadas + ' elegida(s)' : '')
+    ));
+
+    for (const materia of DATOS.materias.filter(m => m.semestre === semestre)) {
+      const caja = el('div', 'materia');
+      const etiqueta = el('label', 'titulo');
+      const checkbox = el('input');
+      checkbox.type = 'checkbox';
+      checkbox.checked = ELEGIDAS.has(materia.codigo);
+
+      const bloqueo = checkbox.checked ? '' : motivoBloqueo(materia.codigo);
+      const creditosMateria = creditosDe(materia);
+      const sinCreditos = creditosMateria === null;
+      const superaLimite = !checkbox.checked && !sinCreditos &&
+        creditosActuales + creditosMateria > MAX_CREDITOS_ABSOLUTO;
+      const sinGrupoCompatible = !checkbox.checked && !sinCreditos &&
+        !bloqueo && !superaLimite && buscarCombinacionCompatible(materia) === null;
+
+      if (!checkbox.checked && (bloqueo || sinCreditos || superaLimite || sinGrupoCompatible)) {
+        checkbox.disabled = true;
+        caja.classList.add('bloqueada');
+      }
+      if (sinCreditos) checkbox.title = 'Créditos de esta materia sin definir.';
+      else if (superaLimite) checkbox.title = 'Superaría el máximo de 20 créditos.';
+      else if (sinGrupoCompatible) checkbox.title = 'Todos los grupos disponibles tienen cruces de horario.';
+
+      checkbox.addEventListener('change', () => elegir(materia.codigo, checkbox.checked));
+      const textoCreditos = sinCreditos
+        ? 'créditos sin definir'
+        : creditosMateria + (creditosMateria === 1 ? ' crédito' : ' créditos');
+      etiqueta.append(checkbox, document.createTextNode(' ' + materia.nombre + ' · ' + textoCreditos));
+      caja.appendChild(etiqueta);
+
+      if (bloqueo) caja.appendChild(el('div', 'nota', '🔒 ' + bloqueo));
+
+      const seleccion = ELEGIDAS.get(materia.codigo);
+      if (seleccion) {
+        const fila = el('div', 'selectores');
+        const selectorGrupo = el('select');
+
+        for (const grupo of materia.grupos) {
+          const opcion = el('option', null,
+            'Grupo ' + grupo.numero + (grupo.descripcion ? ' · ' + grupo.descripcion : '')
+          );
+          opcion.value = grupo.numero;
+          opcion.disabled = grupo.estado === 'no_se_activara' ||
+            buscarCombinacionCompatible(materia, grupo.numero) === null;
+          selectorGrupo.appendChild(opcion);
+        }
+
+        selectorGrupo.value = seleccion.grupo;
+        selectorGrupo.addEventListener('change', () => {
+          const grupo = materia.grupos.find(g => g.numero === Number(selectorGrupo.value));
+          if (!grupo || grupo.estado === 'no_se_activara') {
+            refrescar();
+            return;
+          }
+          const combinacion = buscarCombinacionCompatible(materia, grupo.numero);
+          if (!combinacion) {
+            refrescar();
+            return;
+          }
+          ELEGIDAS.set(materia.codigo, {
+            grupo: combinacion.grupo.numero,
+            sub: combinacion.subgrupo ? combinacion.subgrupo.numero : null
+          });
+          refrescar();
+        });
+        fila.appendChild(selectorGrupo);
+
+        const grupoActual = materia.grupos.find(g => g.numero === seleccion.grupo);
+        const subgrupos = subgruposValidos(grupoActual);
+        if (subgrupos.length) {
+          const selectorSubgrupo = el('select');
+          for (const subgrupo of subgrupos) {
+            const opcion = el('option', null, 'Lab.' + subgrupo.numero);
+            opcion.value = subgrupo.numero;
+            const candidata = crearInscripcion(materia, grupoActual, subgrupo);
+            opcion.disabled = Boolean(buscarCruce(candidata, materia.codigo));
+            selectorSubgrupo.appendChild(opcion);
+          }
+          selectorSubgrupo.value = seleccion.sub;
+          selectorSubgrupo.addEventListener('change', () => {
+            const subgrupo = grupoActual.subgrupos.find(s => s.numero === Number(selectorSubgrupo.value));
+            if (!subgrupo || buscarCruce(crearInscripcion(materia, grupoActual, subgrupo), materia.codigo)) {
+              refrescar();
+              return;
+            }
+            ELEGIDAS.set(materia.codigo, { grupo: grupoActual.numero, sub: subgrupo.numero });
+            refrescar();
+          });
+          fila.appendChild(selectorSubgrupo);
+        }
+
+        caja.appendChild(fila);
+        if (grupoActual.estado !== 'abierto' || grupoActual.notas) {
+          caja.appendChild(el('div', 'aviso-grupo', '⚠ ' + (grupoActual.notas || 'Grupo reservado.')));
+        }
+        if (materia.notas) caja.appendChild(el('div', 'nota', materia.notas));
+      }
+
+      detalle.appendChild(caja);
+    }
+    contenedor.appendChild(detalle);
   }
 }
 
 // ---------- Grilla semanal ----------
 function color(codigo) {
-  const i = DATOS.materias.findIndex(m => m.codigo === codigo);
-  return 'hsl(' + ((i * 47) % 360) + ',55%,82%)';
+  const indice = DATOS.materias.findIndex(m => m.codigo === codigo);
+  return 'hsl(' + ((indice * 47) % 360) + ',55%,82%)';
 }
+
 function dibujarGrilla() {
-  const cont = document.getElementById('grilla'); cont.textContent = '';
+  const contenedor = document.getElementById('grilla');
+  contenedor.textContent = '';
   const alto = (FIN - INI) / 60 * PX_H;
-  const cab = el('div', 'fila-cab'); cab.appendChild(el('div', 'esq'));
-  for (const d of DIAS) cab.appendChild(el('div', 'dia-cab', DIA_CORTO[d]));
-  cont.appendChild(cab);
-  const cuerpo = el('div', 'cuerpo'); cuerpo.style.height = alto + 'px';
-  const horas = el('div', 'col-horas');
-  for (let h = INI; h < FIN; h += 60) { const e = el('div', 'hora', hhmm(h)); e.style.height = PX_H + 'px'; horas.appendChild(e); }
-  cuerpo.appendChild(horas);
-  const choques = horario.conflictos(), enChoque = new Set();
-  choques.forEach(c => { enChoque.add(c.x); enChoque.add(c.y); });
-  for (const d of DIAS) {
-    const col = el('div', 'col-dia');
-    for (let h = INI; h < FIN; h += 60) { const l = el('div', 'linea'); l.style.top = ((h - INI) / 60 * PX_H) + 'px'; col.appendChild(l); }
-    for (const insc of horario.inscripciones) for (const b of insc.bloques.filter(x => x.dia === d)) {
-      const e = el('div', 'bloque' + (enChoque.has(b) ? ' choque' : ''));
-      e.style.top = ((b.horaInicio - INI) / 60 * PX_H) + 'px';
-      e.style.height = ((b.horaFin - b.horaInicio) / 60 * PX_H - 2) + 'px';
-      e.style.background = color(insc.materia.codigo);
-      e.appendChild(el('strong', null, insc.materia.nombre));
-      e.appendChild(el('div', null, (b.tipo === 'LABORATORIO' ? 'Lab.' + insc.subgrupo.numero : 'Teoría') + ' · G.' + insc.grupo.numero));
-      e.appendChild(el('div', null, hhmm(b.horaInicio) + '–' + hhmm(b.horaFin)));
-      e.appendChild(el('div', null, b.salonMostrado()));
-      col.appendChild(e);
-    }
-    cuerpo.appendChild(col);
+
+  const cabecera = el('div', 'fila-cab');
+  cabecera.appendChild(el('div', 'esq'));
+  for (const dia of DIAS) {
+    cabecera.appendChild(el('div', 'dia-cab', DIA_NOMBRE[dia]));
   }
-  cont.appendChild(cuerpo);
+  contenedor.appendChild(cabecera);
+
+  const cuerpo = el('div', 'cuerpo');
+  cuerpo.style.height = alto + 'px';
+  const horas = el('div', 'col-horas');
+
+  for (let hora = INI; hora < FIN; hora += 60) {
+    const etiqueta = el('div', 'hora', hora12(hora));
+    etiqueta.style.height = PX_H + 'px';
+    horas.appendChild(etiqueta);
+  }
+  const ultimaHora = el('div', 'hora hora-final', hora12(FIN));
+  horas.appendChild(ultimaHora);
+  cuerpo.appendChild(horas);
+
+  for (const dia of DIAS) {
+    const columna = el('div', 'col-dia');
+
+    for (let hora = INI; hora <= FIN; hora += 60) {
+      const linea = el('div', 'linea');
+      linea.style.top = ((hora - INI) / 60 * PX_H) + 'px';
+      columna.appendChild(linea);
+    }
+
+    for (const inscripcion of horario.inscripciones) {
+      for (const bloque of inscripcion.bloques.filter(b => b.dia === dia)) {
+        const elemento = el('div', 'bloque');
+        elemento.style.top = ((bloque.horaInicio - INI) / 60 * PX_H) + 'px';
+        elemento.style.height = ((bloque.horaFin - bloque.horaInicio) / 60 * PX_H - 2) + 'px';
+        elemento.style.background = color(inscripcion.materia.codigo);
+        elemento.appendChild(el('strong', null, inscripcion.materia.nombre));
+        elemento.appendChild(el(
+          'div',
+          null,
+          (bloque.tipo === 'LABORATORIO' ? 'Lab.' + inscripcion.subgrupo.numero : 'Teoría') +
+            ' · G.' + inscripcion.grupo.numero
+        ));
+        elemento.appendChild(el('div', null, hora12(bloque.horaInicio) + '–' + hora12(bloque.horaFin)));
+        elemento.appendChild(el('div', null, bloque.salonMostrado()));
+        columna.appendChild(elemento);
+      }
+    }
+    cuerpo.appendChild(columna);
+  }
+
+  contenedor.appendChild(cuerpo);
 }
 
 function dibujarResumen() {
-  const r = document.getElementById('resumen'); r.textContent = '';
+  const resumen = document.getElementById('resumen');
+  resumen.textContent = '';
   const creditos = totalCreditos();
-  r.appendChild(el('h3', 'creditos-resumen', 'Créditos inscritos: ' + creditos + ' / ' + (creditos > MAX_CREDITOS_GENERAL ? MAX_CREDITOS_ABSOLUTO : MAX_CREDITOS_GENERAL)));
+  resumen.appendChild(el(
+    'h3',
+    'creditos-resumen',
+    'Créditos inscritos: ' + creditos + ' / ' +
+      (creditos > MAX_CREDITOS_GENERAL ? MAX_CREDITOS_ABSOLUTO : MAX_CREDITOS_GENERAL)
+  ));
+
   if (creditos > MAX_CREDITOS_GENERAL) {
-    r.appendChild(el('div', 'aviso-creditos', '⚠ Este horario suma ' + creditos + ' créditos. Solo podrás inscribir estas materias tal cual si tu promedio ponderado acumulado de carrera es igual o superior a 4,0. La página no consulta ni verifica tu promedio.'));
+    resumen.appendChild(el(
+      'div',
+      'aviso-creditos',
+      'Este horario de ' + creditos + ' créditos solo se puede inscribir con promedio ponderado general igual o superior a 4,0.'
+    ));
+  }
+
+  if (!horario.inscripciones.length) {
+    resumen.appendChild(el('p', null, 'Elige materias en la lista de la izquierda.'));
+    return;
+  }
+
+  const conflictos = horario.conflictos();
+  if (conflictos.length) {
+    resumen.appendChild(el('h3', 'mal', '⛔ Choques (' + conflictos.length + ')'));
+    const lista = el('ul');
+    for (const conflicto of conflictos) {
+      lista.appendChild(el(
+        'li',
+        null,
+        conflicto.a.materia.nombre + ' ↔ ' + conflicto.b.materia.nombre + ' · ' +
+          DIA_NOMBRE[conflicto.x.dia] + ' ' +
+          hora12(Math.max(conflicto.x.horaInicio, conflicto.y.horaInicio)) + '–' +
+          hora12(Math.min(conflicto.x.horaFin, conflicto.y.horaFin))
+      ));
+    }
+    resumen.appendChild(lista);
   } else {
-    r.appendChild(el('p', 'nota', 'El límite general es de 18 créditos. Con promedio ponderado acumulado de carrera igual o superior a 4,0, puedes inscribir hasta 20.'));
+    resumen.appendChild(el('h3', 'bien', '✔ Sin choques'));
   }
-  if (!horario.inscripciones.length) { r.appendChild(el('p', null, 'Elige materias en la lista de la izquierda.')); return; }
-  const ch = horario.conflictos();
-  if (ch.length) {
-    r.appendChild(el('h3', 'mal', '⛔ Choques (' + ch.length + ')'));
-    const ul = el('ul');
-    for (const c of ch) ul.appendChild(el('li', null, c.a.materia.nombre + ' ↔ ' + c.b.materia.nombre + ' · ' + DIA_CORTO[c.x.dia] + ' ' + hhmm(Math.max(c.x.horaInicio, c.y.horaInicio)) + '–' + hhmm(Math.min(c.x.horaFin, c.y.horaFin))));
-    r.appendChild(ul);
-  } else r.appendChild(el('h3', 'bien', '✔ Sin choques'));
-  const t = horario.horaMasTemprana(), f = horario.horaMasTardia();
-  r.appendChild(el('p', null, 'Días en el campus: ' + horario.diasEnCampus() + ' · Entras desde: ' + hhmm(t) + ' · Sales hasta: ' + hhmm(f) + (f > 18 * 60 ? ' (después de la última ruta de las 18:00)' : '')));
+
+  const temprana = horario.horaMasTemprana();
+  const tardia = horario.horaMasTardia();
+  resumen.appendChild(el(
+    'p',
+    null,
+    'Días en el campus: ' + horario.diasEnCampus() +
+      ' · Entras desde: ' + hora12(temprana) +
+      ' · Sales hasta: ' + hora12(tardia) +
+      (tardia > 18 * 60 ? ' (después de la última ruta de las 6:00 p. m.)' : '')
+  ));
+
   const tabla = el('table');
-  const th = el('tr'); ['Materia', 'Créditos', 'Grupo', 'Salones'].forEach(x => th.appendChild(el('th', null, x))); tabla.appendChild(th);
-  for (const i of horario.inscripciones) {
-    const tr = el('tr');
-    tr.appendChild(el('td', null, i.materia.nombre));
-    tr.appendChild(el('td', null, String(i.materia.creditos)));
-    tr.appendChild(el('td', null, 'G.' + i.grupo.numero + (i.subgrupo ? ' Lab.' + i.subgrupo.numero : '')));
-    const salones = [...new Set(i.bloques.map(b => (b.tipo === 'LABORATORIO' ? 'Lab: ' : 'Teoría: ') + b.salonMostrado()))];
-    tr.appendChild(el('td', null, salones.join(' · ')));
-    tabla.appendChild(tr);
+  const encabezado = el('tr');
+  ['Materia', 'Créditos', 'Grupo', 'Salones'].forEach(titulo => {
+    encabezado.appendChild(el('th', null, titulo));
+  });
+  tabla.appendChild(encabezado);
+
+  for (const inscripcion of horario.inscripciones) {
+    const fila = el('tr');
+    fila.appendChild(el('td', null, inscripcion.materia.nombre));
+    fila.appendChild(el('td', null, String(inscripcion.materia.creditos)));
+    fila.appendChild(el(
+      'td',
+      null,
+      'G.' + inscripcion.grupo.numero +
+        (inscripcion.subgrupo ? ' Lab.' + inscripcion.subgrupo.numero : '')
+    ));
+    const salones = [...new Set(inscripcion.bloques.map(b =>
+      (b.tipo === 'LABORATORIO' ? 'Lab: ' : 'Teoría: ') + b.salonMostrado()
+    ))];
+    fila.appendChild(el('td', null, salones.join(' · ')));
+    tabla.appendChild(fila);
   }
-  r.appendChild(tabla);
+  resumen.appendChild(tabla);
 }
 
 // ---------- Carga automática desde materias.json ----------
-fetch('materias.json').then(r => r.json()).then(d => {
-  completarDatos(d);
-  DATOS = d; LUGARES = Object.fromEntries(d.lugares.map(l => [l.id, l.nombre]));
-  document.getElementById('meta').textContent = d.programa + ' · ' + d.periodo + ' · actualizado ' + d.ultimaActualizacion;
-  document.getElementById('aviso').textContent = d.aviso;
+fetch('materias.json').then(respuesta => respuesta.json()).then(datos => {
+  completarDatos(datos);
+  DATOS = datos;
+  LUGARES = Object.fromEntries(datos.lugares.map(lugar => [lugar.id, lugar.nombre]));
+
+  document.getElementById('meta').textContent =
+    datos.programa + ' · ' + datos.periodo + ' · actualizado ' + datos.ultimaActualizacion;
+  document.getElementById('aviso').textContent = datos.aviso;
+
   try {
-    const g = JSON.parse(localStorage.getItem('horario_unillanos') || '[]');
+    const guardadas = JSON.parse(localStorage.getItem('horario_unillanos') || '[]');
     let creditosRestaurados = 0;
-    for (const [c, s] of g) {
-      const m = d.materias.find(x => x.codigo === c);
-      if (!m || !m.grupos.some(x => x.numero === s.grupo)) continue;
-      const creditosMateria = creditosDe(m);
-      if (creditosMateria === null || creditosRestaurados + creditosMateria > MAX_CREDITOS_ABSOLUTO || motivoBloqueo(c)) continue;
-      ELEGIDAS.set(c, s);
+
+    for (const [codigo, seleccion] of guardadas) {
+      const materia = datos.materias.find(m => m.codigo === codigo);
+      if (!materia || motivoBloqueo(codigo)) continue;
+
+      const grupo = materia.grupos.find(g => g.numero === seleccion.grupo);
+      if (!grupo || grupo.estado === 'no_se_activara') continue;
+
+      const subgrupos = subgruposValidos(grupo);
+      const subgrupo = subgrupos.find(s => s.numero === seleccion.sub) ||
+        (subgrupos.length ? subgrupos[0] : null);
+      const creditosMateria = creditosDe(materia);
+      if (creditosMateria === null || creditosRestaurados + creditosMateria > MAX_CREDITOS_ABSOLUTO) {
+        continue;
+      }
+
+      const candidata = crearInscripcion(materia, grupo, subgrupo);
+      if (buscarCruce(candidata, codigo)) continue;
+
+      ELEGIDAS.set(codigo, {
+        grupo: grupo.numero,
+        sub: subgrupo ? subgrupo.numero : null
+      });
       creditosRestaurados += creditosMateria;
     }
   } catch (e) {}
+
   refrescar();
-}).catch(e => { document.getElementById('aviso').textContent = 'No se pudo cargar materias.json: ' + e; });
-document.getElementById('limpiar').addEventListener('click', () => { ELEGIDAS.clear(); refrescar(); });
+}).catch(error => {
+  document.getElementById('aviso').textContent = 'No se pudo cargar materias.json: ' + error;
+});
+
+document.getElementById('limpiar').addEventListener('click', () => {
+  ELEGIDAS.clear();
+  refrescar();
+});

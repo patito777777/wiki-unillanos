@@ -2,7 +2,7 @@
   "programa": "Ingeniería de Sistemas",
   "periodo": "2027-1",
   "ultimaActualizacion": "2026-12-13",
-  "aviso": "Horario ilustrativo para Ingeniería de Sistemas. Los horarios de los semestres 2 a 7 se actualizaron con las capturas del SIAU para 2027-1; esta página no es el SIAU. Los salones de teoría de Bases de Datos, Sistemas Operativos y Optimización se ignoran porque no corresponden con las salas de informática utilizadas; se conservan las ubicaciones reales reportadas. El semestre 1 no está actualizado y conserva los datos anteriores. Los salones pueden cambiar. Se omitió Física Mecánica G.2 porque el SIAU indica que no se activará en 2027-1.",
+  "aviso": "Horario ilustrativo hecho por estudiantes. No es el SIAU. Los datos de salas son aportados por estudiantes y pueden cambiar.",
   "lugares": [
     {
       "id": "sala_a",
@@ -524,7 +524,6 @@
       "grupos": [
         {
           "numero": 1,
-          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "LUNES",
@@ -604,7 +603,6 @@
         },
         {
           "numero": 3,
-          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "MARTES",
@@ -663,7 +661,6 @@
       "grupos": [
         {
           "numero": 1,
-          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "JUEVES",
@@ -717,7 +714,6 @@
         },
         {
           "numero": 3,
-          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "MIERCOLES",
@@ -781,7 +777,6 @@
       "grupos": [
         {
           "numero": 1,
-          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "LUNES",
@@ -809,7 +804,6 @@
         },
         {
           "numero": 3,
-          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "LUNES",
@@ -850,7 +844,6 @@
       "grupos": [
         {
           "numero": 1,
-          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "MARTES",
@@ -892,7 +885,6 @@
         },
         {
           "numero": 3,
-          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "JUEVES",
@@ -923,7 +915,6 @@
       "grupos": [
         {
           "numero": 1,
-          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "LUNES",
@@ -971,7 +962,6 @@
         },
         {
           "numero": 3,
-          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "LUNES",
@@ -1032,7 +1022,6 @@
       "grupos": [
         {
           "numero": 1,
-          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "MARTES",
@@ -1112,7 +1101,6 @@
         },
         {
           "numero": 3,
-          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "MARTES",
@@ -1171,7 +1159,6 @@
       "grupos": [
         {
           "numero": 1,
-          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "MARTES",
@@ -1237,7 +1224,6 @@
         },
         {
           "numero": 3,
-          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "SABADO",
@@ -1289,7 +1275,6 @@
       "grupos": [
         {
           "numero": 1,
-          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "MARTES",
@@ -1317,7 +1302,6 @@
         },
         {
           "numero": 3,
-          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "LUNES",
@@ -1359,7 +1343,6 @@
       "grupos": [
         {
           "numero": 1,
-          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "LUNES",
@@ -1407,7 +1390,6 @@
         },
         {
           "numero": 3,
-          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "MARTES",
@@ -1468,14 +1450,13 @@
       "grupos": [
         {
           "numero": 1,
-          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "LUNES",
               "horaInicio": 960,
               "horaFin": 1080,
               "salonSiau": "SALA 2",
-              "idLugarReal": "audiovisuales_2",
+              "idLugarReal": "sala_gc1",
               "fuenteSalon": "estudiante"
             },
             {
@@ -1483,7 +1464,7 @@
               "horaInicio": 960,
               "horaFin": 1080,
               "salonSiau": "SALA 2",
-              "idLugarReal": "audiovisuales_2",
+              "idLugarReal": "sala_gc1",
               "fuenteSalon": "estudiante"
             }
           ],
@@ -1516,7 +1497,6 @@
         },
         {
           "numero": 2,
-          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "LUNES",
@@ -1554,8 +1534,7 @@
       "prerrequisitos": [
         "603301"
       ],
-      "prerrequisitosConfirmados": true,
-      "notas": "Las aulas de teoría publicadas por el SIAU se ignoran: estas clases se realizan en salas de informática. Se conserva la ubicación real reportada previamente por estudiantes."
+      "prerrequisitosConfirmados": true
     },
     {
       "codigo": "603402",
@@ -1566,7 +1545,6 @@
       "grupos": [
         {
           "numero": 1,
-          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "MARTES",
@@ -1614,7 +1592,6 @@
         },
         {
           "numero": 2,
-          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "LUNES",
@@ -1653,8 +1630,7 @@
         "603301",
         "603302"
       ],
-      "prerrequisitosConfirmados": true,
-      "notas": "Las aulas de teoría publicadas por el SIAU se ignoran: estas clases se realizan en salas de informática. Se conserva la ubicación real reportada previamente por estudiantes."
+      "prerrequisitosConfirmados": true
     },
     {
       "codigo": "603403",
@@ -1665,7 +1641,6 @@
       "grupos": [
         {
           "numero": 1,
-          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "MARTES",
@@ -1686,7 +1661,6 @@
         },
         {
           "numero": 2,
-          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "MARTES",
@@ -1720,7 +1694,6 @@
       "grupos": [
         {
           "numero": 1,
-          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "LUNES",
@@ -1748,7 +1721,6 @@
         },
         {
           "numero": 2,
-          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "LUNES",
@@ -1789,7 +1761,6 @@
       "grupos": [
         {
           "numero": 1,
-          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "MARTES",
@@ -1830,7 +1801,6 @@
         },
         {
           "numero": 2,
-          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "VIERNES",
@@ -2331,8 +2301,7 @@
       "prerrequisitos": [
         "603504"
       ],
-      "prerrequisitosConfirmados": true,
-      "notas": "Las aulas de teoría publicadas por el SIAU se ignoran: estas clases se realizan en salas de informática. Se conserva la ubicación real reportada previamente por estudiantes."
+      "prerrequisitosConfirmados": true
     },
     {
       "codigo": "603605",

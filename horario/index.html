@@ -25,10 +25,13 @@ select{font:inherit;padding:2px 4px;background:var(--card);color:var(--fg);borde
 .bloqueada{opacity:.55}
 .nota{margin:2px 0 0 22px;font-size:12px;opacity:.75}
 #grillaCaja{overflow-x:auto}
-.fila-cab,.cuerpo{display:grid;grid-template-columns:44px repeat(6,minmax(110px,1fr));min-width:760px}
+.fila-cab,.cuerpo{display:grid;grid-template-columns:88px repeat(6,minmax(118px,1fr));min-width:900px}
 .dia-cab{text-align:center;font-weight:600;padding:4px}
 .col-dia{position:relative;border-left:1px solid var(--borde)}
-.hora{font-size:11px;opacity:.6;text-align:right;padding-right:4px}
+.col-horas{position:relative}
+.cuerpo{margin-bottom:12px}
+.hora{font-size:11px;opacity:.6;text-align:right;padding-right:6px;white-space:nowrap}
+.hora-final{position:absolute;left:0;right:6px;top:100%;height:auto!important;transform:translateY(-50%)}
 .linea{position:absolute;left:0;right:0;border-top:1px solid var(--borde);opacity:.5}
 .bloque{position:absolute;left:2px;right:2px;border-radius:4px;border:1px solid rgba(0,0,0,.25);padding:2px 4px;font-size:11px;line-height:1.25;overflow:hidden;color:#111}
 .bloque.choque{border:2px solid var(--mal);box-shadow:0 0 0 1px var(--mal) inset;opacity:.92}
@@ -37,7 +40,7 @@ select{font:inherit;padding:2px 4px;background:var(--card);color:var(--fg);borde
 #resumen th,#resumen td{border-bottom:1px solid var(--borde);padding:3px 6px;text-align:left}
 .mal{color:var(--mal)}.bien{color:var(--bien)}
 .creditos-resumen{margin:4px 0}
-.aviso-creditos{margin:8px 0;padding:9px 11px;border:1px solid #a66a12;background:rgba(230,165,52,.13);border-radius:6px;font-size:13px}
+.aviso-creditos{margin:4px 0;font-size:13px;color:var(--mal)}
 button{font:inherit;padding:4px 10px;border:1px solid var(--borde);background:var(--card);color:var(--fg);border-radius:6px;cursor:pointer}
 </style>
 </head>

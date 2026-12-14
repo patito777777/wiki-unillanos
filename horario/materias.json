@@ -1,8 +1,8 @@
 {
   "programa": "Ingeniería de Sistemas",
-  "periodo": "2026-2",
+  "periodo": "2027-1",
   "ultimaActualizacion": "2026-12-13",
-  "aviso": "Horario ilustrativo hecho por estudiantes. No es el SIAU. Los datos de salas son aportados por estudiantes y pueden cambiar.",
+  "aviso": "Horario ilustrativo para Ingeniería de Sistemas. Los horarios de los semestres 2 a 7 se actualizaron con las capturas del SIAU para 2027-1; esta página no es el SIAU. Los salones de teoría de Bases de Datos, Sistemas Operativos y Optimización se ignoran porque no corresponden con las salas de informática utilizadas; se conservan las ubicaciones reales reportadas. El semestre 1 no está actualizado y conserva los datos anteriores. Los salones pueden cambiar. Se omitió Física Mecánica G.2 porque el SIAU indica que no se activará en 2027-1.",
   "lugares": [
     {
       "id": "sala_a",
@@ -524,6 +524,7 @@
       "grupos": [
         {
           "numero": 1,
+          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "LUNES",
@@ -569,21 +570,21 @@
         },
         {
           "numero": 2,
+          "descripcion": "GRUPO REPITENTES",
           "bloquesTeoria": [
             {
               "dia": "MARTES",
               "horaInicio": 840,
               "horaFin": 960,
-              "salonSiau": "B17-2",
+              "salonSiau": "B3-4",
               "fuenteSalon": "siau"
             },
             {
               "dia": "MIERCOLES",
               "horaInicio": 360,
               "horaFin": 480,
-              "salonSiau": "SALA 2",
-              "idLugarReal": "audiovisuales_2",
-              "fuenteSalon": "estudiante"
+              "salonSiau": "E4-303",
+              "fuenteSalon": "siau"
             }
           ],
           "subgrupos": [
@@ -603,19 +604,20 @@
         },
         {
           "numero": 3,
+          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "MARTES",
               "horaInicio": 960,
               "horaFin": 1080,
-              "salonSiau": "E4-102",
+              "salonSiau": "E4-103",
               "fuenteSalon": "siau"
             },
             {
               "dia": "VIERNES",
               "horaInicio": 840,
               "horaFin": 960,
-              "salonSiau": "E4-102",
+              "salonSiau": "E4-103",
               "fuenteSalon": "siau"
             }
           ],
@@ -661,6 +663,7 @@
       "grupos": [
         {
           "numero": 1,
+          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "JUEVES",
@@ -679,8 +682,8 @@
                   "horaInicio": 480,
                   "horaFin": 600,
                   "idLugarReal": "lab_electronica",
-                  "salonVariable": true,
-                  "fuenteSalon": "estudiante"
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
                 }
               ]
             },
@@ -692,8 +695,8 @@
                   "horaInicio": 720,
                   "horaFin": 840,
                   "idLugarReal": "lab_electronica",
-                  "salonVariable": true,
-                  "fuenteSalon": "estudiante"
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
                 }
               ]
             },
@@ -705,8 +708,8 @@
                   "horaInicio": 360,
                   "horaFin": 480,
                   "idLugarReal": "lab_electronica",
-                  "salonVariable": true,
-                  "fuenteSalon": "estudiante"
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
                 }
               ]
             }
@@ -714,12 +717,13 @@
         },
         {
           "numero": 3,
+          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "MIERCOLES",
               "horaInicio": 720,
               "horaFin": 840,
-              "salonSiau": "E4-102",
+              "salonSiau": "E4-103",
               "fuenteSalon": "siau"
             }
           ],
@@ -732,8 +736,8 @@
                   "horaInicio": 960,
                   "horaFin": 1080,
                   "idLugarReal": "lab_electronica",
-                  "salonVariable": true,
-                  "fuenteSalon": "estudiante"
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
                 }
               ]
             },
@@ -745,8 +749,8 @@
                   "horaInicio": 960,
                   "horaFin": 1080,
                   "idLugarReal": "lab_electronica",
-                  "salonVariable": true,
-                  "fuenteSalon": "estudiante"
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
                 }
               ]
             },
@@ -758,8 +762,8 @@
                   "horaInicio": 720,
                   "horaFin": 840,
                   "idLugarReal": "lab_electronica",
-                  "salonVariable": true,
-                  "fuenteSalon": "estudiante"
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
                 }
               ]
             }
@@ -777,6 +781,7 @@
       "grupos": [
         {
           "numero": 1,
+          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "LUNES",
@@ -796,7 +801,7 @@
               "dia": "VIERNES",
               "horaInicio": 600,
               "horaFin": 720,
-              "salonSiau": "E4-101",
+              "salonSiau": "E4-103",
               "fuenteSalon": "siau"
             }
           ],
@@ -804,26 +809,27 @@
         },
         {
           "numero": 3,
+          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "LUNES",
               "horaInicio": 720,
               "horaFin": 840,
-              "salonSiau": "E4-101",
+              "salonSiau": "E4-103",
               "fuenteSalon": "siau"
             },
             {
               "dia": "MARTES",
               "horaInicio": 720,
               "horaFin": 840,
-              "salonSiau": "E4-102",
+              "salonSiau": "E4-103",
               "fuenteSalon": "siau"
             },
             {
               "dia": "VIERNES",
               "horaInicio": 720,
               "horaFin": 840,
-              "salonSiau": "E4-304",
+              "salonSiau": "E4-103",
               "fuenteSalon": "siau"
             }
           ],
@@ -844,32 +850,13 @@
       "grupos": [
         {
           "numero": 1,
+          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "MARTES",
               "horaInicio": 600,
               "horaFin": 720,
-              "salonSiau": "B3-4",
-              "fuenteSalon": "siau"
-            },
-            {
-              "dia": "VIERNES",
-              "horaInicio": 480,
-              "horaFin": 600,
-              "salonSiau": "B3-3",
-              "fuenteSalon": "siau"
-            }
-          ],
-          "subgrupos": []
-        },
-        {
-          "numero": 2,
-          "bloquesTeoria": [
-            {
-              "dia": "MARTES",
-              "horaInicio": 600,
-              "horaFin": 720,
-              "salonSiau": "E4-101",
+              "salonSiau": "E4-103",
               "fuenteSalon": "siau"
             },
             {
@@ -883,20 +870,42 @@
           "subgrupos": []
         },
         {
+          "numero": 2,
+          "descripcion": "REPITENTES",
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 600,
+              "horaFin": 720,
+              "salonSiau": "E4-303",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "VIERNES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "E4-302",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        },
+        {
           "numero": 3,
+          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "JUEVES",
               "horaInicio": 840,
               "horaFin": 960,
-              "salonSiau": "E4-102",
+              "salonSiau": "E4-301",
               "fuenteSalon": "siau"
             },
             {
               "dia": "SABADO",
               "horaInicio": 480,
               "horaFin": 600,
-              "salonSiau": "E4-102",
+              "salonSiau": "E4-103",
               "fuenteSalon": "siau"
             }
           ],
@@ -914,63 +923,17 @@
       "grupos": [
         {
           "numero": 1,
+          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "LUNES",
               "horaInicio": 480,
               "horaFin": 600,
-              "salonSiau": "E4-102",
+              "salonSiau": "E4-303",
               "fuenteSalon": "siau"
             },
             {
               "dia": "MARTES",
-              "horaInicio": 480,
-              "horaFin": 600,
-              "salonSiau": "E4-102",
-              "fuenteSalon": "siau"
-            }
-          ],
-          "subgrupos": [
-            {
-              "numero": 1,
-              "bloques": [
-                {
-                  "dia": "MIERCOLES",
-                  "horaInicio": 720,
-                  "horaFin": 840,
-                  "idLugarReal": "lab_fisica",
-                  "salonVariable": true,
-                  "fuenteSalon": "estudiante"
-                }
-              ]
-            },
-            {
-              "numero": 2,
-              "bloques": [
-                {
-                  "dia": "VIERNES",
-                  "horaInicio": 840,
-                  "horaFin": 960,
-                  "idLugarReal": "lab_fisica",
-                  "salonVariable": true,
-                  "fuenteSalon": "estudiante"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "numero": 2,
-          "bloquesTeoria": [
-            {
-              "dia": "MARTES",
-              "horaInicio": 960,
-              "horaFin": 1080,
-              "salonSiau": "E4-302",
-              "fuenteSalon": "siau"
-            },
-            {
-              "dia": "SABADO",
               "horaInicio": 480,
               "horaFin": 600,
               "salonSiau": "E4-303",
@@ -983,26 +946,24 @@
               "bloques": [
                 {
                   "dia": "MIERCOLES",
-                  "horaInicio": 480,
-                  "horaFin": 600,
+                  "horaInicio": 720,
+                  "horaFin": 840,
                   "idLugarReal": "lab_fisica",
-                  "salonVariable": true,
-                  "fuenteSalon": "estudiante"
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
                 }
               ]
             },
             {
               "numero": 2,
-              "existeEnPractica": false,
-              "notas": "Aparece en el SIAU pero no se usa en la práctica (según estudiante).",
               "bloques": [
                 {
-                  "dia": "SABADO",
-                  "horaInicio": 600,
-                  "horaFin": 720,
+                  "dia": "VIERNES",
+                  "horaInicio": 840,
+                  "horaFin": 960,
                   "idLugarReal": "lab_fisica",
-                  "salonVariable": true,
-                  "fuenteSalon": "estudiante"
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
                 }
               ]
             }
@@ -1010,19 +971,20 @@
         },
         {
           "numero": 3,
+          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "LUNES",
               "horaInicio": 840,
               "horaFin": 960,
-              "salonSiau": "E4-102",
+              "salonSiau": "E4-303",
               "fuenteSalon": "siau"
             },
             {
               "dia": "SABADO",
               "horaInicio": 600,
               "horaFin": 720,
-              "salonSiau": "E4-102",
+              "salonSiau": "E4-103",
               "fuenteSalon": "siau"
             }
           ],
@@ -1035,8 +997,8 @@
                   "horaInicio": 840,
                   "horaFin": 960,
                   "idLugarReal": "lab_fisica",
-                  "salonVariable": true,
-                  "fuenteSalon": "estudiante"
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
                 }
               ]
             },
@@ -1048,8 +1010,8 @@
                   "horaInicio": 840,
                   "horaFin": 960,
                   "idLugarReal": "lab_fisica",
-                  "salonVariable": true,
-                  "fuenteSalon": "estudiante"
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
                 }
               ]
             }
@@ -1070,12 +1032,13 @@
       "grupos": [
         {
           "numero": 1,
+          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "MARTES",
               "horaInicio": 480,
               "horaFin": 600,
-              "salonSiau": "B18-3",
+              "salonSiau": "E4-102",
               "fuenteSalon": "siau"
             },
             {
@@ -1114,13 +1077,48 @@
           ]
         },
         {
+          "numero": 2,
+          "descripcion": "REPITENTES",
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 600,
+              "horaFin": 720,
+              "salonSiau": "-",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 600,
+              "horaFin": 720,
+              "salonSiau": "-",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 960,
+                  "horaFin": 1080,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "numero": 3,
+          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "MARTES",
               "horaInicio": 960,
               "horaFin": 1080,
-              "salonSiau": "E4-304",
+              "salonSiau": "E4-102",
               "fuenteSalon": "siau"
             },
             {
@@ -1173,12 +1171,13 @@
       "grupos": [
         {
           "numero": 1,
+          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "MARTES",
               "horaInicio": 600,
               "horaFin": 720,
-              "salonSiau": "B12-4",
+              "salonSiau": "E4-102",
               "fuenteSalon": "siau"
             }
           ],
@@ -1211,12 +1210,13 @@
         },
         {
           "numero": 2,
+          "descripcion": "REPITENTES",
           "bloquesTeoria": [
             {
               "dia": "MARTES",
               "horaInicio": 600,
               "horaFin": 720,
-              "salonSiau": "E4-302",
+              "salonSiau": "B12-4",
               "fuenteSalon": "siau"
             }
           ],
@@ -1237,12 +1237,13 @@
         },
         {
           "numero": 3,
+          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "SABADO",
               "horaInicio": 480,
               "horaFin": 600,
-              "salonSiau": "E4-103",
+              "salonSiau": "E4-102",
               "fuenteSalon": "siau"
             }
           ],
@@ -1288,6 +1289,7 @@
       "grupos": [
         {
           "numero": 1,
+          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "MARTES",
@@ -1307,7 +1309,7 @@
               "dia": "VIERNES",
               "horaInicio": 360,
               "horaFin": 480,
-              "salonSiau": "E4-102",
+              "salonSiau": "E4-103",
               "fuenteSalon": "siau"
             }
           ],
@@ -1315,26 +1317,27 @@
         },
         {
           "numero": 3,
+          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "LUNES",
               "horaInicio": 960,
               "horaFin": 1080,
-              "salonSiau": "E4-102",
+              "salonSiau": "E4-303",
               "fuenteSalon": "siau"
             },
             {
               "dia": "MIERCOLES",
               "horaInicio": 720,
               "horaFin": 840,
-              "salonSiau": "E4-301",
+              "salonSiau": "B3-1",
               "fuenteSalon": "siau"
             },
             {
               "dia": "VIERNES",
               "horaInicio": 840,
               "horaFin": 960,
-              "salonSiau": "E4-103",
+              "salonSiau": "E4-303",
               "fuenteSalon": "siau"
             }
           ],
@@ -1356,19 +1359,20 @@
       "grupos": [
         {
           "numero": 1,
+          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "LUNES",
               "horaInicio": 840,
               "horaFin": 960,
-              "salonSiau": "B8-3",
+              "salonSiau": "E4-102",
               "fuenteSalon": "siau"
             },
             {
               "dia": "MARTES",
               "horaInicio": 840,
               "horaFin": 960,
-              "salonSiau": "B8-3",
+              "salonSiau": "E4-102",
               "fuenteSalon": "siau"
             }
           ],
@@ -1381,8 +1385,8 @@
                   "horaInicio": 480,
                   "horaFin": 600,
                   "idLugarReal": "lab_fisica",
-                  "salonVariable": true,
-                  "fuenteSalon": "estudiante"
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
                 }
               ]
             },
@@ -1394,8 +1398,8 @@
                   "horaInicio": 720,
                   "horaFin": 840,
                   "idLugarReal": "lab_fisica",
-                  "salonVariable": true,
-                  "fuenteSalon": "estudiante"
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
                 }
               ]
             }
@@ -1403,12 +1407,13 @@
         },
         {
           "numero": 3,
+          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "MARTES",
               "horaInicio": 840,
               "horaFin": 960,
-              "salonSiau": "E4-102",
+              "salonSiau": "E4-303",
               "fuenteSalon": "siau"
             },
             {
@@ -1428,8 +1433,8 @@
                   "horaInicio": 720,
                   "horaFin": 840,
                   "idLugarReal": "lab_fisica",
-                  "salonVariable": true,
-                  "fuenteSalon": "estudiante"
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
                 }
               ]
             },
@@ -1441,8 +1446,8 @@
                   "horaInicio": 600,
                   "horaFin": 720,
                   "idLugarReal": "lab_fisica",
-                  "salonVariable": true,
-                  "fuenteSalon": "estudiante"
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
                 }
               ]
             }
@@ -1463,6 +1468,7 @@
       "grupos": [
         {
           "numero": 1,
+          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "LUNES",
@@ -1510,6 +1516,7 @@
         },
         {
           "numero": 2,
+          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "LUNES",
@@ -1547,7 +1554,8 @@
       "prerrequisitos": [
         "603301"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "notas": "Las aulas de teoría publicadas por el SIAU se ignoran: estas clases se realizan en salas de informática. Se conserva la ubicación real reportada previamente por estudiantes."
     },
     {
       "codigo": "603402",
@@ -1558,6 +1566,7 @@
       "grupos": [
         {
           "numero": 1,
+          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "MARTES",
@@ -1605,6 +1614,7 @@
         },
         {
           "numero": 2,
+          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "LUNES",
@@ -1643,7 +1653,8 @@
         "603301",
         "603302"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "notas": "Las aulas de teoría publicadas por el SIAU se ignoran: estas clases se realizan en salas de informática. Se conserva la ubicación real reportada previamente por estudiantes."
     },
     {
       "codigo": "603403",
@@ -1654,40 +1665,41 @@
       "grupos": [
         {
           "numero": 1,
+          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "MARTES",
               "horaInicio": 840,
               "horaFin": 960,
-              "salonSiau": "B18-3",
+              "salonSiau": "E4-101",
               "fuenteSalon": "siau"
             },
             {
               "dia": "VIERNES",
               "horaInicio": 840,
               "horaFin": 960,
-              "salonSiau": "SALA 2",
-              "idLugarReal": "audiovisuales_2",
-              "fuenteSalon": "estudiante"
+              "salonSiau": "E4-102",
+              "fuenteSalon": "siau"
             }
           ],
           "subgrupos": []
         },
         {
           "numero": 2,
+          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "MARTES",
               "horaInicio": 840,
               "horaFin": 960,
-              "salonSiau": "B12-3",
+              "salonSiau": "B52-5",
               "fuenteSalon": "siau"
             },
             {
               "dia": "VIERNES",
               "horaInicio": 840,
               "horaFin": 960,
-              "salonSiau": "E4-303",
+              "salonSiau": "B8-2",
               "fuenteSalon": "siau"
             }
           ],
@@ -1708,26 +1720,27 @@
       "grupos": [
         {
           "numero": 1,
+          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "LUNES",
               "horaInicio": 840,
               "horaFin": 960,
-              "salonSiau": "B17-2",
+              "salonSiau": "B3-3",
               "fuenteSalon": "siau"
             },
             {
               "dia": "MIERCOLES",
               "horaInicio": 840,
               "horaFin": 960,
-              "salonSiau": "E4-101",
+              "salonSiau": "B3-3",
               "fuenteSalon": "siau"
             },
             {
               "dia": "JUEVES",
               "horaInicio": 840,
               "horaFin": 960,
-              "salonSiau": "E4-101",
+              "salonSiau": "B12-4",
               "fuenteSalon": "siau"
             }
           ],
@@ -1735,12 +1748,13 @@
         },
         {
           "numero": 2,
+          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "LUNES",
               "horaInicio": 840,
               "horaFin": 960,
-              "salonSiau": "E4-303",
+              "salonSiau": "B18-1",
               "fuenteSalon": "siau"
             },
             {
@@ -1754,7 +1768,7 @@
               "dia": "JUEVES",
               "horaInicio": 840,
               "horaFin": 960,
-              "salonSiau": "B8-3",
+              "salonSiau": "B12-2",
               "fuenteSalon": "siau"
             }
           ],
@@ -1775,12 +1789,13 @@
       "grupos": [
         {
           "numero": 1,
+          "descripcion": "HORARIO 1",
           "bloquesTeoria": [
             {
               "dia": "MARTES",
               "horaInicio": 960,
               "horaFin": 1080,
-              "salonSiau": "E4-103",
+              "salonSiau": "E4-304",
               "fuenteSalon": "siau"
             }
           ],
@@ -1793,8 +1808,8 @@
                   "horaInicio": 960,
                   "horaFin": 1080,
                   "idLugarReal": "lab_fisica",
-                  "salonVariable": true,
-                  "fuenteSalon": "estudiante"
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
                 }
               ]
             },
@@ -1806,8 +1821,8 @@
                   "horaInicio": 600,
                   "horaFin": 720,
                   "idLugarReal": "lab_fisica",
-                  "salonVariable": true,
-                  "fuenteSalon": "estudiante"
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
                 }
               ]
             }
@@ -1815,12 +1830,13 @@
         },
         {
           "numero": 2,
+          "descripcion": "HORARIO 2",
           "bloquesTeoria": [
             {
               "dia": "VIERNES",
               "horaInicio": 960,
               "horaFin": 1080,
-              "salonSiau": "E4-103",
+              "salonSiau": "E4-303",
               "fuenteSalon": "siau"
             }
           ],
@@ -1833,8 +1849,8 @@
                   "horaInicio": 1080,
                   "horaFin": 1200,
                   "idLugarReal": "lab_fisica",
-                  "salonVariable": true,
-                  "fuenteSalon": "estudiante"
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
                 }
               ]
             },
@@ -1846,8 +1862,8 @@
                   "horaInicio": 1080,
                   "horaFin": 1200,
                   "idLugarReal": "lab_fisica",
-                  "salonVariable": true,
-                  "fuenteSalon": "estudiante"
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
                 }
               ]
             }
@@ -1873,14 +1889,14 @@
               "dia": "LUNES",
               "horaInicio": 480,
               "horaFin": 600,
-              "salonSiau": "B18-1",
+              "salonSiau": "E4-103",
               "fuenteSalon": "siau"
             },
             {
               "dia": "MIERCOLES",
               "horaInicio": 600,
               "horaFin": 720,
-              "salonSiau": "B8-3",
+              "salonSiau": "E4-102",
               "fuenteSalon": "siau"
             }
           ],
@@ -1931,7 +1947,7 @@
               "dia": "MIERCOLES",
               "horaInicio": 360,
               "horaFin": 540,
-              "salonSiau": "B12-1",
+              "salonSiau": "B17-2",
               "fuenteSalon": "siau"
             }
           ],
@@ -1954,14 +1970,14 @@
               "dia": "JUEVES",
               "horaInicio": 360,
               "horaFin": 480,
-              "salonSiau": "E4-101",
+              "salonSiau": "SALA 2",
               "fuenteSalon": "siau"
             },
             {
               "dia": "VIERNES",
               "horaInicio": 360,
               "horaFin": 480,
-              "salonSiau": "E4-101",
+              "salonSiau": "SALA 2",
               "fuenteSalon": "siau"
             }
           ],
@@ -1987,7 +2003,7 @@
               "dia": "MIERCOLES",
               "horaInicio": 720,
               "horaFin": 840,
-              "salonSiau": "B8-3",
+              "salonSiau": "E4-102",
               "fuenteSalon": "siau"
             }
           ],
@@ -2038,7 +2054,7 @@
               "dia": "JUEVES",
               "horaInicio": 480,
               "horaFin": 600,
-              "salonSiau": "E4-102",
+              "salonSiau": "E4-303",
               "fuenteSalon": "siau"
             }
           ],
@@ -2068,6 +2084,32 @@
               ]
             }
           ]
+        },
+        {
+          "numero": 2,
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "B8-1",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 720,
+                  "horaFin": 840,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
         }
       ],
       "prerrequisitos": [
@@ -2089,7 +2131,7 @@
               "dia": "MARTES",
               "horaInicio": 360,
               "horaFin": 480,
-              "salonSiau": "B2-2",
+              "salonSiau": "E4-102",
               "fuenteSalon": "siau"
             }
           ],
@@ -2109,10 +2151,10 @@
           "numero": 1,
           "bloquesTeoria": [
             {
-              "dia": "VIERNES",
+              "dia": "LUNES",
               "horaInicio": 720,
               "horaFin": 840,
-              "salonSiau": "E4-102",
+              "salonSiau": "B12-3",
               "fuenteSalon": "siau"
             }
           ],
@@ -2133,7 +2175,7 @@
               "numero": 2,
               "bloques": [
                 {
-                  "dia": "LUNES",
+                  "dia": "MARTES",
                   "horaInicio": 720,
                   "horaFin": 840,
                   "idLugarReal": "sala_d",
@@ -2163,7 +2205,7 @@
               "dia": "LUNES",
               "horaInicio": 960,
               "horaFin": 1080,
-              "salonSiau": "E4-302",
+              "salonSiau": "B12-3",
               "fuenteSalon": "siau"
             }
           ],
@@ -2185,8 +2227,8 @@
               "bloques": [
                 {
                   "dia": "JUEVES",
-                  "horaInicio": 840,
-                  "horaFin": 960,
+                  "horaInicio": 960,
+                  "horaFin": 1080,
                   "idLugarReal": "sala_b",
                   "fuenteSalon": "estudiante"
                 }
@@ -2211,7 +2253,7 @@
           "numero": 1,
           "bloquesTeoria": [
             {
-              "dia": "MARTES",
+              "dia": "JUEVES",
               "horaInicio": 720,
               "horaFin": 840,
               "salonSiau": "E4-103",
@@ -2273,8 +2315,7 @@
             },
             {
               "numero": 2,
-              "existeEnPractica": false,
-              "notas": "Aparece en el SIAU pero no se usa en la práctica (según estudiante).",
+              "existeEnPractica": true,
               "bloques": [
                 {
                   "dia": "MIERCOLES",
@@ -2290,7 +2331,8 @@
       "prerrequisitos": [
         "603504"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "notas": "Las aulas de teoría publicadas por el SIAU se ignoran: estas clases se realizan en salas de informática. Se conserva la ubicación real reportada previamente por estudiantes."
     },
     {
       "codigo": "603605",
@@ -2306,7 +2348,7 @@
               "dia": "LUNES",
               "horaInicio": 840,
               "horaFin": 960,
-              "salonSiau": "E4-302",
+              "salonSiau": "B12-3",
               "fuenteSalon": "siau"
             },
             {
@@ -2362,9 +2404,9 @@
           "bloquesTeoria": [
             {
               "dia": "JUEVES",
-              "horaInicio": 960,
-              "horaFin": 1080,
-              "salonSiau": "E4-102",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "E4-303",
               "fuenteSalon": "siau"
             }
           ],
@@ -2427,9 +2469,8 @@
               "dia": "MARTES",
               "horaInicio": 480,
               "horaFin": 600,
-              "salonSiau": "B18-1",
-              "idLugarReal": "sala_mca",
-              "fuenteSalon": "estudiante"
+              "salonSiau": "E4-302",
+              "fuenteSalon": "siau"
             }
           ],
           "subgrupos": [
@@ -2476,10 +2517,10 @@
           "numero": 1,
           "bloquesTeoria": [
             {
-              "dia": "MIERCOLES",
-              "horaInicio": 840,
-              "horaFin": 960,
-              "salonSiau": "B12-4",
+              "dia": "JUEVES",
+              "horaInicio": 960,
+              "horaFin": 1080,
+              "salonSiau": "B2-1",
               "fuenteSalon": "siau"
             }
           ],
@@ -2502,9 +2543,8 @@
               "dia": "MIERCOLES",
               "horaInicio": 960,
               "horaFin": 1080,
-              "salonSiau": "B12-2",
-              "idLugarReal": "sala_mca",
-              "fuenteSalon": "estudiante"
+              "salonSiau": "B3-3",
+              "fuenteSalon": "siau"
             }
           ],
           "subgrupos": [
@@ -2594,7 +2634,7 @@
               "dia": "VIERNES",
               "horaInicio": 360,
               "horaFin": 540,
-              "salonSiau": "E4-302",
+              "salonSiau": "E4-303",
               "fuenteSalon": "siau"
             }
           ],

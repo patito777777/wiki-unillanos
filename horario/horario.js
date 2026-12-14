@@ -470,10 +470,10 @@ function dibujarGrilla() {
   cuerpo.style.height = alto + 'px';
   const horas = el('div', 'col-horas');
 
-  // Las etiquetas llegan hasta las 9 p. m.; la grilla conserva
-  // su ultima linea a las 10 p. m. como limite inferior.
-  for (let hora = INI; hora < FIN; hora += 60) {
-    const etiqueta = el('div', 'hora', hora12(hora));
+  // Las etiquetas se alinean con las lineas horarias, incluida la de cierre.
+  for (let hora = INI; hora <= FIN; hora += 60) {
+    const clase = hora === FIN ? 'hora hora-final' : 'hora';
+    const etiqueta = el('div', clase, hora12(hora));
     const posicion = ((hora - INI) / 60) * PX_H;
 
     etiqueta.style.position = 'absolute';
@@ -481,7 +481,14 @@ function dibujarGrilla() {
     etiqueta.style.right = '6px';
     etiqueta.style.top = posicion + 'px';
     etiqueta.style.height = 'auto';
-    etiqueta.style.transform = hora === INI ? 'none' : 'translateY(-50%)';
+
+    if (hora === INI) {
+      etiqueta.style.transform = 'none';
+    } else if (hora === FIN) {
+      etiqueta.style.transform = 'translateY(-100%)';
+    } else {
+      etiqueta.style.transform = 'translateY(-50%)';
+    }
 
     horas.appendChild(etiqueta);
   }

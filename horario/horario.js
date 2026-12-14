@@ -466,13 +466,29 @@ function dibujarGrilla() {
   cuerpo.style.height = alto + 'px';
   const horas = el('div', 'col-horas');
 
-  for (let hora = INI; hora < FIN; hora += 60) {
-    const etiqueta = el('div', 'hora', hora12(hora));
-    etiqueta.style.height = PX_H + 'px';
+  for (let hora = INI; hora <= FIN; hora += 60) {
+    const clase = hora === FIN ? 'hora hora-final' : 'hora';
+    const etiqueta = el('div', clase, hora12(hora));
+    const posicion = ((hora - INI) / 60) * PX_H;
+
+    // Centra cada etiqueta sobre su linea horaria.
+    // En los extremos se mantiene el texto dentro de la grilla.
+    etiqueta.style.position = 'absolute';
+    etiqueta.style.left = '0';
+    etiqueta.style.right = '6px';
+    etiqueta.style.top = posicion + 'px';
+    etiqueta.style.height = 'auto';
+
+    if (hora === INI) {
+      etiqueta.style.transform = 'none';
+    } else if (hora === FIN) {
+      etiqueta.style.transform = 'translateY(-100%)';
+    } else {
+      etiqueta.style.transform = 'translateY(-50%)';
+    }
+
     horas.appendChild(etiqueta);
   }
-  const ultimaHora = el('div', 'hora hora-final', hora12(FIN));
-  horas.appendChild(ultimaHora);
   cuerpo.appendChild(horas);
 
   for (const dia of DIAS) {

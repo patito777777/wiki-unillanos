@@ -103,7 +103,11 @@ function hora12(minutos) {
   const minutosHora = minutos % 60;
   const periodo = hora24 < 12 ? 'a. m.' : 'p. m.';
   const hora = hora24 % 12 || 12;
-  return hora + ':' + String(minutosHora).padStart(2, '0') + ' ' + periodo;
+  const minutosTexto = minutosHora === 0
+    ? ''
+    : ':' + String(minutosHora).padStart(2, '0');
+
+  return hora + minutosTexto + ' ' + periodo;
 }
 
 // Restaura en memoria los valores predeterminados omitidos del JSON compacto.
@@ -466,26 +470,18 @@ function dibujarGrilla() {
   cuerpo.style.height = alto + 'px';
   const horas = el('div', 'col-horas');
 
-  for (let hora = INI; hora <= FIN; hora += 60) {
-    const clase = hora === FIN ? 'hora hora-final' : 'hora';
-    const etiqueta = el('div', clase, hora12(hora));
+  // Las etiquetas llegan hasta las 9 p. m.; la grilla conserva
+  // su ultima linea a las 10 p. m. como limite inferior.
+  for (let hora = INI; hora < FIN; hora += 60) {
+    const etiqueta = el('div', 'hora', hora12(hora));
     const posicion = ((hora - INI) / 60) * PX_H;
 
-    // Centra cada etiqueta sobre su linea horaria.
-    // En los extremos se mantiene el texto dentro de la grilla.
     etiqueta.style.position = 'absolute';
     etiqueta.style.left = '0';
     etiqueta.style.right = '6px';
     etiqueta.style.top = posicion + 'px';
     etiqueta.style.height = 'auto';
-
-    if (hora === INI) {
-      etiqueta.style.transform = 'none';
-    } else if (hora === FIN) {
-      etiqueta.style.transform = 'translateY(-100%)';
-    } else {
-      etiqueta.style.transform = 'translateY(-50%)';
-    }
+    etiqueta.style.transform = hora === INI ? 'none' : 'translateY(-50%)';
 
     horas.appendChild(etiqueta);
   }

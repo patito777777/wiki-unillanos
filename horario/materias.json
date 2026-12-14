@@ -67,14 +67,14 @@
               "dia": "LUNES",
               "horaInicio": 360,
               "horaFin": 480,
-              "salonSiau": "B18-3",
+              "salonSiau": "E4-304",
               "fuenteSalon": "siau"
             },
             {
               "dia": "MARTES",
               "horaInicio": 360,
               "horaFin": 480,
-              "salonSiau": "B18-3",
+              "salonSiau": "E4-304",
               "fuenteSalon": "siau"
             }
           ],
@@ -372,7 +372,7 @@
               "dia": "JUEVES",
               "horaInicio": 480,
               "horaFin": 600,
-              "salonSiau": "E4-301",
+              "salonSiau": "E4-304",
               "fuenteSalon": "siau"
             }
           ],
@@ -385,21 +385,21 @@
               "dia": "LUNES",
               "horaInicio": 480,
               "horaFin": 600,
-              "salonSiau": "E4-103",
+              "salonSiau": "E4-102",
               "fuenteSalon": "siau"
             },
             {
               "dia": "MIERCOLES",
               "horaInicio": 480,
               "horaFin": 600,
-              "salonSiau": "E4-103",
+              "salonSiau": "E4-102",
               "fuenteSalon": "siau"
             },
             {
               "dia": "JUEVES",
               "horaInicio": 480,
               "horaFin": 600,
-              "salonSiau": "B8-3",
+              "salonSiau": "E4-102",
               "fuenteSalon": "siau"
             }
           ],

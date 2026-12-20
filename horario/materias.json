@@ -210,7 +210,12 @@
           ]
         }
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "basica_de_ingenieria",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "fundamental"
     },
     {
       "codigo": "603102",
@@ -339,7 +344,12 @@
           ]
         }
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "especifico"
     },
     {
       "codigo": "603103",
@@ -435,7 +445,12 @@
           "subgrupos": []
         }
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "basica",
+      "componenteCurricular": "basica",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "ciclo": "fundamental"
     },
     {
       "codigo": "603104",
@@ -474,7 +489,12 @@
           "subgrupos": []
         }
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "basica",
+      "componenteCurricular": "basica",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "ciclo": "fundamental"
     },
     {
       "codigo": "603105",
@@ -513,7 +533,12 @@
           "subgrupos": []
         }
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "basica",
+      "componenteCurricular": "basica",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "ciclo": "fundamental"
     },
     {
       "codigo": "603201",
@@ -650,7 +675,12 @@
       "prerrequisitos": [
         "603101"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "basica_de_ingenieria",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "fundamental"
     },
     {
       "codigo": "603202",
@@ -766,7 +796,12 @@
           ]
         }
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "basica_de_ingenieria",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "fundamental"
     },
     {
       "codigo": "603203",
@@ -833,7 +868,12 @@
       "prerrequisitos": [
         "603103"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "basica",
+      "componenteCurricular": "basica",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "ciclo": "fundamental"
     },
     {
       "codigo": "603204",
@@ -904,7 +944,12 @@
           "subgrupos": []
         }
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "basica",
+      "componenteCurricular": "basica",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "ciclo": "fundamental"
     },
     {
       "codigo": "603205",
@@ -1011,7 +1056,12 @@
       "prerrequisitos": [
         "603103"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "basica",
+      "componenteCurricular": "basica",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "fundamental"
     },
     {
       "codigo": "603301",
@@ -1148,7 +1198,12 @@
       "prerrequisitos": [
         "603201"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "basica_de_ingenieria",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "especifico"
     },
     {
       "codigo": "603302",
@@ -1264,7 +1319,12 @@
       "prerrequisitos": [
         "603202"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "fundamental"
     },
     {
       "codigo": "603303",
@@ -1332,7 +1392,12 @@
         "603203",
         "603204"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "basica",
+      "componenteCurricular": "basica",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "ciclo": "fundamental"
     },
     {
       "codigo": "603304",
@@ -1439,7 +1504,12 @@
       "prerrequisitos": [
         "603205"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "basica",
+      "componenteCurricular": "basica",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "fundamental"
     },
     {
       "codigo": "603401",
@@ -1534,7 +1604,12 @@
       "prerrequisitos": [
         "603301"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "especifico"
     },
     {
       "codigo": "603402",
@@ -1630,7 +1705,12 @@
         "603301",
         "603302"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "especifico"
     },
     {
       "codigo": "603403",
@@ -1683,7 +1763,12 @@
       "prerrequisitos": [
         "603303"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "basica",
+      "componenteCurricular": "basica_de_ingenieria",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "ciclo": "fundamental"
     },
     {
       "codigo": "603404",
@@ -1750,7 +1835,12 @@
       "prerrequisitos": [
         "603303"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "basica",
+      "componenteCurricular": "basica_de_ingenieria",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "ciclo": "fundamental"
     },
     {
       "codigo": "603405",
@@ -1843,7 +1933,12 @@
       "prerrequisitos": [
         "603304"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "basica",
+      "componenteCurricular": "basica",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "fundamental"
     },
     {
       "codigo": "603501",
@@ -1901,7 +1996,12 @@
       "prerrequisitos": [
         "603401"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "especifico"
     },
     {
       "codigo": "603502",
@@ -1924,7 +2024,12 @@
           "subgrupos": []
         }
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "ciclo": "especifico"
     },
     {
       "codigo": "603503",
@@ -1957,7 +2062,12 @@
       "prerrequisitos": [
         "603403"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "basica",
+      "componenteCurricular": "basica_de_ingenieria",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "ciclo": "especifico"
     },
     {
       "codigo": "603504",
@@ -2008,7 +2118,12 @@
       "prerrequisitos": [
         "603404"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "basica_de_ingenieria",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "especifico"
     },
     {
       "codigo": "603505",
@@ -2085,7 +2200,12 @@
       "prerrequisitos": [
         "603405"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "fundamental"
     },
     {
       "codigo": "603506",
@@ -2108,7 +2228,12 @@
           "subgrupos": []
         }
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "complementaria",
+      "componenteCurricular": "basica",
+      "naturaleza": "T",
+      "relacion": "1:2",
+      "ciclo": "fundamental"
     },
     {
       "codigo": "603601",
@@ -2159,7 +2284,12 @@
       "prerrequisitos": [
         "603501"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "especifico"
     },
     {
       "codigo": "603602",
@@ -2210,7 +2340,12 @@
       "prerrequisitos": [
         "603503"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "basica_de_ingenieria",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "fundamental"
     },
     {
       "codigo": "603603",
@@ -2249,7 +2384,12 @@
       "prerrequisitos": [
         "603503"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "fundamental"
     },
     {
       "codigo": "603604",
@@ -2301,7 +2441,12 @@
       "prerrequisitos": [
         "603504"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "basica_de_ingenieria",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "especifico"
     },
     {
       "codigo": "603605",
@@ -2359,7 +2504,12 @@
       "prerrequisitos": [
         "603505"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "especifico"
     },
     {
       "codigo": "603606",
@@ -2382,7 +2532,12 @@
           "subgrupos": []
         }
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "complementaria",
+      "componenteCurricular": "basica",
+      "naturaleza": "T",
+      "relacion": "1:2",
+      "ciclo": "fundamental"
     },
     {
       "codigo": "603701",
@@ -2422,7 +2577,12 @@
       "prerrequisitos": [
         "603502"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "fundamental"
     },
     {
       "codigo": "603702",
@@ -2473,7 +2633,12 @@
       "prerrequisitos": [
         "603601"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "especifico"
     },
     {
       "codigo": "603703",
@@ -2496,7 +2661,12 @@
           "subgrupos": []
         }
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "complementaria",
+      "componenteCurricular": "basica",
+      "naturaleza": "T",
+      "relacion": "1:2",
+      "ciclo": "especifico"
     },
     {
       "codigo": "603704",
@@ -2535,7 +2705,12 @@
       "prerrequisitos": [
         "603605"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "especifico"
     },
     {
       "codigo": "603705",
@@ -2587,7 +2762,12 @@
       "prerrequisitos": [
         "603605"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "especifico"
     },
     {
       "codigo": "603706",
@@ -2613,7 +2793,12 @@
       "prerrequisitos": [
         "603606"
       ],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "basica",
+      "naturaleza": "T",
+      "relacion": "1:2",
+      "ciclo": "fundamental"
     }
   ],
   "avisoPrerrequisitos": "Prerrequisitos informados por estudiante. Para materias con varios, hay que haber aprobado todos."

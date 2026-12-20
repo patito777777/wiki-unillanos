@@ -32,13 +32,15 @@ class Bloque {
 }
 
 class Inscripcion {
-  constructor(materia, grupo, subgrupo, lugares) {
+  constructor(materia, grupo, subgrupo, lugares, materiaHorario = materia, equivalencia = null) {
     this.materia = materia;
+    this.materiaHorario = materiaHorario;
     this.grupo = grupo;
     this.subgrupo = subgrupo;
+    this.equivalencia = equivalencia;
     this.bloques = [
-      ...grupo.bloquesTeoria.map(b => new Bloque(b, lugares)),
-      ...(subgrupo ? subgrupo.bloques.map(b => new Bloque(b, lugares)) : [])
+      ...(grupo.bloquesTeoria || []).map(b => new Bloque(b, lugares)),
+      ...(subgrupo ? (subgrupo.bloques || []).map(b => new Bloque(b, lugares)) : [])
     ];
   }
 }
@@ -123,6 +125,9 @@ function completarBloque(bloque, tipo) {
 }
 
 function completarDatos(datos) {
+  datos.lugares ??= [];
+  datos.materias ??= [];
+
   for (const lugar of datos.lugares) {
     lugar.edificio ??= '';
   }
@@ -130,10 +135,13 @@ function completarDatos(datos) {
   for (const materia of datos.materias) {
     materia.notas ??= '';
     materia.prerrequisitos ??= [];
+    materia.grupos ??= [];
 
     for (const grupo of materia.grupos) {
       grupo.estado ??= 'abierto';
       grupo.notas ??= '';
+      grupo.bloquesTeoria ??= [];
+      grupo.subgrupos ??= [];
 
       for (const bloque of grupo.bloquesTeoria) {
         completarBloque(bloque, 'TEORIA');
@@ -142,6 +150,7 @@ function completarDatos(datos) {
       for (const subgrupo of grupo.subgrupos) {
         subgrupo.existeEnPractica ??= true;
         subgrupo.notas ??= '';
+        subgrupo.bloques ??= [];
 
         for (const bloque of subgrupo.bloques) {
           completarBloque(bloque, 'LABORATORIO');
@@ -181,7 +190,9 @@ function totalCreditos() {
 
 let DATOS = null;
 let LUGARES = {};
+let CATALOGOS_EQUIVALENCIA = [];
 let ELEGIDAS = new Map();
+const EQUIVALENCIAS_ABIERTAS = new Set();
 const horario = new HorarioArmado();
 
 // ¿'codigo' depende (directa o indirectamente) de 'objetivo'?
@@ -211,25 +222,95 @@ function motivoBloqueo(codigo) {
 }
 
 function subgruposValidos(grupo) {
-  return grupo.subgrupos.filter(subgrupo => subgrupo.existeEnPractica);
+  return (grupo.subgrupos || []).filter(subgrupo => subgrupo.existeEnPractica !== false);
 }
 
-function crearInscripcion(materia, grupo, subgrupo) {
-  return new Inscripcion(materia, grupo, subgrupo, LUGARES);
+function crearInscripcion(materiaBase, grupo, subgrupo, materiaHorario = materiaBase, equivalencia = null) {
+  return new Inscripcion(materiaBase, grupo, subgrupo, LUGARES, materiaHorario, equivalencia);
 }
 
-// Devuelve el primer cruce de una inscripción candidata con las ya elegidas.
-// Se excluye la propia materia cuando el usuario cambia su grupo o laboratorio.
+function equivalenciasDisponibles(materia) {
+  const areasPermitidas = new Set(DATOS.areasHabilitadasEquivalencia || ['basica', 'complementaria']);
+  if (materia.permiteEquivalencia === false) return [];
+  if (materia.permiteEquivalencia !== true && !areasPermitidas.has(materia.area)) return [];
+
+  const creditosBase = creditosDe(materia);
+  if (creditosBase === null) return [];
+
+  const resultado = [];
+  for (const referencia of materia.equivalencias || []) {
+    const catalogo = CATALOGOS_EQUIVALENCIA.find(c => c.id === referencia.catalogo);
+    if (!catalogo || !catalogo.datos) continue;
+
+    const materiaEquivalente = catalogo.datos.materias.find(m => m.codigo === referencia.codigo);
+    if (!materiaEquivalente) continue;
+
+    const creditosEquivalente = creditosDe(materiaEquivalente);
+    if (creditosEquivalente === null || creditosEquivalente < creditosBase) continue;
+
+    resultado.push({
+      catalogo,
+      materia: materiaEquivalente,
+      metadata: {
+        catalogo: catalogo.id,
+        codigo: materiaEquivalente.codigo,
+        programa: catalogo.programa
+      }
+    });
+  }
+  return resultado;
+}
+
+function resolverEquivalencia(materiaBase, referencia) {
+  return equivalenciasDisponibles(materiaBase).find(eq =>
+    eq.catalogo.id === referencia.catalogo &&
+    eq.materia.codigo === referencia.codigo
+  ) || null;
+}
+
+function crearInscripcionDesdeSeleccion(materia, seleccion) {
+  if (!seleccion) return null;
+
+  if (seleccion.modo === 'equivalencia' && seleccion.equivalencia) {
+    const equivalencia = resolverEquivalencia(materia, seleccion.equivalencia);
+    if (!equivalencia) return null;
+
+    const grupo = equivalencia.materia.grupos.find(g =>
+      g.numero === seleccion.equivalencia.grupo
+    );
+    if (!grupo || grupo.estado === 'no_se_activara') return null;
+
+    const subgrupo = subgruposValidos(grupo).find(s =>
+      s.numero === seleccion.equivalencia.sub
+    ) || null;
+
+    return crearInscripcion(
+      materia,
+      grupo,
+      subgrupo,
+      equivalencia.materia,
+      equivalencia.metadata
+    );
+  }
+
+  const grupo = materia.grupos.find(g => g.numero === seleccion.grupo);
+  if (!grupo || grupo.estado === 'no_se_activara') return null;
+
+  const subgrupo = subgruposValidos(grupo).find(s => s.numero === seleccion.sub) || null;
+  return crearInscripcion(materia, grupo, subgrupo);
+}
+
+// Busca una combinación de grupo y laboratorio compatible con el horario actual.
+// materiaBase es la asignatura de Sistemas que recibe los créditos.
 function buscarCruce(inscripcionCandidata, codigoExcluir) {
   for (const [codigo, seleccion] of ELEGIDAS) {
     if (codigo === codigoExcluir) continue;
 
     const materiaExistente = DATOS.materias.find(m => m.codigo === codigo);
     if (!materiaExistente) continue;
-    const grupoExistente = materiaExistente.grupos.find(g => g.numero === seleccion.grupo);
-    if (!grupoExistente) continue;
-    const subgrupoExistente = grupoExistente.subgrupos.find(s => s.numero === seleccion.sub) || null;
-    const inscripcionExistente = crearInscripcion(materiaExistente, grupoExistente, subgrupoExistente);
+
+    const inscripcionExistente = crearInscripcionDesdeSeleccion(materiaExistente, seleccion);
+    if (!inscripcionExistente) continue;
 
     for (const bloqueNuevo of inscripcionCandidata.bloques) {
       for (const bloqueExistente of inscripcionExistente.bloques) {
@@ -247,9 +328,13 @@ function buscarCruce(inscripcionCandidata, codigoExcluir) {
   return null;
 }
 
-// Busca una combinación de grupo y laboratorio que no cruce con lo ya elegido.
-function buscarCombinacionCompatible(materia, numeroGrupo = null) {
-  for (const grupo of materia.grupos) {
+function buscarCombinacionCompatible(
+  materiaHorario,
+  numeroGrupo = null,
+  materiaBase = materiaHorario,
+  metadataEquivalencia = null
+) {
+  for (const grupo of materiaHorario.grupos || []) {
     if (numeroGrupo !== null && grupo.numero !== numeroGrupo) continue;
     if (grupo.estado === 'no_se_activara') continue;
 
@@ -257,11 +342,30 @@ function buscarCombinacionCompatible(materia, numeroGrupo = null) {
     const opciones = subgrupos.length ? subgrupos : [null];
 
     for (const subgrupo of opciones) {
-      const candidata = crearInscripcion(materia, grupo, subgrupo);
-      if (!buscarCruce(candidata, materia.codigo)) {
+      const candidata = crearInscripcion(
+        materiaBase,
+        grupo,
+        subgrupo,
+        materiaHorario,
+        metadataEquivalencia
+      );
+      if (!buscarCruce(candidata, materiaBase.codigo)) {
         return { grupo, subgrupo };
       }
     }
+  }
+  return null;
+}
+
+function primeraEquivalenciaCompatible(materia) {
+  for (const equivalencia of equivalenciasDisponibles(materia)) {
+    const combinacion = buscarCombinacionCompatible(
+      equivalencia.materia,
+      null,
+      materia,
+      equivalencia.metadata
+    );
+    if (combinacion) return { equivalencia, combinacion };
   }
   return null;
 }
@@ -270,7 +374,10 @@ function puedeSeleccionar(materia) {
   return creditosDe(materia) !== null &&
     totalCreditos() + creditosDe(materia) <= MAX_CREDITOS_ABSOLUTO &&
     !motivoBloqueo(materia.codigo) &&
-    buscarCombinacionCompatible(materia) !== null;
+    (
+      buscarCombinacionCompatible(materia) !== null ||
+      primeraEquivalenciaCompatible(materia) !== null
+    );
 }
 
 function elegir(codigo, on) {
@@ -284,15 +391,32 @@ function elegir(codigo, on) {
     }
 
     const combinacion = buscarCombinacionCompatible(materia);
-    if (!combinacion) {
-      refrescar();
-      return;
+    if (combinacion) {
+      ELEGIDAS.set(codigo, {
+        modo: 'normal',
+        grupo: combinacion.grupo.numero,
+        sub: combinacion.subgrupo ? combinacion.subgrupo.numero : null
+      });
+    } else {
+      const primeraEquivalencia = primeraEquivalenciaCompatible(materia);
+      if (!primeraEquivalencia) {
+        refrescar();
+        return;
+      }
+      ELEGIDAS.set(codigo, {
+        modo: 'equivalencia',
+        grupo: null,
+        sub: null,
+        equivalencia: {
+          catalogo: primeraEquivalencia.equivalencia.catalogo.id,
+          codigo: primeraEquivalencia.equivalencia.materia.codigo,
+          grupo: primeraEquivalencia.combinacion.grupo.numero,
+          sub: primeraEquivalencia.combinacion.subgrupo
+            ? primeraEquivalencia.combinacion.subgrupo.numero
+            : null
+        }
+      });
     }
-
-    ELEGIDAS.set(codigo, {
-      grupo: combinacion.grupo.numero,
-      sub: combinacion.subgrupo ? combinacion.subgrupo.numero : null
-    });
   }
   refrescar();
 }
@@ -301,10 +425,9 @@ function refrescar() {
   horario.limpiar();
   for (const [codigo, seleccion] of ELEGIDAS) {
     const materia = DATOS.materias.find(m => m.codigo === codigo);
-    const grupo = materia.grupos.find(g => g.numero === seleccion.grupo);
-    if (!grupo) continue;
-    const subgrupo = grupo.subgrupos.find(s => s.numero === seleccion.sub) || null;
-    horario.agregar(crearInscripcion(materia, grupo, subgrupo));
+    if (!materia) continue;
+    const inscripcion = crearInscripcionDesdeSeleccion(materia, seleccion);
+    if (inscripcion) horario.agregar(inscripcion);
   }
 
   try {
@@ -317,6 +440,219 @@ function refrescar() {
 }
 
 // ---------- Lista de materias ----------
+function cambiarGrupo(codigo, materiaBase, materiaHorario, numeroGrupo, modo, equivalencia) {
+  const combinacion = buscarCombinacionCompatible(
+    materiaHorario,
+    numeroGrupo,
+    materiaBase,
+    equivalencia ? equivalencia.metadata : null
+  );
+  if (!combinacion) {
+    refrescar();
+    return;
+  }
+
+  const seleccion = ELEGIDAS.get(codigo);
+  if (modo === 'equivalencia') {
+    seleccion.modo = 'equivalencia';
+    seleccion.equivalencia = {
+      catalogo: equivalencia.catalogo.id,
+      codigo: equivalencia.materia.codigo,
+      grupo: combinacion.grupo.numero,
+      sub: combinacion.subgrupo ? combinacion.subgrupo.numero : null
+    };
+  } else {
+    seleccion.modo = 'normal';
+    seleccion.grupo = combinacion.grupo.numero;
+    seleccion.sub = combinacion.subgrupo ? combinacion.subgrupo.numero : null;
+  }
+  ELEGIDAS.set(codigo, seleccion);
+  refrescar();
+}
+
+function cambiarSubgrupo(codigo, materiaBase, materiaHorario, grupo, subgrupo, modo, equivalencia) {
+  const candidata = crearInscripcion(
+    materiaBase,
+    grupo,
+    subgrupo,
+    materiaHorario,
+    equivalencia ? equivalencia.metadata : null
+  );
+  if (buscarCruce(candidata, codigo)) {
+    refrescar();
+    return;
+  }
+
+  const seleccion = ELEGIDAS.get(codigo);
+  if (modo === 'equivalencia') {
+    seleccion.equivalencia.sub = subgrupo.numero;
+  } else {
+    seleccion.sub = subgrupo.numero;
+  }
+  ELEGIDAS.set(codigo, seleccion);
+  refrescar();
+}
+
+function agregarSelectoresGrupo(caja, materiaBase, materiaHorario, seleccion, modo, equivalencia = null) {
+  const fila = el('div', 'selectores');
+  const selectorGrupo = el('select');
+  const grupoSeleccionado = modo === 'equivalencia'
+    ? seleccion.equivalencia.grupo
+    : seleccion.grupo;
+
+  for (const grupo of materiaHorario.grupos || []) {
+    const opcion = el('option', null, 'Grupo ' + grupo.numero);
+    opcion.value = grupo.numero;
+    opcion.disabled = grupo.estado === 'no_se_activara' ||
+      buscarCombinacionCompatible(
+        materiaHorario,
+        grupo.numero,
+        materiaBase,
+        equivalencia ? equivalencia.metadata : null
+      ) === null;
+    selectorGrupo.appendChild(opcion);
+  }
+
+  selectorGrupo.value = grupoSeleccionado;
+  selectorGrupo.addEventListener('change', () => {
+    cambiarGrupo(
+      materiaBase.codigo,
+      materiaBase,
+      materiaHorario,
+      Number(selectorGrupo.value),
+      modo,
+      equivalencia
+    );
+  });
+  fila.appendChild(selectorGrupo);
+
+  const grupoActual = (materiaHorario.grupos || []).find(g => g.numero === grupoSeleccionado);
+  if (!grupoActual) {
+    caja.appendChild(fila);
+    return;
+  }
+
+  const subgrupos = subgruposValidos(grupoActual);
+  if (subgrupos.length) {
+    const selectorSubgrupo = el('select');
+    for (const subgrupo of subgrupos) {
+      const opcion = el('option', null, 'Lab.' + subgrupo.numero);
+      opcion.value = subgrupo.numero;
+      const candidata = crearInscripcion(
+        materiaBase,
+        grupoActual,
+        subgrupo,
+        materiaHorario,
+        equivalencia ? equivalencia.metadata : null
+      );
+      opcion.disabled = Boolean(buscarCruce(candidata, materiaBase.codigo));
+      selectorSubgrupo.appendChild(opcion);
+    }
+
+    const subSeleccionado = modo === 'equivalencia'
+      ? seleccion.equivalencia.sub
+      : seleccion.sub;
+    selectorSubgrupo.value = subSeleccionado;
+    selectorSubgrupo.addEventListener('change', () => {
+      const subgrupo = subgrupos.find(s => s.numero === Number(selectorSubgrupo.value));
+      if (!subgrupo) {
+        refrescar();
+        return;
+      }
+      cambiarSubgrupo(
+        materiaBase.codigo,
+        materiaBase,
+        materiaHorario,
+        grupoActual,
+        subgrupo,
+        modo,
+        equivalencia
+      );
+    });
+    fila.appendChild(selectorSubgrupo);
+  }
+
+  caja.appendChild(fila);
+  if (grupoActual.estado !== 'abierto' || grupoActual.notas) {
+    caja.appendChild(el('div', 'aviso-grupo', '⚠ ' + (grupoActual.notas || 'Grupo reservado.')));
+  }
+}
+
+function activarEquivalencia(codigo, materia, equivalencia) {
+  const combinacion = buscarCombinacionCompatible(
+    equivalencia.materia,
+    null,
+    materia,
+    equivalencia.metadata
+  );
+  if (!combinacion) {
+    refrescar();
+    return;
+  }
+
+  const seleccion = ELEGIDAS.get(codigo);
+  seleccion.modo = 'equivalencia';
+  seleccion.equivalencia = {
+    catalogo: equivalencia.catalogo.id,
+    codigo: equivalencia.materia.codigo,
+    grupo: combinacion.grupo.numero,
+    sub: combinacion.subgrupo ? combinacion.subgrupo.numero : null
+  };
+  ELEGIDAS.set(codigo, seleccion);
+  EQUIVALENCIAS_ABIERTAS.delete(codigo);
+  refrescar();
+}
+
+function agregarSelectorCarrera(caja, materia, seleccion, equivalencias, placeholder = false) {
+  const contenedor = el('div', 'panel-equivalencia');
+  contenedor.appendChild(el('label', 'etiqueta-equivalencia', 'Carrera equivalente'));
+
+  const selector = el('select');
+  if (placeholder) {
+    const opcionInicial = el('option', null, 'Selecciona una carrera...');
+    opcionInicial.value = '';
+    selector.appendChild(opcionInicial);
+  }
+
+  for (const equivalencia of equivalencias) {
+    const opcion = el('option', null, equivalencia.catalogo.programa);
+    opcion.value = equivalencia.catalogo.id + '|' + equivalencia.materia.codigo;
+
+    const referenciaSeleccionada = seleccion.equivalencia;
+    if (referenciaSeleccionada &&
+        referenciaSeleccionada.catalogo === equivalencia.catalogo.id &&
+        referenciaSeleccionada.codigo === equivalencia.materia.codigo) {
+      opcion.selected = true;
+    }
+
+    const existeCombinacion = buscarCombinacionCompatible(
+      equivalencia.materia,
+      null,
+      materia,
+      equivalencia.metadata
+    ) !== null;
+    opcion.disabled = !existeCombinacion &&
+      !(referenciaSeleccionada &&
+        referenciaSeleccionada.catalogo === equivalencia.catalogo.id &&
+        referenciaSeleccionada.codigo === equivalencia.materia.codigo);
+    selector.appendChild(opcion);
+  }
+
+  if (!placeholder && seleccion.equivalencia) {
+    selector.value = seleccion.equivalencia.catalogo + '|' + seleccion.equivalencia.codigo;
+  }
+
+  selector.addEventListener('change', () => {
+    const equivalencia = equivalencias.find(eq =>
+      eq.catalogo.id + '|' + eq.materia.codigo === selector.value
+    );
+    if (equivalencia) activarEquivalencia(materia.codigo, materia, equivalencia);
+  });
+
+  contenedor.appendChild(selector);
+  caja.appendChild(contenedor);
+}
+
 function dibujarLista() {
   const contenedor = document.getElementById('lista');
   const abiertos = new Set(
@@ -357,7 +693,9 @@ function dibujarLista() {
       const superaLimite = !checkbox.checked && !sinCreditos &&
         creditosActuales + creditosMateria > MAX_CREDITOS_ABSOLUTO;
       const sinGrupoCompatible = !checkbox.checked && !sinCreditos &&
-        !bloqueo && !superaLimite && buscarCombinacionCompatible(materia) === null;
+        !bloqueo && !superaLimite &&
+        buscarCombinacionCompatible(materia) === null &&
+        primeraEquivalenciaCompatible(materia) === null;
 
       if (!checkbox.checked && (bloqueo || sinCreditos || superaLimite || sinGrupoCompatible)) {
         checkbox.disabled = true;
@@ -378,65 +716,59 @@ function dibujarLista() {
 
       const seleccion = ELEGIDAS.get(materia.codigo);
       if (seleccion) {
-        const fila = el('div', 'selectores');
-        const selectorGrupo = el('select');
+        if (seleccion.modo === 'equivalencia' && seleccion.equivalencia) {
+          const equivalencias = equivalenciasDisponibles(materia);
+          const equivalenciaActual = resolverEquivalencia(materia, seleccion.equivalencia);
 
-        for (const grupo of materia.grupos) {
-          const opcion = el('option', null, 'Grupo ' + grupo.numero);
-          opcion.value = grupo.numero;
-          opcion.disabled = grupo.estado === 'no_se_activara' ||
-            buscarCombinacionCompatible(materia, grupo.numero) === null;
-          selectorGrupo.appendChild(opcion);
-        }
+          if (equivalenciaActual) {
+            agregarSelectorCarrera(caja, materia, seleccion, equivalencias, false);
+            agregarSelectoresGrupo(
+              caja,
+              materia,
+              equivalenciaActual.materia,
+              seleccion,
+              'equivalencia',
+              equivalenciaActual
+            );
 
-        selectorGrupo.value = seleccion.grupo;
-        selectorGrupo.addEventListener('change', () => {
-          const grupo = materia.grupos.find(g => g.numero === Number(selectorGrupo.value));
-          if (!grupo || grupo.estado === 'no_se_activara') {
-            refrescar();
-            return;
-          }
-          const combinacion = buscarCombinacionCompatible(materia, grupo.numero);
-          if (!combinacion) {
-            refrescar();
-            return;
-          }
-          ELEGIDAS.set(materia.codigo, {
-            grupo: combinacion.grupo.numero,
-            sub: combinacion.subgrupo ? combinacion.subgrupo.numero : null
-          });
-          refrescar();
-        });
-        fila.appendChild(selectorGrupo);
-
-        const grupoActual = materia.grupos.find(g => g.numero === seleccion.grupo);
-        const subgrupos = subgruposValidos(grupoActual);
-        if (subgrupos.length) {
-          const selectorSubgrupo = el('select');
-          for (const subgrupo of subgrupos) {
-            const opcion = el('option', null, 'Lab.' + subgrupo.numero);
-            opcion.value = subgrupo.numero;
-            const candidata = crearInscripcion(materia, grupoActual, subgrupo);
-            opcion.disabled = Boolean(buscarCruce(candidata, materia.codigo));
-            selectorSubgrupo.appendChild(opcion);
-          }
-          selectorSubgrupo.value = seleccion.sub;
-          selectorSubgrupo.addEventListener('change', () => {
-            const subgrupo = grupoActual.subgrupos.find(s => s.numero === Number(selectorSubgrupo.value));
-            if (!subgrupo || buscarCruce(crearInscripcion(materia, grupoActual, subgrupo), materia.codigo)) {
+            const volver = el('button', 'boton-equivalencia', 'Volver a grupo de Sistemas');
+            volver.type = 'button';
+            volver.addEventListener('click', () => {
+              const actual = ELEGIDAS.get(materia.codigo);
+              actual.modo = 'normal';
+              ELEGIDAS.set(materia.codigo, actual);
               refrescar();
-              return;
+            });
+            caja.appendChild(volver);
+          }
+        } else {
+          agregarSelectoresGrupo(caja, materia, materia, seleccion, 'normal');
+
+          const equivalencias = equivalenciasDisponibles(materia);
+          if (equivalencias.length) {
+            const panelAbierto = EQUIVALENCIAS_ABIERTAS.has(materia.codigo);
+            const boton = el(
+              'button',
+              'boton-equivalencia',
+              panelAbierto ? 'Cerrar equivalencias' : 'Equivalencia'
+            );
+            boton.type = 'button';
+            boton.addEventListener('click', () => {
+              if (EQUIVALENCIAS_ABIERTAS.has(materia.codigo)) {
+                EQUIVALENCIAS_ABIERTAS.delete(materia.codigo);
+              } else {
+                EQUIVALENCIAS_ABIERTAS.add(materia.codigo);
+              }
+              refrescar();
+            });
+            caja.appendChild(boton);
+
+            if (panelAbierto) {
+              agregarSelectorCarrera(caja, materia, seleccion, equivalencias, true);
             }
-            ELEGIDAS.set(materia.codigo, { grupo: grupoActual.numero, sub: subgrupo.numero });
-            refrescar();
-          });
-          fila.appendChild(selectorSubgrupo);
+          }
         }
 
-        caja.appendChild(fila);
-        if (grupoActual.estado !== 'abierto' || grupoActual.notas) {
-          caja.appendChild(el('div', 'aviso-grupo', '⚠ ' + (grupoActual.notas || 'Grupo reservado.')));
-        }
         if (materia.notas) caja.appendChild(el('div', 'nota', materia.notas));
       }
 
@@ -514,6 +846,9 @@ function dibujarGrilla() {
           (bloque.tipo === 'LABORATORIO' ? 'Lab.' + inscripcion.subgrupo.numero : 'Teoría') +
             ' · G.' + inscripcion.grupo.numero
         ));
+        if (inscripcion.equivalencia) {
+          elemento.appendChild(el('div', null, 'Equiv. · ' + inscripcion.equivalencia.programa));
+        }
         elemento.appendChild(el('div', null, hora12(bloque.horaInicio) + '–' + hora12(bloque.horaFin)));
         elemento.appendChild(el('div', null, bloque.salonMostrado()));
         columna.appendChild(elemento);
@@ -581,7 +916,7 @@ function dibujarResumen() {
 
   const tabla = el('table');
   const encabezado = el('tr');
-  ['Materia', 'Créditos', 'Grupo', 'Descripción', 'Salones'].forEach(titulo => {
+  ['Materia', 'Créditos', 'Grupo', 'Descripción', 'Equivalencia', 'Salones'].forEach(titulo => {
     encabezado.appendChild(el('th', null, titulo));
   });
   tabla.appendChild(encabezado);
@@ -597,6 +932,13 @@ function dibujarResumen() {
         (inscripcion.subgrupo ? ' Lab.' + inscripcion.subgrupo.numero : '')
     ));
     fila.appendChild(el('td', null, inscripcion.grupo.descripcion || '-'));
+    fila.appendChild(el(
+      'td',
+      null,
+      inscripcion.equivalencia
+        ? inscripcion.equivalencia.programa + ' · ' + inscripcion.equivalencia.codigo
+        : '-'
+    ));
     const salones = [...new Set(inscripcion.bloques.map(b =>
       (b.tipo === 'LABORATORIO' ? 'Lab: ' : 'Teoría: ') + b.salonMostrado()
     ))];
@@ -606,48 +948,64 @@ function dibujarResumen() {
   resumen.appendChild(tabla);
 }
 
-// ---------- Carga automática desde materias.json ----------
-fetch('materias.json').then(respuesta => respuesta.json()).then(datos => {
+// ---------- Carga de materias y catálogos de equivalencias ----------
+async function cargarAplicacion() {
+  const respuesta = await fetch('materias.json');
+  if (!respuesta.ok) throw new Error('HTTP ' + respuesta.status);
+  const datos = await respuesta.json();
   completarDatos(datos);
   DATOS = datos;
-  LUGARES = Object.fromEntries(datos.lugares.map(lugar => [lugar.id, lugar.nombre]));
+
+  const erroresCatalogos = [];
+  CATALOGOS_EQUIVALENCIA = await Promise.all(
+    (datos.catalogosEquivalencia || []).map(async catalogo => {
+      try {
+        const respuestaCatalogo = await fetch(catalogo.archivo);
+        if (!respuestaCatalogo.ok) throw new Error('HTTP ' + respuestaCatalogo.status);
+        const datosCatalogo = await respuestaCatalogo.json();
+        completarDatos(datosCatalogo);
+        return { ...catalogo, datos: datosCatalogo };
+      } catch (error) {
+        erroresCatalogos.push(catalogo.programa + ': ' + error.message);
+        return { ...catalogo, datos: null };
+      }
+    })
+  );
+
+  const lugares = [...(datos.lugares || [])];
+  for (const catalogo of CATALOGOS_EQUIVALENCIA) {
+    if (catalogo.datos) lugares.push(...(catalogo.datos.lugares || []));
+  }
+  LUGARES = Object.fromEntries(lugares.map(lugar => [lugar.id, lugar.nombre]));
 
   document.getElementById('meta').textContent =
     datos.programa + ' · ' + datos.periodo + ' · actualizado ' + datos.ultimaActualizacion;
-  document.getElementById('aviso').textContent = datos.aviso;
+  document.getElementById('aviso').textContent = datos.aviso +
+    (erroresCatalogos.length
+      ? ' No se cargaron algunos catálogos de equivalencias: ' + erroresCatalogos.join('; ')
+      : '');
 
   try {
     const guardadas = JSON.parse(localStorage.getItem('horario_unillanos') || '[]');
-    let creditosRestaurados = 0;
 
     for (const [codigo, seleccion] of guardadas) {
       const materia = datos.materias.find(m => m.codigo === codigo);
       if (!materia || motivoBloqueo(codigo)) continue;
 
-      const grupo = materia.grupos.find(g => g.numero === seleccion.grupo);
-      if (!grupo || grupo.estado === 'no_se_activara') continue;
-
-      const subgrupos = subgruposValidos(grupo);
-      const subgrupo = subgrupos.find(s => s.numero === seleccion.sub) ||
-        (subgrupos.length ? subgrupos[0] : null);
       const creditosMateria = creditosDe(materia);
-      if (creditosMateria === null || creditosRestaurados + creditosMateria > MAX_CREDITOS_ABSOLUTO) {
-        continue;
-      }
+      if (creditosMateria === null || totalCreditos() + creditosMateria > MAX_CREDITOS_ABSOLUTO) continue;
 
-      const candidata = crearInscripcion(materia, grupo, subgrupo);
-      if (buscarCruce(candidata, codigo)) continue;
+      const candidata = crearInscripcionDesdeSeleccion(materia, seleccion);
+      if (!candidata || buscarCruce(candidata, codigo)) continue;
 
-      ELEGIDAS.set(codigo, {
-        grupo: grupo.numero,
-        sub: subgrupo ? subgrupo.numero : null
-      });
-      creditosRestaurados += creditosMateria;
+      ELEGIDAS.set(codigo, seleccion);
     }
   } catch (e) {}
 
   refrescar();
-}).catch(error => {
+}
+
+cargarAplicacion().catch(error => {
   document.getElementById('aviso').textContent = 'No se pudo cargar materias.json: ' + error;
 });
 

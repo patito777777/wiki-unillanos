@@ -2865,6 +2865,665 @@
       "relacion": "1:2",
       "ciclo": "fundamental",
       "equivalencias": []
+    },
+    {
+      "codigo": "603801",
+      "nombre": "Curso 1 Profundización",
+      "semestre": 8,
+      "creditos": 3,
+      "tipo": "electiva",
+      "area": "profundizacion",
+      "naturaleza": "TP",
+      "ciclo": "especifico",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "VIERNES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "-",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 960,
+                  "horaFin": 1080,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ],
+          "descripcion": "TELEMÁTICA 1 - INFRAESTRUCTURA DE T.I. Y COMPUTACIÓN EN LA NUBE. PARA LA APERTURA SE REQUIERE UN MÍNIMO DE 8 ESTUDIANTES."
+        },
+        {
+          "numero": 2,
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "-",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 600,
+                  "horaFin": 720,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ],
+          "descripcion": "SOFTWARE 1 - DESARROLLO DE SOFTWARE BASADO EN PROCESOS DE NEGOCIO. PARA LA APERTURA SE REQUIERE UN MÍNIMO DE 8 ESTUDIANTES."
+        },
+        {
+          "numero": 3,
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "B17-1",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 360,
+                  "horaFin": 480,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ],
+          "descripcion": "COMPUTACIÓN 1 - TEORÍA DE LA COMPUTACIÓN. PARA LA APERTURA SE REQUIERE UN MÍNIMO DE 8 ESTUDIANTES."
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true
+    },
+    {
+      "codigo": "603803",
+      "nombre": "Simulación Computacional",
+      "semestre": 8,
+      "creditos": 3,
+      "tipo": "obligatoria",
+      "area": "profesional",
+      "naturaleza": "TP",
+      "ciclo": "especifico",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "idLugarReal": "sala_mca",
+              "fuenteSalon": "estudiante"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "LUNES",
+                  "horaInicio": 600,
+                  "horaFin": 720,
+                  "idLugarReal": "sala_mca",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [
+        "603502"
+      ],
+      "prerrequisitosConfirmados": true
+    },
+    {
+      "codigo": "603804",
+      "nombre": "Arquitectura Empresarial",
+      "semestre": 8,
+      "creditos": 3,
+      "tipo": "obligatoria",
+      "area": "profesional",
+      "naturaleza": "TP",
+      "ciclo": "especifico",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "B12-4",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 720,
+                  "horaFin": 840,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true
+    },
+    {
+      "codigo": "603805",
+      "nombre": "Trabajo de Grado 1",
+      "semestre": 8,
+      "creditos": 2,
+      "tipo": "obligatoria",
+      "area": "profesional",
+      "naturaleza": "TP",
+      "ciclo": "especifico",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "JUEVES",
+              "horaInicio": 780,
+              "horaFin": 900,
+              "salonSiau": "-",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 900,
+                  "horaFin": 960,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [
+        "603701"
+      ],
+      "prerrequisitosConfirmados": true
+    },
+    {
+      "codigo": "603901",
+      "nombre": "Curso 2 Profundización",
+      "semestre": 9,
+      "creditos": 3,
+      "tipo": "electiva",
+      "area": "profundizacion",
+      "naturaleza": "TP",
+      "ciclo": "especifico",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "-",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 600,
+                  "horaFin": 720,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ],
+          "descripcion": "TELEMATICA 2: ASPECTOS AVANZADOS DE ENRUTAMIENTO"
+        },
+        {
+          "numero": 2,
+          "bloquesTeoria": [
+            {
+              "dia": "VIERNES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "-",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 600,
+                  "horaFin": 720,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ],
+          "descripcion": "SOFTWARE 2: DESARROLLO DE SOFTWARE BASADO EN ARQUITECTURAS"
+        },
+        {
+          "numero": 3,
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "-",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MARTES",
+                  "horaInicio": 600,
+                  "horaFin": 720,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ],
+          "descripcion": "COMPUTACIÓN 2: COMPUTACIÓN INTELIGENTE"
+        }
+      ],
+      "prerrequisitos": [
+        "603801"
+      ],
+      "prerrequisitosConfirmados": true
+    },
+    {
+      "codigo": "603904",
+      "nombre": "Lenguaje de Programación",
+      "semestre": 9,
+      "creditos": 3,
+      "tipo": "obligatoria",
+      "area": "profesional",
+      "naturaleza": "TP",
+      "ciclo": "especifico",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 960,
+              "horaFin": 1080,
+              "salonSiau": "B52-2",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "LUNES",
+                  "horaInicio": 600,
+                  "horaFin": 720,
+                  "idLugarReal": "sala_gc1",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "LUNES",
+                  "horaInicio": 480,
+                  "horaFin": 600,
+                  "idLugarReal": "sala_gc1",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true
+    },
+    {
+      "codigo": "603905",
+      "nombre": "Electiva Profesional 4",
+      "semestre": 9,
+      "creditos": 3,
+      "tipo": "electiva",
+      "area": "profesional",
+      "naturaleza": "TP",
+      "ciclo": "especifico",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "E7-1",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 360,
+                  "horaFin": 480,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ],
+          "descripcion": "BASES DE DATOS GEOESPACIALES - PARA LA APERTURA SE REQUIERE UN MÍNIMO DE 10 ESTUDIANTES."
+        },
+        {
+          "numero": 2,
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "-",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 360,
+                  "horaFin": 480,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ],
+          "descripcion": "INDUSTRIA 4.0 Y MANUFACTURA ADITIVA - PARA LA APERTURA SE REQUIERE UN MÍNIMO DE 10 ESTUDIANTES."
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true
+    },
+    {
+      "codigo": "603001",
+      "nombre": "Curso 3 Profundización",
+      "semestre": 10,
+      "creditos": 3,
+      "tipo": "electiva",
+      "area": "profundizacion",
+      "naturaleza": "TP",
+      "ciclo": "especifico",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "-",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MARTES",
+                  "horaInicio": 840,
+                  "horaFin": 960,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ],
+          "descripcion": "TELEMATICA 3: BLOCKCHAIN"
+        },
+        {
+          "numero": 2,
+          "bloquesTeoria": [
+            {
+              "dia": "JUEVES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "-",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 480,
+                  "horaFin": 600,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ],
+          "descripcion": "SOFTWARE 3: DEVOPS"
+        },
+        {
+          "numero": 3,
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 960,
+              "horaFin": 1080,
+              "salonSiau": "-",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 960,
+                  "horaFin": 1080,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ],
+          "descripcion": "COMPUTACIÓN 3: INTRODUCCIÓN A LA ANALÍTICA DE DATOS"
+        }
+      ],
+      "prerrequisitos": [
+        "603901"
+      ],
+      "prerrequisitosConfirmados": true
+    },
+    {
+      "codigo": "603002",
+      "nombre": "Electiva Profesional 5",
+      "semestre": 10,
+      "creditos": 3,
+      "tipo": "electiva",
+      "area": "profesional",
+      "naturaleza": "TP",
+      "ciclo": "especifico",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "-",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [],
+          "descripcion": "EQUIVALENCIAS CON ELECTIVAS DE PROFUNDIZACIÓN"
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true
+    },
+    {
+      "codigo": "603003",
+      "nombre": "Trabajo de Grado 2",
+      "semestre": 10,
+      "creditos": 4,
+      "tipo": "obligatoria",
+      "area": "profesional",
+      "naturaleza": "TP",
+      "ciclo": "especifico",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 960,
+              "horaFin": 1080,
+              "salonSiau": "B17-1",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "VIERNES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "-",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 720,
+                  "horaFin": 840,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [
+        "603805"
+      ],
+      "prerrequisitosConfirmados": true
+    },
+    {
+      "codigo": "603004",
+      "nombre": "Electiva Complementaria",
+      "semestre": 10,
+      "creditos": 2,
+      "tipo": "electiva",
+      "area": "complementaria",
+      "naturaleza": "T",
+      "ciclo": "especifico",
+      "relacion": "1:2",
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "JUEVES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "-",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true
     }
   ],
   "avisoPrerrequisitos": "Prerrequisitos informados por estudiante. Para materias con varios, hay que haber aprobado todos."

@@ -2,7 +2,7 @@
   "programa": "Ingeniería de Procesos",
   "periodo": "2027-1",
   "ultimaActualizacion": "2026-12-20",
-  "aviso": "Catálogo de equivalencias para el armador de horarios. Horarios de referencia extraídos de SIAU.",
+  "aviso": "Catálogo curricular de Ingeniería de Procesos basado en el plan PIP 2027-I. Los horarios SIAU cargados corresponden por ahora al primer semestre; los demás grupos se incorporarán cuando estén disponibles.",
   "lugares": [],
   "materias": [
     {
@@ -101,7 +101,1121 @@
         }
       ],
       "prerrequisitos": [],
-      "prerrequisitosConfirmados": true
+      "prerrequisitosConfirmados": true,
+      "equivalencias": [
+        "603103"
+      ],
+      "ciclo": "no_aplica",
+      "codigoPlan": "1101"
+    },
+    {
+      "codigo": "6111102",
+      "nombre": "Química Básica",
+      "semestre": 1,
+      "naturaleza": "TP",
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "NUEVOS PRIMER SEMESTRE PROCESOS",
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "B3-2",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "JUEVES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "SALA 2",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MARTES",
+                  "horaInicio": 720,
+                  "horaFin": 900,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "MARTES",
+                  "horaInicio": 900,
+                  "horaFin": 1080,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "descripcion": "ESTUDIANTES NUEVOS ING.PROCESOS - ING. AMBIENTAL - BIOLOGIA",
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "B3-3",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "JUEVES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "B3-3",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "LUNES",
+                  "horaInicio": 360,
+                  "horaFin": 540,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 900,
+                  "horaFin": 1080,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "descripcion": "REPITENTES DE ING PROCESOS - ING AMBIENTAL - BIOLOGIA",
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "B12-4",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "JUEVES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "B12-4",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "LUNES",
+                  "horaInicio": 540,
+                  "horaFin": 720,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "LUNES",
+                  "horaInicio": 900,
+                  "horaFin": 1080,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "creditos": 4,
+      "area": "basica",
+      "relacion": "1:1",
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1102"
+    },
+    {
+      "codigo": "6111103",
+      "nombre": "Dibujo Asistido por Computador",
+      "semestre": 1,
+      "naturaleza": "TP",
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "NUEVOS PRIMER SEMESTRE",
+          "bloquesTeoria": [
+            {
+              "dia": "JUEVES",
+              "horaInicio": 600,
+              "horaFin": 660,
+              "salonSiau": "-",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 720,
+                  "horaFin": 840,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 960,
+                  "horaFin": 1080,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            },
+            {
+              "numero": 3,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 360,
+                  "horaFin": 480,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "creditos": 2,
+      "area": "profesional",
+      "relacion": "1:1",
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1103"
+    },
+    {
+      "codigo": "6111104",
+      "nombre": "Introducción a la Ingeniería de Procesos",
+      "semestre": 1,
+      "naturaleza": "T",
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "NUEVOS PRIMER SEMESTRE",
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 600,
+              "horaFin": 720,
+              "salonSiau": "B3-2",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        }
+      ],
+      "creditos": 2,
+      "area": "profesional",
+      "relacion": "1:1",
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1104"
+    },
+    {
+      "codigo": "6111105",
+      "nombre": "Procesos Comunicativos",
+      "semestre": 1,
+      "naturaleza": "T",
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "NUEVOS PRIMER SEMESTRE",
+          "bloquesTeoria": [
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "B3-2",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        }
+      ],
+      "creditos": 2,
+      "area": "basica",
+      "relacion": "1:1",
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1105"
+    },
+    {
+      "codigo": "6111106",
+      "nombre": "Desarrollo del Pensamiento Lógico Matemático",
+      "semestre": 1,
+      "naturaleza": "T",
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "NUEVOS PRIMER SEMESTRE",
+          "bloquesTeoria": [
+            {
+              "dia": "SABADO",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "B3-3",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        }
+      ],
+      "creditos": 2,
+      "area": "basica",
+      "relacion": "1:1",
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1106"
+    },
+    {
+      "codigo": "6111201",
+      "nombre": "Cálculo Integral",
+      "semestre": 2,
+      "grupos": [],
+      "creditos": 4,
+      "area": "basica",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1201"
+    },
+    {
+      "codigo": "6111202",
+      "nombre": "Álgebra Lineal",
+      "semestre": 2,
+      "grupos": [],
+      "creditos": 3,
+      "area": "basica",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1202"
+    },
+    {
+      "codigo": "6111203",
+      "nombre": "Química Analítica e Instrumental",
+      "semestre": 2,
+      "grupos": [],
+      "creditos": 3,
+      "area": "basica",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [
+        "6111102"
+      ],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1203"
+    },
+    {
+      "codigo": "6111204",
+      "nombre": "Física Mecánica",
+      "semestre": 2,
+      "grupos": [],
+      "creditos": 4,
+      "area": "basica",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1204"
+    },
+    {
+      "codigo": "6111205",
+      "nombre": "Cátedra Democracia y Paz",
+      "semestre": 2,
+      "grupos": [],
+      "creditos": 2,
+      "area": "complementaria",
+      "naturaleza": "T",
+      "relacion": "1:2",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1205"
+    },
+    {
+      "codigo": "6111206",
+      "nombre": "Cátedra Orinoquía",
+      "semestre": 2,
+      "grupos": [],
+      "creditos": 2,
+      "area": "complementaria",
+      "naturaleza": "T",
+      "relacion": "1:2",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1206"
+    },
+    {
+      "codigo": "6111301",
+      "nombre": "Cálculo Multivariado",
+      "semestre": 3,
+      "grupos": [],
+      "creditos": 4,
+      "area": "basica",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [
+        "6111201"
+      ],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1301"
+    },
+    {
+      "codigo": "6111302",
+      "nombre": "Termodinámica",
+      "semestre": 3,
+      "grupos": [],
+      "creditos": 3,
+      "area": "basica",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [
+        "6111204"
+      ],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1302"
+    },
+    {
+      "codigo": "6111303",
+      "nombre": "Química Orgánica",
+      "semestre": 3,
+      "grupos": [],
+      "creditos": 3,
+      "area": "basica",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [
+        "6111203"
+      ],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1303"
+    },
+    {
+      "codigo": "6111304",
+      "nombre": "Electricidad y Magnetismo",
+      "semestre": 3,
+      "grupos": [],
+      "creditos": 3,
+      "area": "basica",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [
+        "603304"
+      ],
+      "prerrequisitos": [
+        "6111204"
+      ],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1304"
+    },
+    {
+      "codigo": "6111305",
+      "nombre": "Probabilidad y Estadística",
+      "semestre": 3,
+      "grupos": [],
+      "creditos": 3,
+      "area": "basica",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1305"
+    },
+    {
+      "codigo": "6111306",
+      "nombre": "Ciencia, Tecnología y Desarrollo",
+      "semestre": 3,
+      "grupos": [],
+      "creditos": 2,
+      "area": "complementaria",
+      "naturaleza": "T",
+      "relacion": "1:2",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1306"
+    },
+    {
+      "codigo": "6111401",
+      "nombre": "Ecuaciones Diferenciales",
+      "semestre": 4,
+      "grupos": [],
+      "creditos": 3,
+      "area": "basica",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [
+        "6111301"
+      ],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1401"
+    },
+    {
+      "codigo": "6111402",
+      "nombre": "Balance de Materia y Energía",
+      "semestre": 4,
+      "grupos": [],
+      "creditos": 3,
+      "area": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [
+        "6111201",
+        "6111302"
+      ],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1402"
+    },
+    {
+      "codigo": "6111403",
+      "nombre": "Mecánica de Fluidos",
+      "semestre": 4,
+      "grupos": [],
+      "creditos": 3,
+      "area": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [
+        "6111204"
+      ],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1403"
+    },
+    {
+      "codigo": "6111404",
+      "nombre": "Diseño de Experimentos",
+      "semestre": 4,
+      "grupos": [],
+      "creditos": 2,
+      "area": "basica",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [
+        "6111305"
+      ],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1404"
+    },
+    {
+      "codigo": "6111405",
+      "nombre": "Fundamentos de Programación",
+      "semestre": 4,
+      "grupos": [],
+      "creditos": 3,
+      "area": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [
+        "603101"
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1405"
+    },
+    {
+      "codigo": "6111406",
+      "nombre": "Fisicoquímica",
+      "semestre": 4,
+      "grupos": [],
+      "creditos": 3,
+      "area": "basica",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [
+        "6111302"
+      ],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1406"
+    },
+    {
+      "codigo": "6111501",
+      "nombre": "Métodos Numéricos",
+      "semestre": 5,
+      "grupos": [],
+      "creditos": 3,
+      "area": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1501"
+    },
+    {
+      "codigo": "6111502",
+      "nombre": "Transferencia de Calor",
+      "semestre": 5,
+      "grupos": [],
+      "creditos": 3,
+      "area": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [
+        "6111402",
+        "6111403"
+      ],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1502"
+    },
+    {
+      "codigo": "6111503",
+      "nombre": "Gestión Integrada",
+      "semestre": 5,
+      "grupos": [],
+      "creditos": 3,
+      "area": "profesional",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1503"
+    },
+    {
+      "codigo": "6111504",
+      "nombre": "Manejo de Sólidos",
+      "semestre": 5,
+      "grupos": [],
+      "creditos": 3,
+      "area": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1504"
+    },
+    {
+      "codigo": "6111505",
+      "nombre": "Gestión de Producción",
+      "semestre": 5,
+      "grupos": [],
+      "creditos": 3,
+      "area": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1505"
+    },
+    {
+      "codigo": "6111506",
+      "nombre": "Ingeniería Económica",
+      "semestre": 5,
+      "grupos": [],
+      "creditos": 3,
+      "area": "profesional",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1506"
+    },
+    {
+      "codigo": "6111601",
+      "nombre": "Ingeniería de las Reacciones",
+      "semestre": 6,
+      "grupos": [],
+      "creditos": 3,
+      "area": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1601"
+    },
+    {
+      "codigo": "6111602",
+      "nombre": "Química Inorgánica",
+      "semestre": 6,
+      "grupos": [],
+      "creditos": 3,
+      "area": "basica",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1602"
+    },
+    {
+      "codigo": "6111603",
+      "nombre": "Transferencia de Masa",
+      "semestre": 6,
+      "grupos": [],
+      "creditos": 3,
+      "area": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [
+        "6111402"
+      ],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1603"
+    },
+    {
+      "codigo": "6111604",
+      "nombre": "Procesos de Manufactura",
+      "semestre": 6,
+      "grupos": [],
+      "creditos": 3,
+      "area": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1604"
+    },
+    {
+      "codigo": "6111605",
+      "nombre": "Procesos Industriales",
+      "semestre": 6,
+      "grupos": [],
+      "creditos": 3,
+      "area": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1605"
+    },
+    {
+      "codigo": "6111606",
+      "nombre": "Logística y Distribución Industrial",
+      "semestre": 6,
+      "grupos": [],
+      "creditos": 3,
+      "area": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1606"
+    },
+    {
+      "codigo": "6111701",
+      "nombre": "Ciencia de los Materiales",
+      "semestre": 7,
+      "grupos": [],
+      "creditos": 3,
+      "area": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1701"
+    },
+    {
+      "codigo": "6111702",
+      "nombre": "Electiva Profesional I",
+      "semestre": 7,
+      "grupos": [],
+      "creditos": 3,
+      "area": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "electiva",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1702"
+    },
+    {
+      "codigo": "6111703",
+      "nombre": "Operaciones Unitarias",
+      "semestre": 7,
+      "grupos": [],
+      "creditos": 3,
+      "area": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [
+        "6111603"
+      ],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1703"
+    },
+    {
+      "codigo": "6111704",
+      "nombre": "Diseño de Productos",
+      "semestre": 7,
+      "grupos": [],
+      "creditos": 2,
+      "area": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1704"
+    },
+    {
+      "codigo": "6111705",
+      "nombre": "Control y Automatización de Procesos Industriales",
+      "semestre": 7,
+      "grupos": [],
+      "creditos": 3,
+      "area": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [
+        "6111605"
+      ],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1705"
+    },
+    {
+      "codigo": "6111706",
+      "nombre": "Curso Profundización I",
+      "semestre": 7,
+      "grupos": [],
+      "creditos": 4,
+      "area": "profundizacion",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1706"
+    },
+    {
+      "codigo": "6111801",
+      "nombre": "Electiva Complementaria I",
+      "semestre": 8,
+      "grupos": [],
+      "creditos": 2,
+      "area": "complementaria",
+      "naturaleza": "T",
+      "relacion": "1:2",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "electiva",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1801"
+    },
+    {
+      "codigo": "6111802",
+      "nombre": "Electiva Profesional II",
+      "semestre": 8,
+      "grupos": [],
+      "creditos": 3,
+      "area": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "electiva",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1802"
+    },
+    {
+      "codigo": "6111803",
+      "nombre": "Diseño de Procesos",
+      "semestre": 8,
+      "grupos": [],
+      "creditos": 3,
+      "area": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [
+        "6111703"
+      ],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1803"
+    },
+    {
+      "codigo": "6111804",
+      "nombre": "Metodología de la Investigación",
+      "semestre": 8,
+      "grupos": [],
+      "creditos": 3,
+      "area": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:2",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1804"
+    },
+    {
+      "codigo": "6111805",
+      "nombre": "Formulación y Evaluación de Proyectos",
+      "semestre": 8,
+      "grupos": [],
+      "creditos": 3,
+      "area": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1805"
+    },
+    {
+      "codigo": "6111806",
+      "nombre": "Curso Profundización II",
+      "semestre": 8,
+      "grupos": [],
+      "creditos": 4,
+      "area": "profundizacion",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [
+        "6111706"
+      ],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1806"
+    },
+    {
+      "codigo": "6111901",
+      "nombre": "Electiva Complementaria II",
+      "semestre": 9,
+      "grupos": [],
+      "creditos": 2,
+      "area": "complementaria",
+      "naturaleza": "T",
+      "relacion": "1:2",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "electiva",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1901"
+    },
+    {
+      "codigo": "6111902",
+      "nombre": "Electiva Profesional III",
+      "semestre": 9,
+      "grupos": [],
+      "creditos": 3,
+      "area": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "electiva",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1902"
+    },
+    {
+      "codigo": "6111903",
+      "nombre": "Simulación y Optimización de Procesos",
+      "semestre": 9,
+      "grupos": [],
+      "creditos": 3,
+      "area": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1903"
+    },
+    {
+      "codigo": "6111904",
+      "nombre": "Trabajo de Grado",
+      "semestre": 9,
+      "grupos": [],
+      "creditos": 4,
+      "area": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:2",
+      "equivalencias": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1904"
+    },
+    {
+      "codigo": "6111905",
+      "nombre": "Curso Profundización III",
+      "semestre": 9,
+      "grupos": [],
+      "creditos": 4,
+      "area": "profundizacion",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "equivalencias": [],
+      "prerrequisitos": [
+        "6111806"
+      ],
+      "prerrequisitosConfirmados": true,
+      "tipo": "obligatoria",
+      "ciclo": "no_aplica",
+      "codigoPlan": "1905"
     }
-  ]
+  ],
+  "avisoPrerrequisitos": "Prerrequisitos no incorporados todavía."
 }

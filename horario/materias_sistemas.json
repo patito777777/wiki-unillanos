@@ -1,0 +1,2871 @@
+{
+  "programa": "Ingeniería de Sistemas",
+  "periodo": "2027-1",
+  "ultimaActualizacion": "2026-12-20",
+  "aviso": "Horario ilustrativo hecho por estudiantes. No es el SIAU. Los datos de salas son aportados por estudiantes y pueden cambiar.",
+  "lugares": [
+    {
+      "id": "sala_a",
+      "nombre": "Sala A"
+    },
+    {
+      "id": "sala_b",
+      "nombre": "Sala B"
+    },
+    {
+      "id": "sala_d",
+      "nombre": "Sala D"
+    },
+    {
+      "id": "sala_e",
+      "nombre": "Sala E"
+    },
+    {
+      "id": "sala_gc1",
+      "nombre": "Sala GC1"
+    },
+    {
+      "id": "sala_gc2",
+      "nombre": "Sala GC2"
+    },
+    {
+      "id": "sala_mca",
+      "nombre": "Sala MCA"
+    },
+    {
+      "id": "sala_redes",
+      "nombre": "Sala de Redes"
+    },
+    {
+      "id": "audiovisuales_2",
+      "nombre": "Sala de Audiovisuales 2"
+    },
+    {
+      "id": "lab_fisica",
+      "nombre": "Laboratorio de física (sala variable)"
+    },
+    {
+      "id": "lab_electronica",
+      "nombre": "Laboratorio de electrónica (sala por confirmar)"
+    }
+  ],
+  "materias": [
+    {
+      "codigo": "603101",
+      "nombre": "Algoritmia y Programación",
+      "semestre": 1,
+      "creditos": 4,
+      "tipo": "obligatoria",
+      "notas": "Repitentes: tomar G.2 (G.1 y G.3 reservados a estudiantes nuevos). Informe de estudiante, sin confirmar con la universidad.",
+      "grupos": [
+        {
+          "numero": 1,
+          "estado": "reservado_nuevos",
+          "notas": "Puede no aparecer al inscribir: según estudiantes, el semestre 1 se reserva para nuevos. Sin confirmar.",
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "E4-304",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MARTES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "E4-304",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 360,
+                  "horaFin": 480,
+                  "idLugarReal": "sala_d",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 360,
+                  "horaFin": 480,
+                  "idLugarReal": "sala_d",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            },
+            {
+              "numero": 3,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 360,
+                  "horaFin": 480,
+                  "idLugarReal": "sala_d",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ],
+          "descripcion": "HORARIO 1"
+        },
+        {
+          "numero": 2,
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "E4-303",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MARTES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "E4-303",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 360,
+                  "horaFin": 480,
+                  "idLugarReal": "sala_mca",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 360,
+                  "horaFin": 480,
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ],
+          "descripcion": "ESTUDIANTES REPITENTES"
+        },
+        {
+          "numero": 3,
+          "estado": "reservado_nuevos",
+          "notas": "Puede no aparecer al inscribir: según estudiantes, el semestre 1 se reserva para nuevos. Sin confirmar.",
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "E4-304",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MARTES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "E4-304",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 780,
+                  "horaFin": 900,
+                  "idLugarReal": "sala_gc1",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 720,
+                  "horaFin": 840,
+                  "idLugarReal": "sala_gc1",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            },
+            {
+              "numero": 3,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 720,
+                  "horaFin": 840,
+                  "idLugarReal": "sala_gc1",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ],
+          "descripcion": "HORARIO 2"
+        }
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "basica_de_ingenieria",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "fundamental",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603102",
+      "nombre": "Introducción a la Ingeniería de Sistemas",
+      "semestre": 1,
+      "creditos": 4,
+      "tipo": "obligatoria",
+      "notas": "Quien la pierde queda a la espera de matrícula automática en G.3 Lab.3 (caso de un conocido). Sin confirmar.",
+      "grupos": [
+        {
+          "numero": 1,
+          "estado": "reservado_nuevos",
+          "notas": "Puede no aparecer al inscribir: según estudiantes, el semestre 1 se reserva para nuevos. Sin confirmar.",
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 600,
+              "horaFin": 720,
+              "salonSiau": "E4-304",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "VIERNES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "E4-304",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 600,
+                  "horaFin": 720,
+                  "idLugarReal": "sala_d",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "LUNES",
+                  "horaInicio": 600,
+                  "horaFin": 720,
+                  "idLugarReal": "sala_gc2",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            },
+            {
+              "numero": 3,
+              "bloques": [
+                {
+                  "dia": "MARTES",
+                  "horaInicio": 480,
+                  "horaFin": 600,
+                  "idLugarReal": "sala_gc2",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ],
+          "descripcion": "HORARIO 1"
+        },
+        {
+          "numero": 3,
+          "estado": "asignacion_automatica",
+          "notas": "Según un conocido, a quien pierde la materia lo matriculan automáticamente en G.3 Lab.3. Sin confirmar.",
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 960,
+              "horaFin": 1080,
+              "salonSiau": "E4-304",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "SABADO",
+              "horaInicio": 600,
+              "horaFin": 720,
+              "salonSiau": "E4-304",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MARTES",
+                  "horaInicio": 960,
+                  "horaFin": 1080,
+                  "idLugarReal": "sala_e",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 960,
+                  "horaFin": 1080,
+                  "idLugarReal": "sala_e",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            },
+            {
+              "numero": 3,
+              "bloques": [
+                {
+                  "dia": "SABADO",
+                  "horaInicio": 780,
+                  "horaFin": 900,
+                  "idLugarReal": "sala_d",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ],
+          "descripcion": "HORARIO 2"
+        }
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "especifico",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603103",
+      "nombre": "Cálculo Diferencial",
+      "semestre": 1,
+      "creditos": 4,
+      "tipo": "obligatoria",
+      "notas": "Repitentes: tomar G.2 o buscar equivalencia. Informe de estudiante, sin confirmar.",
+      "grupos": [
+        {
+          "numero": 1,
+          "estado": "reservado_nuevos",
+          "notas": "Puede no aparecer al inscribir: según estudiantes, el semestre 1 se reserva para nuevos. Sin confirmar.",
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "E4-304",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "E4-304",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "JUEVES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "E4-304",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [],
+          "descripcion": "HORARIO 1"
+        },
+        {
+          "numero": 2,
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "E4-102",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "E4-102",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "JUEVES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "E4-102",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [],
+          "descripcion": "ESTUDIANTES REPITENTES"
+        },
+        {
+          "numero": 3,
+          "estado": "reservado_nuevos",
+          "notas": "Puede no aparecer al inscribir: según estudiantes, el semestre 1 se reserva para nuevos. Sin confirmar.",
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "E4-304",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MARTES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "E4-304",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "SABADO",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "E4-304",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [],
+          "descripcion": "HORARIO 2"
+        }
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "basica",
+      "componenteCurricular": "basica",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "ciclo": "fundamental",
+      "equivalencias": [
+        "6111101"
+      ]
+    },
+    {
+      "codigo": "603104",
+      "nombre": "Procesos Comunicativos",
+      "semestre": 1,
+      "creditos": 2,
+      "tipo": "obligatoria",
+      "notas": "Repitentes: buscar equivalencia en otra carrera. Informe de estudiante, sin confirmar.",
+      "grupos": [
+        {
+          "numero": 1,
+          "estado": "reservado_nuevos",
+          "notas": "Puede no aparecer al inscribir: según estudiantes, el semestre 1 se reserva para nuevos. Sin confirmar.",
+          "bloquesTeoria": [
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 600,
+              "horaFin": 780,
+              "salonSiau": "E4-304",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [],
+          "descripcion": "HORARIO 1"
+        },
+        {
+          "numero": 2,
+          "bloquesTeoria": [
+            {
+              "dia": "VIERNES",
+              "horaInicio": 840,
+              "horaFin": 1020,
+              "salonSiau": "E4-301",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [],
+          "descripcion": "HORARIO 2",
+          "notas": "Puede no aparecer al inscribir: según estudiantes, el semestre 1 se reserva para nuevos. Sin confirmar."
+        }
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "basica",
+      "componenteCurricular": "basica",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "ciclo": "fundamental",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603105",
+      "nombre": "Desarrollo del Pensamiento Lógico Matemático",
+      "semestre": 1,
+      "creditos": 2,
+      "tipo": "obligatoria",
+      "notas": "Repitentes: buscar equivalencia en otra carrera. Informe de estudiante, sin confirmar.",
+      "grupos": [
+        {
+          "numero": 1,
+          "estado": "reservado_nuevos",
+          "notas": "Puede no aparecer al inscribir: según estudiantes, el semestre 1 se reserva para nuevos. Sin confirmar.",
+          "bloquesTeoria": [
+            {
+              "dia": "JUEVES",
+              "horaInicio": 840,
+              "horaFin": 1020,
+              "salonSiau": "E4-304",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        },
+        {
+          "numero": 2,
+          "bloquesTeoria": [
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 900,
+              "horaFin": 1080,
+              "salonSiau": "E4-304",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [],
+          "notas": "Puede no aparecer al inscribir: según estudiantes, el semestre 1 se reserva para nuevos. Sin confirmar."
+        }
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "basica",
+      "componenteCurricular": "basica",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "ciclo": "fundamental",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603201",
+      "nombre": "Programación Orientada a Objetos",
+      "semestre": 2,
+      "creditos": 4,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 600,
+              "horaFin": 720,
+              "salonSiau": "E4-103",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MARTES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "E4-103",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 840,
+                  "horaFin": 960,
+                  "idLugarReal": "sala_e",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 600,
+                  "horaFin": 720,
+                  "idLugarReal": "sala_e",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ],
+          "descripcion": "HORARIO 1"
+        },
+        {
+          "numero": 2,
+          "descripcion": "GRUPO REPITENTES",
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "B3-4",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "E4-303",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "LUNES",
+                  "horaInicio": 360,
+                  "horaFin": 480,
+                  "idLugarReal": "sala_d",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 960,
+              "horaFin": 1080,
+              "salonSiau": "E4-103",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "VIERNES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "E4-103",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "LUNES",
+                  "horaInicio": 960,
+                  "horaFin": 1080,
+                  "idLugarReal": "sala_d",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 960,
+                  "horaFin": 1080,
+                  "idLugarReal": "sala_e",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ],
+          "descripcion": "HORARIO 2"
+        }
+      ],
+      "prerrequisitos": [
+        "603101"
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "basica_de_ingenieria",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "fundamental",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603202",
+      "nombre": "Sistemas Digitales",
+      "semestre": 2,
+      "creditos": 3,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "JUEVES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "E4-103",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 480,
+                  "horaFin": 600,
+                  "idLugarReal": "lab_electronica",
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 720,
+                  "horaFin": 840,
+                  "idLugarReal": "lab_electronica",
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
+                }
+              ]
+            },
+            {
+              "numero": 3,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 360,
+                  "horaFin": 480,
+                  "idLugarReal": "lab_electronica",
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
+                }
+              ]
+            }
+          ],
+          "descripcion": "HORARIO 1"
+        },
+        {
+          "numero": 3,
+          "bloquesTeoria": [
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "E4-103",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 960,
+                  "horaFin": 1080,
+                  "idLugarReal": "lab_electronica",
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 960,
+                  "horaFin": 1080,
+                  "idLugarReal": "lab_electronica",
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
+                }
+              ]
+            },
+            {
+              "numero": 3,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 720,
+                  "horaFin": 840,
+                  "idLugarReal": "lab_electronica",
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
+                }
+              ]
+            }
+          ],
+          "descripcion": "HORARIO 2"
+        }
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "basica_de_ingenieria",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "fundamental",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603203",
+      "nombre": "Cálculo Integral",
+      "semestre": 2,
+      "creditos": 4,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "E4-103",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 960,
+              "horaFin": 1080,
+              "salonSiau": "E4-103",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "VIERNES",
+              "horaInicio": 600,
+              "horaFin": 720,
+              "salonSiau": "E4-103",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [],
+          "descripcion": "HORARIO 1"
+        },
+        {
+          "numero": 3,
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "E4-103",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MARTES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "E4-103",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "VIERNES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "E4-103",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [],
+          "descripcion": "HORARIO 2"
+        }
+      ],
+      "prerrequisitos": [
+        "603103"
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "basica",
+      "componenteCurricular": "basica",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "ciclo": "fundamental",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603204",
+      "nombre": "Álgebra Lineal",
+      "semestre": 2,
+      "creditos": 3,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 600,
+              "horaFin": 720,
+              "salonSiau": "E4-103",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "VIERNES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "E4-103",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [],
+          "descripcion": "HORARIO 1"
+        },
+        {
+          "numero": 2,
+          "descripcion": "REPITENTES",
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 600,
+              "horaFin": 720,
+              "salonSiau": "E4-303",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "VIERNES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "E4-302",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        },
+        {
+          "numero": 3,
+          "bloquesTeoria": [
+            {
+              "dia": "JUEVES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "E4-301",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "SABADO",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "E4-103",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [],
+          "descripcion": "HORARIO 2"
+        }
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "basica",
+      "componenteCurricular": "basica",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "ciclo": "fundamental",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603205",
+      "nombre": "Física Mecánica",
+      "semestre": 2,
+      "creditos": 4,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "E4-303",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MARTES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "E4-303",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 720,
+                  "horaFin": 840,
+                  "idLugarReal": "lab_fisica",
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 840,
+                  "horaFin": 960,
+                  "idLugarReal": "lab_fisica",
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
+                }
+              ]
+            }
+          ],
+          "descripcion": "HORARIO 1"
+        },
+        {
+          "numero": 3,
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "E4-303",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "SABADO",
+              "horaInicio": 600,
+              "horaFin": 720,
+              "salonSiau": "E4-103",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MARTES",
+                  "horaInicio": 840,
+                  "horaFin": 960,
+                  "idLugarReal": "lab_fisica",
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 840,
+                  "horaFin": 960,
+                  "idLugarReal": "lab_fisica",
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
+                }
+              ]
+            }
+          ],
+          "descripcion": "HORARIO 2"
+        }
+      ],
+      "prerrequisitos": [
+        "603103"
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "basica",
+      "componenteCurricular": "basica",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "fundamental",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603301",
+      "nombre": "Estructuras de Datos",
+      "semestre": 3,
+      "creditos": 4,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "E4-102",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 600,
+              "horaFin": 720,
+              "salonSiau": "E4-103",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 840,
+                  "horaFin": 960,
+                  "idLugarReal": "sala_d",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 480,
+                  "horaFin": 600,
+                  "idLugarReal": "sala_e",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ],
+          "descripcion": "HORARIO 1"
+        },
+        {
+          "numero": 2,
+          "descripcion": "REPITENTES",
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 600,
+              "horaFin": 720,
+              "salonSiau": "-",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 600,
+              "horaFin": 720,
+              "salonSiau": "-",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 960,
+                  "horaFin": 1080,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 960,
+              "horaFin": 1080,
+              "salonSiau": "E4-102",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 960,
+              "horaFin": 1080,
+              "salonSiau": "E4-102",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 960,
+                  "horaFin": 1080,
+                  "idLugarReal": "sala_b",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 960,
+                  "horaFin": 1080,
+                  "idLugarReal": "sala_d",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ],
+          "descripcion": "HORARIO 2"
+        }
+      ],
+      "prerrequisitos": [
+        "603201"
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "basica_de_ingenieria",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "especifico",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603302",
+      "nombre": "Máquinas Digitales",
+      "semestre": 3,
+      "creditos": 3,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 600,
+              "horaFin": 720,
+              "salonSiau": "E4-102",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 840,
+                  "horaFin": 960,
+                  "idLugarReal": "sala_d",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 480,
+                  "horaFin": 600,
+                  "idLugarReal": "sala_d",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ],
+          "descripcion": "HORARIO 1"
+        },
+        {
+          "numero": 2,
+          "descripcion": "REPITENTES",
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 600,
+              "horaFin": 720,
+              "salonSiau": "B12-4",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 480,
+                  "horaFin": 600,
+                  "idLugarReal": "sala_e",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "bloquesTeoria": [
+            {
+              "dia": "SABADO",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "E4-102",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "SABADO",
+                  "horaInicio": 600,
+                  "horaFin": 720,
+                  "idLugarReal": "sala_e",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 720,
+                  "horaFin": 840,
+                  "idLugarReal": "sala_e",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ],
+          "descripcion": "HORARIO 2"
+        }
+      ],
+      "prerrequisitos": [
+        "603202"
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "fundamental",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603303",
+      "nombre": "Cálculo Multivariado",
+      "semestre": 3,
+      "creditos": 4,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "E4-103",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "E4-103",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "VIERNES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "E4-103",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [],
+          "descripcion": "HORARIO 1"
+        },
+        {
+          "numero": 3,
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 960,
+              "horaFin": 1080,
+              "salonSiau": "E4-303",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "B3-1",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "VIERNES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "E4-303",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [],
+          "descripcion": "HORARIO 2"
+        }
+      ],
+      "prerrequisitos": [
+        "603203",
+        "603204"
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "basica",
+      "componenteCurricular": "basica",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "ciclo": "fundamental",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603304",
+      "nombre": "Electricidad y Magnetismo",
+      "semestre": 3,
+      "creditos": 4,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "E4-102",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MARTES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "E4-102",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "LUNES",
+                  "horaInicio": 480,
+                  "horaFin": 600,
+                  "idLugarReal": "lab_fisica",
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "LUNES",
+                  "horaInicio": 720,
+                  "horaFin": 840,
+                  "idLugarReal": "lab_fisica",
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
+                }
+              ]
+            }
+          ],
+          "descripcion": "HORARIO 1"
+        },
+        {
+          "numero": 3,
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "E4-303",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "E4-102",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 720,
+                  "horaFin": 840,
+                  "idLugarReal": "lab_fisica",
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "SABADO",
+                  "horaInicio": 600,
+                  "horaFin": 720,
+                  "idLugarReal": "lab_fisica",
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
+                }
+              ]
+            }
+          ],
+          "descripcion": "HORARIO 2"
+        }
+      ],
+      "prerrequisitos": [
+        "603205"
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "basica",
+      "componenteCurricular": "basica",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "fundamental",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603401",
+      "nombre": "Bases de Datos",
+      "semestre": 4,
+      "creditos": 4,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 960,
+              "horaFin": 1080,
+              "salonSiau": "SALA 2",
+              "idLugarReal": "sala_gc1",
+              "fuenteSalon": "estudiante"
+            },
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 960,
+              "horaFin": 1080,
+              "salonSiau": "SALA 2",
+              "idLugarReal": "sala_gc1",
+              "fuenteSalon": "estudiante"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 480,
+                  "horaFin": 600,
+                  "idLugarReal": "sala_d",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 960,
+                  "horaFin": 1080,
+                  "idLugarReal": "sala_d",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ],
+          "descripcion": "HORARIO 1"
+        },
+        {
+          "numero": 2,
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 960,
+              "horaFin": 1080,
+              "salonSiau": "B17-3",
+              "idLugarReal": "sala_e",
+              "fuenteSalon": "estudiante"
+            },
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 960,
+              "horaFin": 1080,
+              "salonSiau": "B8-2",
+              "idLugarReal": "sala_e",
+              "fuenteSalon": "estudiante"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 960,
+                  "horaFin": 1080,
+                  "idLugarReal": "sala_mca",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ],
+          "descripcion": "HORARIO 2"
+        }
+      ],
+      "prerrequisitos": [
+        "603301"
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "especifico",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603402",
+      "nombre": "Sistemas Operativos",
+      "semestre": 4,
+      "creditos": 4,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "E4-103",
+              "idLugarReal": "sala_redes",
+              "fuenteSalon": "estudiante"
+            },
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "E4-301",
+              "idLugarReal": "sala_redes",
+              "fuenteSalon": "estudiante"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MARTES",
+                  "horaInicio": 600,
+                  "horaFin": 720,
+                  "idLugarReal": "sala_redes",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 600,
+                  "horaFin": 720,
+                  "idLugarReal": "sala_redes",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ],
+          "descripcion": "HORARIO 1"
+        },
+        {
+          "numero": 2,
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 1080,
+              "horaFin": 1200,
+              "salonSiau": "-",
+              "idLugarReal": "sala_d",
+              "fuenteSalon": "estudiante"
+            },
+            {
+              "dia": "MARTES",
+              "horaInicio": 1080,
+              "horaFin": 1200,
+              "salonSiau": "-",
+              "idLugarReal": "sala_d",
+              "fuenteSalon": "estudiante"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 720,
+                  "horaFin": 840,
+                  "idLugarReal": "sala_mca",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ],
+          "descripcion": "HORARIO 2"
+        }
+      ],
+      "prerrequisitos": [
+        "603301",
+        "603302"
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "especifico",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603403",
+      "nombre": "Ecuaciones Diferenciales y Modelado Matemático",
+      "semestre": 4,
+      "creditos": 3,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "E4-101",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "VIERNES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "E4-102",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [],
+          "descripcion": "HORARIO 1"
+        },
+        {
+          "numero": 2,
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "B52-5",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "VIERNES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "B8-2",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [],
+          "descripcion": "HORARIO 2"
+        }
+      ],
+      "prerrequisitos": [
+        "603303"
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "basica",
+      "componenteCurricular": "basica_de_ingenieria",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "ciclo": "fundamental",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603404",
+      "nombre": "Estadística y Probabilidad",
+      "semestre": 4,
+      "creditos": 4,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "B3-3",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "B3-3",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "JUEVES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "B12-4",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [],
+          "descripcion": "HORARIO 1"
+        },
+        {
+          "numero": 2,
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "B18-1",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "E4-303",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "JUEVES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "B12-2",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [],
+          "descripcion": "HORARIO 2"
+        }
+      ],
+      "prerrequisitos": [
+        "603303"
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "basica",
+      "componenteCurricular": "basica_de_ingenieria",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "ciclo": "fundamental",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603405",
+      "nombre": "Oscilaciones y Ondas",
+      "semestre": 4,
+      "creditos": 3,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 960,
+              "horaFin": 1080,
+              "salonSiau": "E4-304",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 960,
+                  "horaFin": 1080,
+                  "idLugarReal": "lab_fisica",
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 600,
+                  "horaFin": 720,
+                  "idLugarReal": "lab_fisica",
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
+                }
+              ]
+            }
+          ],
+          "descripcion": "HORARIO 1"
+        },
+        {
+          "numero": 2,
+          "bloquesTeoria": [
+            {
+              "dia": "VIERNES",
+              "horaInicio": 960,
+              "horaFin": 1080,
+              "salonSiau": "E4-303",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 1080,
+                  "horaFin": 1200,
+                  "idLugarReal": "lab_fisica",
+                  "fuenteSalon": "estudiante",
+                  "salonVariable": true
+                }
+              ]
+            }
+          ],
+          "descripcion": "HORARIO 2"
+        }
+      ],
+      "prerrequisitos": [
+        "603304"
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "basica",
+      "componenteCurricular": "basica",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "fundamental",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603501",
+      "nombre": "Ingeniería de Software I",
+      "semestre": 5,
+      "creditos": 4,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "E4-103",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 600,
+              "horaFin": 720,
+              "salonSiau": "E4-102",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "LUNES",
+                  "horaInicio": 600,
+                  "horaFin": 720,
+                  "idLugarReal": "sala_d",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "MARTES",
+                  "horaInicio": 480,
+                  "horaFin": 600,
+                  "idLugarReal": "sala_d",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [
+        "603401"
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "especifico",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603502",
+      "nombre": "Pensamiento Sistémico",
+      "semestre": 5,
+      "creditos": 3,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 360,
+              "horaFin": 540,
+              "salonSiau": "B17-2",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        }
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "ciclo": "especifico",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603503",
+      "nombre": "Matemáticas Especiales",
+      "semestre": 5,
+      "creditos": 3,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "JUEVES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "SALA 2",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "VIERNES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "SALA 2",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        }
+      ],
+      "prerrequisitos": [
+        "603403"
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "basica",
+      "componenteCurricular": "basica_de_ingenieria",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "ciclo": "especifico",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603504",
+      "nombre": "Procesos Estocásticos",
+      "semestre": 5,
+      "creditos": 3,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "E4-102",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 480,
+                  "horaFin": 600,
+                  "idLugarReal": "sala_a",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 720,
+                  "horaFin": 840,
+                  "idLugarReal": "sala_a",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [
+        "603404"
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "basica_de_ingenieria",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "especifico",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603505",
+      "nombre": "Sistemas de Comunicación",
+      "semestre": 5,
+      "creditos": 3,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "JUEVES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "E4-303",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "LUNES",
+                  "horaInicio": 720,
+                  "horaFin": 840,
+                  "idLugarReal": "sala_redes",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 600,
+                  "horaFin": 720,
+                  "idLugarReal": "sala_redes",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "B8-1",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 720,
+                  "horaFin": 840,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [
+        "603405"
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "fundamental",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603506",
+      "nombre": "Ciencia, Tecnología y Desarrollo",
+      "semestre": 5,
+      "creditos": 2,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "E4-102",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        }
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "complementaria",
+      "componenteCurricular": "basica",
+      "naturaleza": "T",
+      "relacion": "1:2",
+      "ciclo": "fundamental",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603601",
+      "nombre": "Ingeniería de Software II",
+      "semestre": 6,
+      "creditos": 3,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "B12-3",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MARTES",
+                  "horaInicio": 600,
+                  "horaFin": 720,
+                  "idLugarReal": "sala_d",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "MARTES",
+                  "horaInicio": 720,
+                  "horaFin": 840,
+                  "idLugarReal": "sala_d",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [
+        "603501"
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "especifico",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603602",
+      "nombre": "Métodos Numéricos",
+      "semestre": 6,
+      "creditos": 3,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 960,
+              "horaFin": 1080,
+              "salonSiau": "B12-3",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 840,
+                  "horaFin": 960,
+                  "idLugarReal": "sala_gc2",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 960,
+                  "horaFin": 1080,
+                  "idLugarReal": "sala_b",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [
+        "603503"
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "basica_de_ingenieria",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "fundamental",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603603",
+      "nombre": "Procesamiento de Señales e Imágenes",
+      "semestre": 6,
+      "creditos": 3,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "JUEVES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "E4-103",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MARTES",
+                  "horaInicio": 960,
+                  "horaFin": 1080,
+                  "idLugarReal": "sala_mca",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [
+        "603503"
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "fundamental",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603604",
+      "nombre": "Optimización",
+      "semestre": 6,
+      "creditos": 3,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "VIERNES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "B2-2",
+              "idLugarReal": "sala_mca",
+              "fuenteSalon": "estudiante"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 960,
+                  "horaFin": 1080,
+                  "idLugarReal": "sala_mca",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "existeEnPractica": true,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 840,
+                  "horaFin": 960,
+                  "fuenteSalon": "siau",
+                  "salonSiau": "-"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [
+        "603504"
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "basica_de_ingenieria",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "especifico",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603605",
+      "nombre": "Redes de Computadores",
+      "semestre": 6,
+      "creditos": 4,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "B12-3",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MARTES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "E4-302",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 720,
+                  "horaFin": 840,
+                  "idLugarReal": "sala_redes",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 960,
+                  "horaFin": 1080,
+                  "idLugarReal": "sala_redes",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [
+        "603505"
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "especifico",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603606",
+      "nombre": "Administración Financiera para Ingeniería",
+      "semestre": 6,
+      "creditos": 2,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "JUEVES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "E4-303",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        }
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "complementaria",
+      "componenteCurricular": "basica",
+      "naturaleza": "T",
+      "relacion": "1:2",
+      "ciclo": "fundamental",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603701",
+      "nombre": "Metodología de la Investigación",
+      "semestre": 7,
+      "creditos": 3,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "-",
+              "idLugarReal": "sala_d",
+              "fuenteSalon": "estudiante"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 600,
+                  "horaFin": 720,
+                  "idLugarReal": "sala_d",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [
+        "603502"
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "fundamental",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603702",
+      "nombre": "Tecnologías Avanzadas",
+      "semestre": 7,
+      "creditos": 3,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "E4-302",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MARTES",
+                  "horaInicio": 600,
+                  "horaFin": 720,
+                  "idLugarReal": "sala_mca",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [
+        "603601"
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "especifico",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603703",
+      "nombre": "Ética y Humanística",
+      "semestre": 7,
+      "creditos": 2,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "JUEVES",
+              "horaInicio": 960,
+              "horaFin": 1080,
+              "salonSiau": "B2-1",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        }
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "complementaria",
+      "componenteCurricular": "basica",
+      "naturaleza": "T",
+      "relacion": "1:2",
+      "ciclo": "especifico",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603704",
+      "nombre": "Sistemas Distribuidos",
+      "semestre": 7,
+      "creditos": 3,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 960,
+              "horaFin": 1080,
+              "salonSiau": "B3-3",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "LUNES",
+                  "horaInicio": 960,
+                  "horaFin": 1080,
+                  "idLugarReal": "sala_mca",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [
+        "603605"
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "especifico",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603705",
+      "nombre": "Seguridad de la Información",
+      "semestre": 7,
+      "creditos": 3,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "JUEVES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "-",
+              "idLugarReal": "sala_redes",
+              "fuenteSalon": "estudiante"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "LUNES",
+                  "horaInicio": 480,
+                  "horaFin": 600,
+                  "idLugarReal": "sala_redes",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "LUNES",
+                  "horaInicio": 600,
+                  "horaFin": 720,
+                  "idLugarReal": "sala_redes",
+                  "fuenteSalon": "estudiante"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [
+        "603605"
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "profesional",
+      "naturaleza": "TP",
+      "relacion": "1:1",
+      "ciclo": "especifico",
+      "equivalencias": []
+    },
+    {
+      "codigo": "603706",
+      "nombre": "Formulación y Gestión de Proyectos",
+      "semestre": 7,
+      "creditos": 3,
+      "tipo": "obligatoria",
+      "grupos": [
+        {
+          "numero": 1,
+          "bloquesTeoria": [
+            {
+              "dia": "VIERNES",
+              "horaInicio": 360,
+              "horaFin": 540,
+              "salonSiau": "E4-303",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        }
+      ],
+      "prerrequisitos": [
+        "603606"
+      ],
+      "prerrequisitosConfirmados": true,
+      "area": "profesional",
+      "componenteCurricular": "basica",
+      "naturaleza": "T",
+      "relacion": "1:2",
+      "ciclo": "fundamental",
+      "equivalencias": []
+    }
+  ],
+  "avisoPrerrequisitos": "Prerrequisitos informados por estudiante. Para materias con varios, hay que haber aprobado todos."
+}

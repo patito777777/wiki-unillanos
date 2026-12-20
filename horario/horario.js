@@ -1,4 +1,4 @@
-// ---------- Clases con lógica (los datos viven en materias.json) ----------
+// ---------- Clases con lógica (los datos viven en los catalogos de cada programa) ----------
 const DIAS = ['LUNES', 'MARTES', 'MIERCOLES', 'JUEVES', 'VIERNES', 'SABADO'];
 const DIA_NOMBRE = {
   LUNES: 'Lunes',
@@ -188,6 +188,12 @@ function totalCreditos() {
   return total;
 }
 
+let ARCHIVO_MATERIAS = '';
+let CLAVE_HORARIO = '';
+let PROGRAMA_ACTUAL = null;
+let FACULTAD_ACTUAL = null;
+let MANIFIESTO = null;
+
 let DATOS = null;
 let LUGARES = {};
 let CATALOGOS_EQUIVALENCIA = [];
@@ -230,33 +236,38 @@ function crearInscripcion(materiaBase, grupo, subgrupo, materiaHorario = materia
 }
 
 function equivalenciasDisponibles(materia) {
-  const areasPermitidas = new Set(DATOS.areasHabilitadasEquivalencia || ['basica', 'complementaria']);
-  if (materia.permiteEquivalencia === false) return [];
-  if (materia.permiteEquivalencia !== true && !areasPermitidas.has(materia.area)) return [];
-
   const creditosBase = creditosDe(materia);
   if (creditosBase === null) return [];
 
+  // Cada asignatura declara unilateralmente los códigos externos que acepta.
+  // No se presupone reciprocidad: la materia del otro programa debe declarar
+  // su propio código si también permite la equivalencia en sentido contrario.
+  const codigosPermitidos = new Set(
+    (materia.equivalencias || []).map(codigo => String(codigo))
+  );
+  if (!codigosPermitidos.size) return [];
+
   const resultado = [];
-  for (const referencia of materia.equivalencias || []) {
-    const catalogo = CATALOGOS_EQUIVALENCIA.find(c => c.id === referencia.catalogo);
-    if (!catalogo || !catalogo.datos) continue;
+  for (const catalogo of CATALOGOS_EQUIVALENCIA) {
+    if (!catalogo.datos) continue;
 
-    const materiaEquivalente = catalogo.datos.materias.find(m => m.codigo === referencia.codigo);
-    if (!materiaEquivalente) continue;
+    for (const materiaEquivalente of catalogo.datos.materias || []) {
+      if (!codigosPermitidos.has(String(materiaEquivalente.codigo))) continue;
 
-    const creditosEquivalente = creditosDe(materiaEquivalente);
-    if (creditosEquivalente === null || creditosEquivalente < creditosBase) continue;
+      // Una materia externa puede tener los mismos créditos o más, nunca menos.
+      const creditosEquivalente = creditosDe(materiaEquivalente);
+      if (creditosEquivalente === null || creditosEquivalente < creditosBase) continue;
 
-    resultado.push({
-      catalogo,
-      materia: materiaEquivalente,
-      metadata: {
-        catalogo: catalogo.id,
-        codigo: materiaEquivalente.codigo,
-        programa: catalogo.programa
-      }
-    });
+      resultado.push({
+        catalogo,
+        materia: materiaEquivalente,
+        metadata: {
+          catalogo: catalogo.id,
+          codigo: materiaEquivalente.codigo,
+          programa: catalogo.programa
+        }
+      });
+    }
   }
   return resultado;
 }
@@ -301,7 +312,7 @@ function crearInscripcionDesdeSeleccion(materia, seleccion) {
 }
 
 // Busca una combinación de grupo y laboratorio compatible con el horario actual.
-// materiaBase es la asignatura de Sistemas que recibe los créditos.
+// materiaBase es la asignatura del programa seleccionado que recibe los créditos.
 function buscarCruce(inscripcionCandidata, codigoExcluir) {
   for (const [codigo, seleccion] of ELEGIDAS) {
     if (codigo === codigoExcluir) continue;
@@ -431,7 +442,7 @@ function refrescar() {
   }
 
   try {
-    localStorage.setItem('horario_unillanos', JSON.stringify([...ELEGIDAS]));
+    localStorage.setItem(CLAVE_HORARIO, JSON.stringify([...ELEGIDAS]));
   } catch (e) {}
 
   dibujarLista();
@@ -731,7 +742,7 @@ function dibujarLista() {
               equivalenciaActual
             );
 
-            const volver = el('button', 'boton-equivalencia', 'Volver a grupo de Sistemas');
+            const volver = el('button', 'boton-equivalencia', 'Volver a grupo de ' + DATOS.programa);
             volver.type = 'button';
             volver.addEventListener('click', () => {
               const actual = ELEGIDAS.get(materia.codigo);
@@ -948,17 +959,58 @@ function dibujarResumen() {
   resumen.appendChild(tabla);
 }
 
+// Cada programa conserva su horario. Migra las claves antiguas una sola vez.
+function claveHorarioPrograma(programa) {
+  const claveNueva = 'horario_unillanos_programa_' + programa.id;
+  const clavesAntiguas = {
+    ingenieria_sistemas: 'horario_unillanos',
+    ingenieria_procesos: 'horario_unillanos_materias_procesos_json'
+  };
+
+  try {
+    const claveAntigua = clavesAntiguas[programa.id];
+    if (!localStorage.getItem(claveNueva) && claveAntigua) {
+      const guardadoAntiguo = localStorage.getItem(claveAntigua);
+      if (guardadoAntiguo) localStorage.setItem(claveNueva, guardadoAntiguo);
+    }
+  } catch (e) {}
+
+  return claveNueva;
+}
+
 // ---------- Carga de materias y catálogos de equivalencias ----------
-async function cargarAplicacion() {
-  const respuesta = await fetch('materias.json');
+async function cargarAplicacion(programa, facultad) {
+  PROGRAMA_ACTUAL = programa;
+  FACULTAD_ACTUAL = facultad;
+  ARCHIVO_MATERIAS = programa.archivo;
+  CLAVE_HORARIO = claveHorarioPrograma(programa);
+
+  // Cada programa mantiene su propia selección, incluso al cambiar de carrera.
+  DATOS = null;
+  CATALOGOS_EQUIVALENCIA = [];
+  ELEGIDAS = new Map();
+  EQUIVALENCIAS_ABIERTAS.clear();
+  horario.limpiar();
+
+  const respuesta = await fetch(ARCHIVO_MATERIAS);
   if (!respuesta.ok) throw new Error('HTTP ' + respuesta.status);
   const datos = await respuesta.json();
   completarDatos(datos);
   DATOS = datos;
 
   const erroresCatalogos = [];
+  const otrosProgramas = (MANIFIESTO.facultades || []).flatMap(facultad =>
+    (facultad.programas || [])
+      .filter(programaExterno => programaExterno.id !== programa.id)
+      .map(programaExterno => ({
+        id: programaExterno.id,
+        programa: programaExterno.nombre,
+        archivo: programaExterno.archivo
+      }))
+  );
+
   CATALOGOS_EQUIVALENCIA = await Promise.all(
-    (datos.catalogosEquivalencia || []).map(async catalogo => {
+    otrosProgramas.map(async catalogo => {
       try {
         const respuestaCatalogo = await fetch(catalogo.archivo);
         if (!respuestaCatalogo.ok) throw new Error('HTTP ' + respuestaCatalogo.status);
@@ -978,15 +1030,16 @@ async function cargarAplicacion() {
   }
   LUGARES = Object.fromEntries(lugares.map(lugar => [lugar.id, lugar.nombre]));
 
+  document.getElementById('programaActivo').textContent = programa.nombre;
   document.getElementById('meta').textContent =
-    datos.programa + ' · ' + datos.periodo + ' · actualizado ' + datos.ultimaActualizacion;
+    facultad.nombre + ' · ' + datos.periodo + ' · actualizado ' + datos.ultimaActualizacion;
   document.getElementById('aviso').textContent = datos.aviso +
     (erroresCatalogos.length
       ? ' No se cargaron algunos catálogos de equivalencias: ' + erroresCatalogos.join('; ')
       : '');
 
   try {
-    const guardadas = JSON.parse(localStorage.getItem('horario_unillanos') || '[]');
+    const guardadas = JSON.parse(localStorage.getItem(CLAVE_HORARIO) || '[]');
 
     for (const [codigo, seleccion] of guardadas) {
       const materia = datos.materias.find(m => m.codigo === codigo);
@@ -1005,11 +1058,117 @@ async function cargarAplicacion() {
   refrescar();
 }
 
-cargarAplicacion().catch(error => {
-  document.getElementById('aviso').textContent = 'No se pudo cargar materias.json: ' + error;
+// ---------- Selector inicial de facultad y programa ----------
+const selectorFacultad = document.getElementById('facultad');
+const selectorPrograma = document.getElementById('programa');
+const botonContinuar = document.getElementById('continuar');
+const estadoSelector = document.getElementById('estadoSelector');
+
+function programasDeFacultad(idFacultad) {
+  const facultad = (MANIFIESTO?.facultades || []).find(item => item.id === idFacultad);
+  return facultad ? facultad.programas || [] : [];
+}
+
+function actualizarProgramas(idProgramaInicial = '') {
+  const programas = programasDeFacultad(selectorFacultad.value);
+  selectorPrograma.textContent = '';
+  selectorPrograma.appendChild(el('option', null,
+    programas.length ? 'Selecciona un programa...' : 'No hay programas disponibles'
+  ));
+  selectorPrograma.options[0].value = '';
+  selectorPrograma.disabled = programas.length === 0;
+
+  for (const programa of programas) {
+    const opcion = el('option', null, programa.nombre);
+    opcion.value = programa.id;
+    selectorPrograma.appendChild(opcion);
+  }
+
+  if (idProgramaInicial && programas.some(programa => programa.id === idProgramaInicial)) {
+    selectorPrograma.value = idProgramaInicial;
+  }
+  botonContinuar.disabled = !selectorFacultad.value || !selectorPrograma.value;
+}
+
+async function cargarManifiesto() {
+  const respuesta = await fetch('programas.json');
+  if (!respuesta.ok) throw new Error('No se pudo cargar programas.json (HTTP ' + respuesta.status + ').');
+  MANIFIESTO = await respuesta.json();
+
+  selectorFacultad.textContent = '';
+  selectorFacultad.appendChild(el('option', null, 'Selecciona una facultad...'));
+  selectorFacultad.options[0].value = '';
+
+  for (const facultad of MANIFIESTO.facultades || []) {
+    const opcion = el('option', null, facultad.nombre);
+    opcion.value = facultad.id;
+    selectorFacultad.appendChild(opcion);
+  }
+
+  const parametros = new URLSearchParams(window.location.search);
+  const programaInicial = parametros.get('programa') || '';
+  if (programaInicial) {
+    const facultadInicial = (MANIFIESTO.facultades || []).find(facultad =>
+      (facultad.programas || []).some(programa => programa.id === programaInicial)
+    );
+    if (facultadInicial) {
+      selectorFacultad.value = facultadInicial.id;
+      actualizarProgramas(programaInicial);
+    }
+  }
+  estadoSelector.textContent = '';
+}
+
+selectorFacultad.addEventListener('change', () => {
+  actualizarProgramas();
+  estadoSelector.textContent = '';
+});
+
+selectorPrograma.addEventListener('change', () => {
+  botonContinuar.disabled = !selectorFacultad.value || !selectorPrograma.value;
+  estadoSelector.textContent = '';
+});
+
+botonContinuar.addEventListener('click', async () => {
+  const facultad = (MANIFIESTO.facultades || []).find(item => item.id === selectorFacultad.value);
+  const programa = programasDeFacultad(selectorFacultad.value)
+    .find(item => item.id === selectorPrograma.value);
+  if (!facultad || !programa) {
+    estadoSelector.textContent = 'Selecciona una facultad y un programa.';
+    return;
+  }
+
+  botonContinuar.disabled = true;
+  botonContinuar.textContent = 'Cargando...';
+  estadoSelector.textContent = '';
+  try {
+    await cargarAplicacion(programa, facultad);
+    document.getElementById('selectorProgramaPanel').hidden = true;
+    document.getElementById('aplicacion').hidden = false;
+  } catch (error) {
+    estadoSelector.textContent = 'No se pudo cargar el programa: ' + error.message;
+  } finally {
+    botonContinuar.textContent = 'Continuar';
+    botonContinuar.disabled = !selectorFacultad.value || !selectorPrograma.value;
+  }
+});
+
+document.getElementById('cambiarPrograma').addEventListener('click', () => {
+  document.getElementById('aplicacion').hidden = true;
+  document.getElementById('selectorProgramaPanel').hidden = false;
+  estadoSelector.textContent = '';
 });
 
 document.getElementById('limpiar').addEventListener('click', () => {
+  if (!DATOS) return;
   ELEGIDAS.clear();
   refrescar();
+});
+
+cargarManifiesto().catch(error => {
+  selectorFacultad.textContent = '';
+  selectorFacultad.appendChild(el('option', null, 'No se pudo cargar la lista'));
+  selectorFacultad.disabled = true;
+  selectorPrograma.disabled = true;
+  estadoSelector.textContent = error.message;
 });

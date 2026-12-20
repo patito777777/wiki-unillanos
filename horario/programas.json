@@ -1,0 +1,22 @@
+{
+  "facultades": [
+    {
+      "id": "ciencias_basicas_e_ingenieria",
+      "nombre": "Facultad de Ciencias Básicas e Ingeniería",
+      "programas": [
+        {
+          "id": "ingenieria_sistemas",
+          "nombre": "Ingeniería de Sistemas",
+          "archivo": "materias_sistemas.json",
+          "periodo": "2027-1"
+        },
+        {
+          "id": "ingenieria_procesos",
+          "nombre": "Ingeniería de Procesos",
+          "archivo": "materias_procesos.json",
+          "periodo": "2027-1"
+        }
+      ]
+    }
+  ]
+}

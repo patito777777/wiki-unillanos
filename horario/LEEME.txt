@@ -1,0 +1,29 @@
+ARMADOR DE HORARIOS - SELECTOR MULTICARRERA
+
+Estructura:
+- index.html: entrada unica. Primero solicita facultad y programa.
+- horario.js: logica compartida para todos los programas.
+- programas.json: registro unico de facultades, programas y archivos de materias.
+- materias_sistemas.json: catalogo de Ingenieria de Sistemas.
+- materias_procesos.json: catalogo de Ingenieria de Procesos.
+- sistemas.html: acceso directo; redirige al selector con Sistemas preseleccionado.
+- procesos.html: acceso directo; redirige al selector con Procesos preseleccionado.
+
+Programas cargados actualmente:
+Facultad de Ciencias Basicas e Ingenieria:
+- Ingenieria de Sistemas -> materias_sistemas.json (37 asignaturas).
+- Ingenieria de Procesos -> materias_procesos.json (53 asignaturas).
+
+Para agregar una facultad o programa:
+1. Agregar el objeto de la facultad o programa en programas.json, con su id, nombre y archivo JSON.
+2. Crear el JSON de materias del programa, siguiendo la estructura de los catalogos actuales.
+3. Para equivalencias, declarar en cada materia el arreglo "equivalencias" con los codigos externos que acepta.
+   La relacion es direccional. No se genera el sentido inverso automaticamente.
+4. El armador descubre los demas catalogos desde programas.json. No hay que repetir una lista de
+   catalogos externos dentro de cada JSON de materias.
+5. No es necesario modificar horario.js. Los accesos sistemas.html y procesos.html son opcionales y usan el mismo armador compartido.
+
+Cada programa guarda su propia seleccion en localStorage. Las claves antiguas de Sistemas y Procesos
+se migran automaticamente la primera vez que se selecciona cada programa.
+
+La herramienta es ilustrativa: no realiza inscripciones ni consulta credenciales del SIAU.

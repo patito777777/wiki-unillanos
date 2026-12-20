@@ -1,7 +1,7 @@
 {
   "programa": "Ingeniería de Sistemas",
   "periodo": "2027-1",
-  "ultimaActualizacion": "2026-12-13",
+  "ultimaActualizacion": "2026-12-20",
   "aviso": "Horario ilustrativo hecho por estudiantes. No es el SIAU. Los datos de salas son aportados por estudiantes y pueden cambiar.",
   "lugares": [
     {
@@ -115,7 +115,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "descripcion": "HORARIO 1"
         },
         {
           "numero": 2,
@@ -147,8 +148,20 @@
                   "fuenteSalon": "estudiante"
                 }
               ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 360,
+                  "horaFin": 480,
+                  "fuenteSalon": "siau"
+                }
+              ]
             }
-          ]
+          ],
+          "descripcion": "ESTUDIANTES REPITENTES"
         },
         {
           "numero": 3,
@@ -207,7 +220,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "descripcion": "HORARIO 2"
         }
       ],
       "prerrequisitosConfirmados": true,
@@ -234,14 +248,14 @@
               "dia": "MARTES",
               "horaInicio": 600,
               "horaFin": 720,
-              "salonSiau": "E4-301",
+              "salonSiau": "E4-304",
               "fuenteSalon": "siau"
             },
             {
               "dia": "VIERNES",
               "horaInicio": 480,
               "horaFin": 600,
-              "salonSiau": "E4-301",
+              "salonSiau": "E4-304",
               "fuenteSalon": "siau"
             }
           ],
@@ -282,7 +296,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "descripcion": "HORARIO 1"
         },
         {
           "numero": 3,
@@ -341,7 +356,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "descripcion": "HORARIO 2"
         }
       ],
       "prerrequisitosConfirmados": true,
@@ -386,7 +402,8 @@
               "fuenteSalon": "siau"
             }
           ],
-          "subgrupos": []
+          "subgrupos": [],
+          "descripcion": "HORARIO 1"
         },
         {
           "numero": 2,
@@ -413,7 +430,8 @@
               "fuenteSalon": "siau"
             }
           ],
-          "subgrupos": []
+          "subgrupos": [],
+          "descripcion": "ESTUDIANTES REPITENTES"
         },
         {
           "numero": 3,
@@ -442,7 +460,8 @@
               "fuenteSalon": "siau"
             }
           ],
-          "subgrupos": []
+          "subgrupos": [],
+          "descripcion": "HORARIO 2"
         }
       ],
       "prerrequisitosConfirmados": true,
@@ -473,7 +492,8 @@
               "fuenteSalon": "siau"
             }
           ],
-          "subgrupos": []
+          "subgrupos": [],
+          "descripcion": "HORARIO 1"
         },
         {
           "numero": 2,
@@ -482,11 +502,13 @@
               "dia": "VIERNES",
               "horaInicio": 840,
               "horaFin": 1020,
-              "salonSiau": "E4-304",
+              "salonSiau": "E4-301",
               "fuenteSalon": "siau"
             }
           ],
-          "subgrupos": []
+          "subgrupos": [],
+          "descripcion": "HORARIO 2",
+          "notas": "Puede no aparecer al inscribir: según estudiantes, el semestre 1 se reserva para nuevos. Sin confirmar."
         }
       ],
       "prerrequisitosConfirmados": true,
@@ -530,7 +552,8 @@
               "fuenteSalon": "siau"
             }
           ],
-          "subgrupos": []
+          "subgrupos": [],
+          "notas": "Puede no aparecer al inscribir: según estudiantes, el semestre 1 se reserva para nuevos. Sin confirmar."
         }
       ],
       "prerrequisitosConfirmados": true,
@@ -590,7 +613,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "descripcion": "HORARIO 1"
         },
         {
           "numero": 2,
@@ -669,7 +693,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "descripcion": "HORARIO 2"
         }
       ],
       "prerrequisitos": [
@@ -740,7 +765,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "descripcion": "HORARIO 1"
         },
         {
           "numero": 3,
@@ -793,7 +819,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "descripcion": "HORARIO 2"
         }
       ],
       "prerrequisitosConfirmados": true,
@@ -835,7 +862,8 @@
               "fuenteSalon": "siau"
             }
           ],
-          "subgrupos": []
+          "subgrupos": [],
+          "descripcion": "HORARIO 1"
         },
         {
           "numero": 3,
@@ -862,7 +890,8 @@
               "fuenteSalon": "siau"
             }
           ],
-          "subgrupos": []
+          "subgrupos": [],
+          "descripcion": "HORARIO 2"
         }
       ],
       "prerrequisitos": [
@@ -900,7 +929,8 @@
               "fuenteSalon": "siau"
             }
           ],
-          "subgrupos": []
+          "subgrupos": [],
+          "descripcion": "HORARIO 1"
         },
         {
           "numero": 2,
@@ -941,7 +971,8 @@
               "fuenteSalon": "siau"
             }
           ],
-          "subgrupos": []
+          "subgrupos": [],
+          "descripcion": "HORARIO 2"
         }
       ],
       "prerrequisitosConfirmados": true,
@@ -1003,7 +1034,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "descripcion": "HORARIO 1"
         },
         {
           "numero": 3,
@@ -1050,7 +1082,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "descripcion": "HORARIO 2"
         }
       ],
       "prerrequisitos": [
@@ -1113,7 +1146,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "descripcion": "HORARIO 1"
         },
         {
           "numero": 2,
@@ -1192,7 +1226,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "descripcion": "HORARIO 2"
         }
       ],
       "prerrequisitos": [
@@ -1248,7 +1283,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "descripcion": "HORARIO 1"
         },
         {
           "numero": 2,
@@ -1313,7 +1349,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "descripcion": "HORARIO 2"
         }
       ],
       "prerrequisitos": [
@@ -1358,7 +1395,8 @@
               "fuenteSalon": "siau"
             }
           ],
-          "subgrupos": []
+          "subgrupos": [],
+          "descripcion": "HORARIO 1"
         },
         {
           "numero": 3,
@@ -1385,7 +1423,8 @@
               "fuenteSalon": "siau"
             }
           ],
-          "subgrupos": []
+          "subgrupos": [],
+          "descripcion": "HORARIO 2"
         }
       ],
       "prerrequisitos": [
@@ -1451,7 +1490,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "descripcion": "HORARIO 1"
         },
         {
           "numero": 3,
@@ -1498,7 +1538,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "descripcion": "HORARIO 2"
         }
       ],
       "prerrequisitos": [
@@ -1563,7 +1604,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "descripcion": "HORARIO 1"
         },
         {
           "numero": 2,
@@ -1598,7 +1640,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "descripcion": "HORARIO 2"
         }
       ],
       "prerrequisitos": [
@@ -1663,7 +1706,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "descripcion": "HORARIO 1"
         },
         {
           "numero": 2,
@@ -1698,7 +1742,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "descripcion": "HORARIO 2"
         }
       ],
       "prerrequisitos": [
@@ -1737,7 +1782,8 @@
               "fuenteSalon": "siau"
             }
           ],
-          "subgrupos": []
+          "subgrupos": [],
+          "descripcion": "HORARIO 1"
         },
         {
           "numero": 2,
@@ -1757,7 +1803,8 @@
               "fuenteSalon": "siau"
             }
           ],
-          "subgrupos": []
+          "subgrupos": [],
+          "descripcion": "HORARIO 2"
         }
       ],
       "prerrequisitos": [
@@ -1802,7 +1849,8 @@
               "fuenteSalon": "siau"
             }
           ],
-          "subgrupos": []
+          "subgrupos": [],
+          "descripcion": "HORARIO 1"
         },
         {
           "numero": 2,
@@ -1829,7 +1877,8 @@
               "fuenteSalon": "siau"
             }
           ],
-          "subgrupos": []
+          "subgrupos": [],
+          "descripcion": "HORARIO 2"
         }
       ],
       "prerrequisitos": [
@@ -1887,7 +1936,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "descripcion": "HORARIO 1"
         },
         {
           "numero": 2,
@@ -1913,21 +1963,9 @@
                   "salonVariable": true
                 }
               ]
-            },
-            {
-              "numero": 2,
-              "bloques": [
-                {
-                  "dia": "JUEVES",
-                  "horaInicio": 1080,
-                  "horaFin": 1200,
-                  "idLugarReal": "lab_fisica",
-                  "fuenteSalon": "estudiante",
-                  "salonVariable": true
-                }
-              ]
             }
-          ]
+          ],
+          "descripcion": "HORARIO 2"
         }
       ],
       "prerrequisitos": [
@@ -2431,7 +2469,8 @@
                   "dia": "MIERCOLES",
                   "horaInicio": 840,
                   "horaFin": 960,
-                  "fuenteSalon": "siau"
+                  "fuenteSalon": "siau",
+                  "salonSiau": "-"
                 }
               ]
             }
@@ -2611,18 +2650,6 @@
                   "horaInicio": 600,
                   "horaFin": 720,
                   "idLugarReal": "sala_mca",
-                  "fuenteSalon": "estudiante"
-                }
-              ]
-            },
-            {
-              "numero": 2,
-              "bloques": [
-                {
-                  "dia": "MARTES",
-                  "horaInicio": 960,
-                  "horaFin": 1080,
-                  "idLugarReal": "sala_d",
                   "fuenteSalon": "estudiante"
                 }
               ]

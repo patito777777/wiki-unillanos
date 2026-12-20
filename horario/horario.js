@@ -174,16 +174,27 @@ const MAX_CREDITOS_GENERAL = 18;
 const MAX_CREDITOS_ABSOLUTO = 20;
 
 function creditosDe(materia) {
-  return Number.isInteger(materia.creditos) && materia.creditos > 0
+  return materia && Number.isInteger(materia.creditos) && materia.creditos > 0
     ? materia.creditos
     : null;
 }
 
-function totalCreditos() {
+// Cuenta los créditos de la asignatura que realmente se inscribe.
+// Si se usa equivalencia, corresponde a materiaHorario, no a la materia base.
+function creditosInscritos(inscripcion) {
+  return creditosDe(inscripcion?.materiaHorario || inscripcion?.materia);
+}
+
+function totalCreditos(excluirCodigo = null) {
   let total = 0;
-  for (const codigo of ELEGIDAS.keys()) {
+  for (const [codigo, seleccion] of ELEGIDAS) {
+    if (codigo === excluirCodigo) continue;
+
     const materia = DATOS.materias.find(m => m.codigo === codigo);
-    if (materia) total += creditosDe(materia) || 0;
+    if (!materia) continue;
+
+    const inscripcion = crearInscripcionDesdeSeleccion(materia, seleccion);
+    total += creditosInscritos(inscripcion) ?? creditosDe(materia) ?? 0;
   }
   return total;
 }
@@ -311,8 +322,6 @@ function crearInscripcionDesdeSeleccion(materia, seleccion) {
   return crearInscripcion(materia, grupo, subgrupo);
 }
 
-// Busca una combinación de grupo y laboratorio compatible con el horario actual.
-// materiaBase es la asignatura del programa seleccionado que recibe los créditos.
 function buscarCruce(inscripcionCandidata, codigoExcluir) {
   for (const [codigo, seleccion] of ELEGIDAS) {
     if (codigo === codigoExcluir) continue;
@@ -339,6 +348,8 @@ function buscarCruce(inscripcionCandidata, codigoExcluir) {
   return null;
 }
 
+// Busca una combinación de grupo y laboratorio compatible con el horario actual.
+// materiaBase conserva la asignatura del programa seleccionado; los créditos se toman de materiaHorario.
 function buscarCombinacionCompatible(
   materiaHorario,
   numeroGrupo = null,
@@ -370,6 +381,12 @@ function buscarCombinacionCompatible(
 
 function primeraEquivalenciaCompatible(materia) {
   for (const equivalencia of equivalenciasDisponibles(materia)) {
+    const creditosEquivalencia = creditosDe(equivalencia.materia);
+    if (creditosEquivalencia === null ||
+        totalCreditos() + creditosEquivalencia > MAX_CREDITOS_ABSOLUTO) {
+      continue;
+    }
+
     const combinacion = buscarCombinacionCompatible(
       equivalencia.materia,
       null,
@@ -381,14 +398,45 @@ function primeraEquivalenciaCompatible(materia) {
   return null;
 }
 
+function menorCreditoCompatible(materia) {
+  let menor = null;
+
+  if (buscarCombinacionCompatible(materia) !== null) {
+    menor = creditosDe(materia);
+  }
+
+  for (const equivalencia of equivalenciasDisponibles(materia)) {
+    const creditosEquivalencia = creditosDe(equivalencia.materia);
+    if (creditosEquivalencia === null) continue;
+
+    if (buscarCombinacionCompatible(
+      equivalencia.materia,
+      null,
+      materia,
+      equivalencia.metadata
+    ) === null) {
+      continue;
+    }
+
+    if (menor === null || creditosEquivalencia < menor) {
+      menor = creditosEquivalencia;
+    }
+  }
+
+  return menor;
+}
+
 function puedeSeleccionar(materia) {
-  return creditosDe(materia) !== null &&
-    totalCreditos() + creditosDe(materia) <= MAX_CREDITOS_ABSOLUTO &&
-    !motivoBloqueo(materia.codigo) &&
-    (
-      buscarCombinacionCompatible(materia) !== null ||
-      primeraEquivalenciaCompatible(materia) !== null
-    );
+  if (motivoBloqueo(materia.codigo)) return false;
+
+  const combinacionNormal = buscarCombinacionCompatible(materia);
+  if (combinacionNormal) {
+    const creditos = creditosDe(materia);
+    return creditos === null ||
+      totalCreditos() + creditos <= MAX_CREDITOS_ABSOLUTO;
+  }
+
+  return primeraEquivalenciaCompatible(materia) !== null;
 }
 
 function elegir(codigo, on) {
@@ -590,6 +638,13 @@ function agregarSelectoresGrupo(caja, materiaBase, materiaHorario, seleccion, mo
 }
 
 function activarEquivalencia(codigo, materia, equivalencia) {
+  const creditosEquivalencia = creditosDe(equivalencia.materia);
+  if (creditosEquivalencia === null ||
+      totalCreditos(codigo) + creditosEquivalencia > MAX_CREDITOS_ABSOLUTO) {
+    refrescar();
+    return;
+  }
+
   const combinacion = buscarCombinacionCompatible(
     equivalencia.materia,
     null,
@@ -630,11 +685,10 @@ function agregarSelectorCarrera(caja, materia, seleccion, equivalencias, placeho
     opcion.value = equivalencia.catalogo.id + '|' + equivalencia.materia.codigo;
 
     const referenciaSeleccionada = seleccion.equivalencia;
-    if (referenciaSeleccionada &&
-        referenciaSeleccionada.catalogo === equivalencia.catalogo.id &&
-        referenciaSeleccionada.codigo === equivalencia.materia.codigo) {
-      opcion.selected = true;
-    }
+    const esSeleccionActual = referenciaSeleccionada &&
+      referenciaSeleccionada.catalogo === equivalencia.catalogo.id &&
+      referenciaSeleccionada.codigo === equivalencia.materia.codigo;
+    if (esSeleccionActual) opcion.selected = true;
 
     const existeCombinacion = buscarCombinacionCompatible(
       equivalencia.materia,
@@ -642,10 +696,10 @@ function agregarSelectorCarrera(caja, materia, seleccion, equivalencias, placeho
       materia,
       equivalencia.metadata
     ) !== null;
-    opcion.disabled = !existeCombinacion &&
-      !(referenciaSeleccionada &&
-        referenciaSeleccionada.catalogo === equivalencia.catalogo.id &&
-        referenciaSeleccionada.codigo === equivalencia.materia.codigo);
+    const creditosEquivalencia = creditosDe(equivalencia.materia);
+    const superaLimite = creditosEquivalencia === null ||
+      totalCreditos(materia.codigo) + creditosEquivalencia > MAX_CREDITOS_ABSOLUTO;
+    opcion.disabled = !esSeleccionActual && (!existeCombinacion || superaLimite);
     selector.appendChild(opcion);
   }
 
@@ -699,33 +753,44 @@ function dibujarLista() {
       checkbox.checked = ELEGIDAS.has(materia.codigo);
 
       const bloqueo = checkbox.checked ? '' : motivoBloqueo(materia.codigo);
-      const creditosMateria = creditosDe(materia);
+      const creditosBase = creditosDe(materia);
+      const seleccion = ELEGIDAS.get(materia.codigo);
+      const inscripcionSeleccionada = seleccion
+        ? crearInscripcionDesdeSeleccion(materia, seleccion)
+        : null;
+      const materiaInscrita = inscripcionSeleccionada?.materiaHorario || materia;
+      const creditosMateria = checkbox.checked
+        ? creditosDe(materiaInscrita)
+        : creditosBase;
       const sinCreditos = creditosMateria === null;
-      const superaLimite = !checkbox.checked && !sinCreditos &&
-        creditosActuales + creditosMateria > MAX_CREDITOS_ABSOLUTO;
-      const sinGrupoCompatible = !checkbox.checked && !sinCreditos &&
+      const creditosMinimosCompatibles = !checkbox.checked
+        ? menorCreditoCompatible(materia)
+        : null;
+      const superaLimite = !checkbox.checked && creditosMinimosCompatibles !== null &&
+        creditosActuales + creditosMinimosCompatibles > MAX_CREDITOS_ABSOLUTO;
+      const sinGrupoCompatible = !checkbox.checked &&
         !bloqueo && !superaLimite &&
         buscarCombinacionCompatible(materia) === null &&
         primeraEquivalenciaCompatible(materia) === null;
 
-      if (!checkbox.checked && (bloqueo || sinCreditos || superaLimite || sinGrupoCompatible)) {
+      if (!checkbox.checked && (bloqueo || superaLimite || sinGrupoCompatible)) {
         checkbox.disabled = true;
         caja.classList.add('bloqueada');
       }
-      if (sinCreditos) checkbox.title = 'Créditos de esta materia sin definir.';
+      if (sinCreditos) checkbox.title = 'Créditos por confirmar. Se puede agregar al horario, pero no se incluye en el total.';
       else if (superaLimite) checkbox.title = 'Superaría el máximo de 20 créditos.';
       else if (sinGrupoCompatible) checkbox.title = 'Todos los grupos disponibles tienen cruces de horario.';
 
       checkbox.addEventListener('change', () => elegir(materia.codigo, checkbox.checked));
       const textoCreditos = sinCreditos
-        ? 'créditos sin definir'
-        : creditosMateria + (creditosMateria === 1 ? ' crédito' : ' créditos');
+        ? 'créditos por confirmar'
+        : creditosMateria + (creditosMateria === 1 ? ' crédito' : ' créditos') +
+          (checkbox.checked && seleccion?.modo === 'equivalencia' ? ' (por equivalencia)' : '');
       etiqueta.append(checkbox, document.createTextNode(' ' + materia.nombre + ' · ' + textoCreditos));
       caja.appendChild(etiqueta);
 
       if (bloqueo) caja.appendChild(el('div', 'nota', '🔒 ' + bloqueo));
 
-      const seleccion = ELEGIDAS.get(materia.codigo);
       if (seleccion) {
         if (seleccion.modo === 'equivalencia' && seleccion.equivalencia) {
           const equivalencias = equivalenciasDisponibles(materia);
@@ -875,12 +940,24 @@ function dibujarResumen() {
   const resumen = document.getElementById('resumen');
   resumen.textContent = '';
   const creditos = totalCreditos();
+  const materiasSinCreditos = horario.inscripciones.filter(
+    inscripcion => creditosInscritos(inscripcion) === null
+  ).length;
   resumen.appendChild(el(
     'h3',
     'creditos-resumen',
-    'Créditos inscritos: ' + creditos + ' / ' +
+    'Créditos confirmados: ' + creditos + ' / ' +
       (creditos > MAX_CREDITOS_GENERAL ? MAX_CREDITOS_ABSOLUTO : MAX_CREDITOS_GENERAL)
   ));
+
+  if (materiasSinCreditos) {
+    resumen.appendChild(el(
+      'div',
+      'aviso-creditos',
+      materiasSinCreditos + ' materia(s) seleccionada(s) tienen créditos por confirmar. ' +
+        'No se incluyen en el total, por lo que el límite de 18/20 créditos no puede verificarse todavía.'
+    ));
+  }
 
   if (creditos > MAX_CREDITOS_GENERAL) {
     resumen.appendChild(el(
@@ -927,7 +1004,7 @@ function dibujarResumen() {
 
   const tabla = el('table');
   const encabezado = el('tr');
-  ['Materia', 'Créditos', 'Grupo', 'Descripción', 'Equivalencia', 'Salones'].forEach(titulo => {
+  ['Materia', 'Créditos inscritos', 'Grupo', 'Descripción', 'Equivalencia', 'Salones'].forEach(titulo => {
     encabezado.appendChild(el('th', null, titulo));
   });
   tabla.appendChild(encabezado);
@@ -935,7 +1012,7 @@ function dibujarResumen() {
   for (const inscripcion of horario.inscripciones) {
     const fila = el('tr');
     fila.appendChild(el('td', null, inscripcion.materia.nombre));
-    fila.appendChild(el('td', null, String(inscripcion.materia.creditos)));
+    fila.appendChild(el('td', null, creditosInscritos(inscripcion) ?? 'Por confirmar'));
     fila.appendChild(el(
       'td',
       null,
@@ -1045,11 +1122,14 @@ async function cargarAplicacion(programa, facultad) {
       const materia = datos.materias.find(m => m.codigo === codigo);
       if (!materia || motivoBloqueo(codigo)) continue;
 
-      const creditosMateria = creditosDe(materia);
-      if (creditosMateria === null || totalCreditos() + creditosMateria > MAX_CREDITOS_ABSOLUTO) continue;
-
       const candidata = crearInscripcionDesdeSeleccion(materia, seleccion);
       if (!candidata || buscarCruce(candidata, codigo)) continue;
+
+      const creditosMateriaInscrita = creditosInscritos(candidata);
+      if (creditosMateriaInscrita !== null &&
+          totalCreditos() + creditosMateriaInscrita > MAX_CREDITOS_ABSOLUTO) {
+        continue;
+      }
 
       ELEGIDAS.set(codigo, seleccion);
     }

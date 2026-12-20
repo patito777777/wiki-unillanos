@@ -382,9 +382,7 @@ function dibujarLista() {
         const selectorGrupo = el('select');
 
         for (const grupo of materia.grupos) {
-          const opcion = el('option', null,
-            'Grupo ' + grupo.numero + (grupo.descripcion ? ' · ' + grupo.descripcion : '')
-          );
+          const opcion = el('option', null, 'Grupo ' + grupo.numero);
           opcion.value = grupo.numero;
           opcion.disabled = grupo.estado === 'no_se_activara' ||
             buscarCombinacionCompatible(materia, grupo.numero) === null;
@@ -583,7 +581,7 @@ function dibujarResumen() {
 
   const tabla = el('table');
   const encabezado = el('tr');
-  ['Materia', 'Créditos', 'Grupo', 'Salones'].forEach(titulo => {
+  ['Materia', 'Créditos', 'Grupo', 'Descripción', 'Salones'].forEach(titulo => {
     encabezado.appendChild(el('th', null, titulo));
   });
   tabla.appendChild(encabezado);
@@ -598,6 +596,7 @@ function dibujarResumen() {
       'G.' + inscripcion.grupo.numero +
         (inscripcion.subgrupo ? ' Lab.' + inscripcion.subgrupo.numero : '')
     ));
+    fila.appendChild(el('td', null, inscripcion.grupo.descripcion || '-'));
     const salones = [...new Set(inscripcion.bloques.map(b =>
       (b.tipo === 'LABORATORIO' ? 'Lab: ' : 'Teoría: ') + b.salonMostrado()
     ))];

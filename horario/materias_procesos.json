@@ -1,0 +1,107 @@
+{
+  "programa": "Ingeniería de Procesos",
+  "periodo": "2027-1",
+  "ultimaActualizacion": "2026-12-20",
+  "aviso": "Catálogo de equivalencias para el armador de horarios. Horarios de referencia extraídos de SIAU.",
+  "lugares": [],
+  "materias": [
+    {
+      "codigo": "6111101",
+      "nombre": "Cálculo Diferencial",
+      "semestre": 1,
+      "creditos": 4,
+      "tipo": "obligatoria",
+      "area": "basica",
+      "naturaleza": "T",
+      "relacion": "1:1",
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "NUEVOS PRIMER SEMESTRE",
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "E4-301",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "B3-3",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "JUEVES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "E4-301",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        },
+        {
+          "numero": 2,
+          "descripcion": "REPITENTES ING PROCESOS",
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "B8-2",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MARTES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "B12-4",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "JUEVES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "B12-4",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        },
+        {
+          "numero": 3,
+          "descripcion": "REPITENTES 2",
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "B52-3",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MARTES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "B52-3",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "VIERNES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "E4-102",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": true
+    }
+  ]
+}

@@ -469,7 +469,13 @@
       "componenteCurricular": "basica",
       "naturaleza": "T",
       "relacion": "1:1",
-      "ciclo": "fundamental"
+      "ciclo": "fundamental",
+      "equivalencias": [
+        {
+          "catalogo": "ingenieria_procesos",
+          "codigo": "6111101"
+        }
+      ]
     },
     {
       "codigo": "603104",
@@ -2828,5 +2834,16 @@
       "ciclo": "fundamental"
     }
   ],
-  "avisoPrerrequisitos": "Prerrequisitos informados por estudiante. Para materias con varios, hay que haber aprobado todos."
+  "avisoPrerrequisitos": "Prerrequisitos informados por estudiante. Para materias con varios, hay que haber aprobado todos.",
+  "areasHabilitadasEquivalencia": [
+    "basica",
+    "complementaria"
+  ],
+  "catalogosEquivalencia": [
+    {
+      "id": "ingenieria_procesos",
+      "programa": "Ingeniería de Procesos",
+      "archivo": "materias_procesos.json"
+    }
+  ]
 }

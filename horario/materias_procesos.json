@@ -2,7 +2,7 @@
   "programa": "Ingeniería de Procesos",
   "periodo": "2027-1",
   "ultimaActualizacion": "2026-12-20",
-  "aviso": "Catálogo curricular de Ingeniería de Procesos basado en el plan PIP 2027-I. Los horarios SIAU cargados corresponden por ahora al primer semestre; los demás grupos se incorporarán cuando estén disponibles.",
+  "aviso": "Catálogo de Ingeniería de Procesos para 2027-1 actualizado con los cursos, grupos, descripciones y horarios SIAU de los semestres II a X. El primer semestre se conserva. Los créditos de los semestres II a X están pendientes de confirmar, excepto Álgebra Lineal (6110303), registrada con 4 créditos. Las equivalencias se definirán cuando se integren las demás carreras.",
   "lugares": [],
   "materias": [
     {
@@ -102,9 +102,7 @@
       ],
       "prerrequisitos": [],
       "prerrequisitosConfirmados": true,
-      "equivalencias": [
-        "603103"
-      ],
+      "equivalencias": [],
       "ciclo": "no_aplica",
       "codigoPlan": "1101"
     },
@@ -425,797 +423,2046 @@
       "codigoPlan": "1106"
     },
     {
-      "codigo": "6111201",
+      "codigo": "6110201",
       "nombre": "Cálculo Integral",
       "semestre": 2,
-      "grupos": [],
-      "creditos": 4,
-      "area": "basica",
       "naturaleza": "T",
-      "relacion": "1:1",
+      "creditos": null,
       "equivalencias": [],
-      "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1201"
-    },
-    {
-      "codigo": "6111202",
-      "nombre": "Álgebra Lineal",
-      "semestre": 2,
-      "grupos": [],
-      "creditos": 3,
-      "area": "basica",
-      "naturaleza": "T",
-      "relacion": "1:1",
-      "equivalencias": [],
-      "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1202"
-    },
-    {
-      "codigo": "6111203",
-      "nombre": "Química Analítica e Instrumental",
-      "semestre": 2,
-      "grupos": [],
-      "creditos": 3,
-      "area": "basica",
-      "naturaleza": "TP",
-      "relacion": "1:1",
-      "equivalencias": [],
-      "prerrequisitos": [
-        "6111102"
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "ESTUDIANTES DE INGENIERIA DE PROCESOS",
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "B3-2",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MARTES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "B3-2",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "JUEVES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "B3-2",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        }
       ],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1203"
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
     },
     {
-      "codigo": "6111204",
+      "codigo": "6110202",
       "nombre": "Física Mecánica",
       "semestre": 2,
-      "grupos": [],
-      "creditos": 4,
-      "area": "basica",
       "naturaleza": "TP",
-      "relacion": "1:1",
+      "creditos": null,
       "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "ESTUDIANTES DE INGENIERIA DE PROCESOS",
+          "bloquesTeoria": [
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "B17-2",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "JUEVES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "B12-4",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "LUNES",
+                  "horaInicio": 840,
+                  "horaFin": 960,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 840,
+                  "horaFin": 960,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1204"
+      "prerrequisitosConfirmados": false
     },
     {
-      "codigo": "6111205",
-      "nombre": "Cátedra Democracia y Paz",
+      "codigo": "6110203",
+      "nombre": "Biología General",
       "semestre": 2,
-      "grupos": [],
-      "creditos": 2,
-      "area": "complementaria",
-      "naturaleza": "T",
-      "relacion": "1:2",
+      "naturaleza": "TP",
+      "creditos": null,
       "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "ESTUDIANTES INGENIERIA DE PROCESOS",
+          "bloquesTeoria": [
+            {
+              "dia": "SABADO",
+              "horaInicio": 480,
+              "horaFin": 660,
+              "salonSiau": "B12-4",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MARTES",
+                  "horaInicio": 720,
+                  "horaFin": 900,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "MARTES",
+                  "horaInicio": 900,
+                  "horaFin": 1080,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1205"
+      "prerrequisitosConfirmados": false
     },
     {
-      "codigo": "6111206",
-      "nombre": "Cátedra Orinoquía",
+      "codigo": "6110204",
+      "nombre": "Química Orgánica",
       "semestre": 2,
-      "grupos": [],
-      "creditos": 2,
-      "area": "complementaria",
-      "naturaleza": "T",
-      "relacion": "1:2",
+      "naturaleza": "TP",
+      "creditos": null,
       "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "ESTUDIANTES INGENIERIA DE PROCESOS",
+          "bloquesTeoria": [
+            {
+              "dia": "JUEVES",
+              "horaInicio": 480,
+              "horaFin": 660,
+              "salonSiau": "E4-101",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 900,
+                  "horaFin": 1080,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 900,
+                  "horaFin": 1080,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1206"
+      "prerrequisitosConfirmados": false
     },
     {
-      "codigo": "6111301",
+      "codigo": "6110205",
+      "nombre": "Química Analítica e Instrumental",
+      "semestre": 2,
+      "naturaleza": "TP",
+      "creditos": null,
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "ESTUDIANTES DE AMBIENTAL",
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 720,
+              "horaFin": 900,
+              "salonSiau": "B18-3",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 720,
+                  "horaFin": 900,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 900,
+                  "horaFin": 1080,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "descripcion": "ESTUDIANTES DE PROCESOS",
+          "bloquesTeoria": [
+            {
+              "dia": "VIERNES",
+              "horaInicio": 480,
+              "horaFin": 660,
+              "salonSiau": "B12-4",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 900,
+                  "horaFin": 1080,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 1080,
+                  "horaFin": 1260,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
+    },
+    {
+      "codigo": "6110301",
       "nombre": "Cálculo Multivariado",
       "semestre": 3,
-      "grupos": [],
-      "creditos": 4,
-      "area": "basica",
       "naturaleza": "T",
-      "relacion": "1:1",
+      "creditos": null,
       "equivalencias": [],
-      "prerrequisitos": [
-        "6111201"
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 600,
+              "horaFin": 720,
+              "salonSiau": "B18-3",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MARTES",
+              "horaInicio": 600,
+              "horaFin": 720,
+              "salonSiau": "B2-2",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "B52-3 (POSG 5)",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        }
       ],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1301"
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
     },
     {
-      "codigo": "6111302",
-      "nombre": "Termodinámica",
-      "semestre": 3,
-      "grupos": [],
-      "creditos": 3,
-      "area": "basica",
-      "naturaleza": "TP",
-      "relacion": "1:1",
-      "equivalencias": [],
-      "prerrequisitos": [
-        "6111204"
-      ],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1302"
-    },
-    {
-      "codigo": "6111303",
-      "nombre": "Química Orgánica",
-      "semestre": 3,
-      "grupos": [],
-      "creditos": 3,
-      "area": "basica",
-      "naturaleza": "TP",
-      "relacion": "1:1",
-      "equivalencias": [],
-      "prerrequisitos": [
-        "6111203"
-      ],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1303"
-    },
-    {
-      "codigo": "6111304",
+      "codigo": "6110302",
       "nombre": "Electricidad y Magnetismo",
       "semestre": 3,
-      "grupos": [],
-      "creditos": 3,
-      "area": "basica",
       "naturaleza": "TP",
-      "relacion": "1:1",
-      "equivalencias": [
-        "603304"
-      ],
-      "prerrequisitos": [
-        "6111204"
-      ],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1304"
-    },
-    {
-      "codigo": "6111305",
-      "nombre": "Probabilidad y Estadística",
-      "semestre": 3,
-      "grupos": [],
-      "creditos": 3,
-      "area": "basica",
-      "naturaleza": "T",
-      "relacion": "1:1",
+      "creditos": null,
       "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "B17-3",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MARTES",
+                  "horaInicio": 960,
+                  "horaFin": 1080,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "MARTES",
+                  "horaInicio": 1080,
+                  "horaFin": 1200,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1305"
+      "prerrequisitosConfirmados": false
     },
     {
-      "codigo": "6111306",
-      "nombre": "Ciencia, Tecnología y Desarrollo",
+      "codigo": "6110303",
+      "nombre": "Álgebra Lineal",
       "semestre": 3,
-      "grupos": [],
-      "creditos": 2,
-      "area": "complementaria",
       "naturaleza": "T",
-      "relacion": "1:2",
+      "creditos": 4,
       "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "ESTUDIANTES DE INGENIERIA DE PROCESOS",
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "E4-101",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MARTES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "B2-2",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "JUEVES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "E4-101",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        }
+      ],
       "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1306"
+      "prerrequisitosConfirmados": false
     },
     {
-      "codigo": "6111401",
+      "codigo": "6110304",
+      "nombre": "Química Inorgánica",
+      "semestre": 3,
+      "naturaleza": "TP",
+      "creditos": null,
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "TEORÍA 1",
+          "bloquesTeoria": [
+            {
+              "dia": "JUEVES",
+              "horaInicio": 480,
+              "horaFin": 660,
+              "salonSiau": "E4-103",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 900,
+                  "horaFin": 1080,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 540,
+                  "horaFin": 720,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
+    },
+    {
+      "codigo": "6110305",
+      "nombre": "Termodinámica",
+      "semestre": 3,
+      "naturaleza": "TP",
+      "creditos": null,
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "TEORÍA 1",
+          "bloquesTeoria": [
+            {
+              "dia": "VIERNES",
+              "horaInicio": 960,
+              "horaFin": 1080,
+              "salonSiau": "B12-3",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 480,
+                  "horaFin": 600,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 720,
+                  "horaFin": 840,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
+    },
+    {
+      "codigo": "6110401",
       "nombre": "Ecuaciones Diferenciales",
       "semestre": 4,
-      "grupos": [],
-      "creditos": 3,
-      "area": "basica",
       "naturaleza": "T",
-      "relacion": "1:1",
+      "creditos": null,
       "equivalencias": [],
-      "prerrequisitos": [
-        "6111301"
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "B2-2",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "JUEVES",
+              "horaInicio": 960,
+              "horaFin": 1080,
+              "salonSiau": "B12-4",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "VIERNES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "B2-2",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        }
       ],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1401"
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
     },
     {
-      "codigo": "6111402",
+      "codigo": "6110402",
+      "nombre": "Dinámica de Sistemas",
+      "semestre": 4,
+      "naturaleza": "TP",
+      "creditos": null,
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "VIERNES",
+              "horaInicio": 660,
+              "horaFin": 780,
+              "salonSiau": "-",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 780,
+                  "horaFin": 840,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
+    },
+    {
+      "codigo": "6110403",
       "nombre": "Balance de Materia y Energía",
       "semestre": 4,
-      "grupos": [],
-      "creditos": 3,
-      "area": "profesional",
       "naturaleza": "TP",
-      "relacion": "1:1",
+      "creditos": null,
       "equivalencias": [],
-      "prerrequisitos": [
-        "6111201",
-        "6111302"
-      ],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1402"
-    },
-    {
-      "codigo": "6111403",
-      "nombre": "Mecánica de Fluidos",
-      "semestre": 4,
-      "grupos": [],
-      "creditos": 3,
-      "area": "profesional",
-      "naturaleza": "TP",
-      "relacion": "1:1",
-      "equivalencias": [],
-      "prerrequisitos": [
-        "6111204"
-      ],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1403"
-    },
-    {
-      "codigo": "6111404",
-      "nombre": "Diseño de Experimentos",
-      "semestre": 4,
-      "grupos": [],
-      "creditos": 2,
-      "area": "basica",
-      "naturaleza": "TP",
-      "relacion": "1:1",
-      "equivalencias": [],
-      "prerrequisitos": [
-        "6111305"
-      ],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1404"
-    },
-    {
-      "codigo": "6111405",
-      "nombre": "Fundamentos de Programación",
-      "semestre": 4,
-      "grupos": [],
-      "creditos": 3,
-      "area": "profesional",
-      "naturaleza": "TP",
-      "relacion": "1:1",
-      "equivalencias": [
-        "603101"
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 600,
+              "horaFin": 720,
+              "salonSiau": "B52-2 (POSG 2)",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 480,
+                  "horaFin": 600,
+                  "salonSiau": "B2-1",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
       ],
       "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1405"
+      "prerrequisitosConfirmados": false
     },
     {
-      "codigo": "6111406",
+      "codigo": "6110404",
       "nombre": "Fisicoquímica",
       "semestre": 4,
-      "grupos": [],
-      "creditos": 3,
-      "area": "basica",
       "naturaleza": "TP",
-      "relacion": "1:1",
+      "creditos": null,
       "equivalencias": [],
-      "prerrequisitos": [
-        "6111302"
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "ESTUDIANTES INGENIERIA AGROINDUSTRIAL",
+          "bloquesTeoria": [
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 480,
+              "horaFin": 660,
+              "salonSiau": "B12-4",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MARTES",
+                  "horaInicio": 1080,
+                  "horaFin": 1260,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 720,
+                  "horaFin": 900,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "descripcion": "ESTUDIANTES INGENIERIA DE PROCESOS",
+          "bloquesTeoria": [
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 660,
+              "horaFin": 840,
+              "salonSiau": "B12-4",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MARTES",
+                  "horaInicio": 720,
+                  "horaFin": 900,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 1080,
+                  "horaFin": 1260,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
       ],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1406"
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
     },
     {
-      "codigo": "6111501",
+      "codigo": "6110405",
+      "nombre": "Geoquímica del Petróleo",
+      "semestre": 4,
+      "naturaleza": "TP",
+      "creditos": null,
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 960,
+              "horaFin": 1080,
+              "salonSiau": "B52-1 (POSG 1)",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 600,
+                  "horaFin": 720,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
+    },
+    {
+      "codigo": "6110406",
+      "nombre": "Probabilidad y Estadística",
+      "semestre": 4,
+      "naturaleza": "T",
+      "creditos": null,
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 960,
+              "horaFin": 1080,
+              "salonSiau": "B2-2",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MARTES",
+              "horaInicio": 960,
+              "horaFin": 1080,
+              "salonSiau": "B18-1",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
+    },
+    {
+      "codigo": "6110507",
+      "nombre": "Ciencia, Tecnología y Desarrollo",
+      "semestre": 5,
+      "naturaleza": "T",
+      "creditos": null,
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "VIERNES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "B3-3",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
+    },
+    {
+      "codigo": "6110501",
       "nombre": "Métodos Numéricos",
       "semestre": 5,
-      "grupos": [],
-      "creditos": 3,
-      "area": "profesional",
-      "naturaleza": "TP",
-      "relacion": "1:1",
+      "naturaleza": "T",
+      "creditos": null,
       "equivalencias": [],
-      "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1501"
-    },
-    {
-      "codigo": "6111502",
-      "nombre": "Transferencia de Calor",
-      "semestre": 5,
-      "grupos": [],
-      "creditos": 3,
-      "area": "profesional",
-      "naturaleza": "TP",
-      "relacion": "1:1",
-      "equivalencias": [],
-      "prerrequisitos": [
-        "6111402",
-        "6111403"
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 900,
+              "horaFin": 1080,
+              "salonSiau": "B52-3 (POSG 5)",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        }
       ],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1502"
-    },
-    {
-      "codigo": "6111503",
-      "nombre": "Gestión Integrada",
-      "semestre": 5,
-      "grupos": [],
-      "creditos": 3,
-      "area": "profesional",
-      "naturaleza": "T",
-      "relacion": "1:1",
-      "equivalencias": [],
       "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1503"
+      "prerrequisitosConfirmados": false
     },
     {
-      "codigo": "6111504",
-      "nombre": "Manejo de Sólidos",
+      "codigo": "6110502",
+      "nombre": "Mecánica de Fluidos",
       "semestre": 5,
-      "grupos": [],
-      "creditos": 3,
-      "area": "profesional",
       "naturaleza": "TP",
-      "relacion": "1:1",
+      "creditos": null,
       "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "B52-1 (POSG 1)",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 600,
+                  "horaFin": 720,
+                  "salonSiau": "E5-202 (DA VINCI 2)",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1504"
+      "prerrequisitosConfirmados": false
     },
     {
-      "codigo": "6111505",
-      "nombre": "Gestión de Producción",
+      "codigo": "6110503",
+      "nombre": "Ingeniería de Yacimientos",
       "semestre": 5,
-      "grupos": [],
-      "creditos": 3,
-      "area": "profesional",
       "naturaleza": "TP",
-      "relacion": "1:1",
+      "creditos": null,
       "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "B52-1 (POSG 1)",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 960,
+                  "horaFin": 1080,
+                  "salonSiau": "E5-202 (DA VINCI 2)",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1505"
+      "prerrequisitosConfirmados": false
     },
     {
-      "codigo": "6111506",
-      "nombre": "Ingeniería Económica",
+      "codigo": "6110504",
+      "nombre": "Diseño de Experimentos",
       "semestre": 5,
-      "grupos": [],
-      "creditos": 3,
-      "area": "profesional",
       "naturaleza": "T",
-      "relacion": "1:1",
+      "creditos": null,
       "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "-",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        }
+      ],
       "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1506"
+      "prerrequisitosConfirmados": false
     },
     {
-      "codigo": "6111601",
+      "codigo": "6110505",
+      "nombre": "Fenómenos de Transporte",
+      "semestre": 5,
+      "naturaleza": "TP",
+      "creditos": null,
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "JUEVES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "B52-1 (POSG 1)",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 600,
+                  "horaFin": 720,
+                  "salonSiau": "E5-202 (DA VINCI 2)",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
+    },
+    {
+      "codigo": "6110506",
+      "nombre": "Economía para Ingenieros",
+      "semestre": 5,
+      "naturaleza": "T",
+      "creditos": null,
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "VIERNES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "B2-1",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
+    },
+    {
+      "codigo": "6110601",
       "nombre": "Ingeniería de las Reacciones",
       "semestre": 6,
-      "grupos": [],
-      "creditos": 3,
-      "area": "profesional",
       "naturaleza": "TP",
-      "relacion": "1:1",
+      "creditos": null,
       "equivalencias": [],
-      "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1601"
-    },
-    {
-      "codigo": "6111602",
-      "nombre": "Química Inorgánica",
-      "semestre": 6,
-      "grupos": [],
-      "creditos": 3,
-      "area": "basica",
-      "naturaleza": "TP",
-      "relacion": "1:1",
-      "equivalencias": [],
-      "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1602"
-    },
-    {
-      "codigo": "6111603",
-      "nombre": "Transferencia de Masa",
-      "semestre": 6,
-      "grupos": [],
-      "creditos": 3,
-      "area": "profesional",
-      "naturaleza": "TP",
-      "relacion": "1:1",
-      "equivalencias": [],
-      "prerrequisitos": [
-        "6111402"
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "B52-1 (POSG 1)",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "LUNES",
+                  "horaInicio": 600,
+                  "horaFin": 720,
+                  "salonSiau": "E5-202 (DA VINCI 2)",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
       ],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1603"
-    },
-    {
-      "codigo": "6111604",
-      "nombre": "Procesos de Manufactura",
-      "semestre": 6,
-      "grupos": [],
-      "creditos": 3,
-      "area": "profesional",
-      "naturaleza": "TP",
-      "relacion": "1:1",
-      "equivalencias": [],
       "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1604"
+      "prerrequisitosConfirmados": false
     },
     {
-      "codigo": "6111605",
+      "codigo": "6110602",
+      "nombre": "Operaciones Unitarias",
+      "semestre": 6,
+      "naturaleza": "TP",
+      "creditos": null,
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "B12-1",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 480,
+                  "horaFin": 600,
+                  "salonSiau": "E5-202 (DA VINCI 2)",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
+    },
+    {
+      "codigo": "6110603",
       "nombre": "Procesos Industriales",
       "semestre": 6,
-      "grupos": [],
-      "creditos": 3,
-      "area": "profesional",
       "naturaleza": "TP",
-      "relacion": "1:1",
+      "creditos": null,
       "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "VIERNES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "E5-201 (DA VINCI 1)",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "LUNES",
+                  "horaInicio": 360,
+                  "horaFin": 480,
+                  "salonSiau": "E5-201 (DA VINCI 1)",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1605"
+      "prerrequisitosConfirmados": false
     },
     {
-      "codigo": "6111606",
-      "nombre": "Logística y Distribución Industrial",
+      "codigo": "6110604",
+      "nombre": "Gestión de Producción",
       "semestre": 6,
-      "grupos": [],
-      "creditos": 3,
-      "area": "profesional",
-      "naturaleza": "TP",
-      "relacion": "1:1",
+      "naturaleza": "T",
+      "creditos": null,
       "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "VIERNES",
+              "horaInicio": 720,
+              "horaFin": 900,
+              "salonSiau": "B52-6 (POSG 8)",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        }
+      ],
       "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1606"
+      "prerrequisitosConfirmados": false
     },
     {
-      "codigo": "6111701",
-      "nombre": "Ciencia de los Materiales",
-      "semestre": 7,
-      "grupos": [],
-      "creditos": 3,
-      "area": "profesional",
+      "codigo": "6110605",
+      "nombre": "Transferencia de Masa y Energía",
+      "semestre": 6,
       "naturaleza": "TP",
-      "relacion": "1:1",
+      "creditos": null,
       "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "E5-202 (DA VINCI 2)",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 480,
+                  "horaFin": 600,
+                  "salonSiau": "E5-201 (DA VINCI 1)",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1701"
+      "prerrequisitosConfirmados": false
     },
     {
-      "codigo": "6111702",
+      "codigo": "6110606",
+      "nombre": "Manejo de Sólidos",
+      "semestre": 6,
+      "naturaleza": "TP",
+      "creditos": null,
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "JUEVES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "B17-1",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MARTES",
+                  "horaInicio": 720,
+                  "horaFin": 840,
+                  "salonSiau": "E5-201 (DA VINCI 1)",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
+    },
+    {
+      "codigo": "6110701",
       "nombre": "Electiva Profesional I",
       "semestre": 7,
-      "grupos": [],
-      "creditos": 3,
-      "area": "profesional",
       "naturaleza": "TP",
-      "relacion": "1:1",
+      "creditos": null,
       "equivalencias": [],
-      "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "electiva",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1702"
-    },
-    {
-      "codigo": "6111703",
-      "nombre": "Operaciones Unitarias",
-      "semestre": 7,
-      "grupos": [],
-      "creditos": 3,
-      "area": "profesional",
-      "naturaleza": "TP",
-      "relacion": "1:1",
-      "equivalencias": [],
-      "prerrequisitos": [
-        "6111603"
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "PROCESOS SUSTENTABLES A PRODUCTOS DE CONSUMO",
+          "bloquesTeoria": [
+            {
+              "dia": "VIERNES",
+              "horaInicio": 600,
+              "horaFin": 720,
+              "salonSiau": "-",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MARTES",
+                  "horaInicio": 720,
+                  "horaFin": 840,
+                  "salonSiau": "E5-202 (DA VINCI 2)",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
       ],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1703"
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
     },
     {
-      "codigo": "6111704",
+      "codigo": "6110702",
+      "nombre": "Electiva Complementaria I",
+      "semestre": 7,
+      "naturaleza": "T",
+      "creditos": null,
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "SIMULACION DE YACIMIENTOS",
+          "bloquesTeoria": [
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 600,
+              "horaFin": 720,
+              "salonSiau": "E5-201 (DA VINCI 1)",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
+    },
+    {
+      "codigo": "6110703",
+      "nombre": "Ciencia de los Materiales",
+      "semestre": 7,
+      "naturaleza": "TP",
+      "creditos": null,
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "JUEVES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "E5-201 (DA VINCI 1)",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 840,
+                  "horaFin": 960,
+                  "salonSiau": "E5-201 (DA VINCI 1)",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
+    },
+    {
+      "codigo": "6110704",
+      "nombre": "Costos y Presupuesto",
+      "semestre": 7,
+      "naturaleza": "T",
+      "creditos": null,
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "VIERNES",
+              "horaInicio": 360,
+              "horaFin": 540,
+              "salonSiau": "E5 101 DAVINCI",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
+    },
+    {
+      "codigo": "6110705",
+      "nombre": "Gestión de Calidad",
+      "semestre": 7,
+      "naturaleza": "T",
+      "creditos": null,
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "CALIDAD",
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 360,
+              "horaFin": 540,
+              "salonSiau": "E5-201 (DA VINCI 1)",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
+    },
+    {
+      "codigo": "6110706",
       "nombre": "Diseño de Productos",
       "semestre": 7,
-      "grupos": [],
-      "creditos": 2,
-      "area": "profesional",
       "naturaleza": "TP",
-      "relacion": "1:1",
+      "creditos": null,
       "equivalencias": [],
-      "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1704"
-    },
-    {
-      "codigo": "6111705",
-      "nombre": "Control y Automatización de Procesos Industriales",
-      "semestre": 7,
-      "grupos": [],
-      "creditos": 3,
-      "area": "profesional",
-      "naturaleza": "TP",
-      "relacion": "1:1",
-      "equivalencias": [],
-      "prerrequisitos": [
-        "6111605"
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 900,
+              "horaFin": 1020,
+              "salonSiau": "E5-201 (DA VINCI 1)",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MARTES",
+                  "horaInicio": 1020,
+                  "horaFin": 1080,
+                  "salonSiau": "E5-201 (DA VINCI 1)",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
       ],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1705"
-    },
-    {
-      "codigo": "6111706",
-      "nombre": "Curso Profundización I",
-      "semestre": 7,
-      "grupos": [],
-      "creditos": 4,
-      "area": "profundizacion",
-      "naturaleza": "TP",
-      "relacion": "1:1",
-      "equivalencias": [],
       "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1706"
+      "prerrequisitosConfirmados": false
     },
     {
-      "codigo": "6111801",
-      "nombre": "Electiva Complementaria I",
+      "codigo": "6110801",
+      "nombre": "Curso de Profundización I",
       "semestre": 8,
-      "grupos": [],
-      "creditos": 2,
-      "area": "complementaria",
-      "naturaleza": "T",
-      "relacion": "1:2",
+      "naturaleza": "TP",
+      "creditos": null,
       "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "ENERGÍAS",
+          "bloquesTeoria": [
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "E5-202 (DA VINCI 2)",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "VIERNES",
+              "horaInicio": 600,
+              "horaFin": 720,
+              "salonSiau": "B2-1",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MARTES",
+                  "horaInicio": 600,
+                  "horaFin": 720,
+                  "salonSiau": "E5-202 (DA VINCI 2)",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "descripcion": "HIDROCARBUROS",
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 600,
+              "horaFin": 720,
+              "salonSiau": "E5-201 (DA VINCI 1)",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "-",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "LUNES",
+                  "horaInicio": 840,
+                  "horaFin": 960,
+                  "salonSiau": "E5-201 (DA VINCI 1)",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "electiva",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1801"
+      "prerrequisitosConfirmados": false
     },
     {
-      "codigo": "6111802",
+      "codigo": "6110802",
       "nombre": "Electiva Profesional II",
       "semestre": 8,
-      "grupos": [],
-      "creditos": 3,
-      "area": "profesional",
       "naturaleza": "TP",
-      "relacion": "1:1",
+      "creditos": null,
       "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "AUTOMATIZACIÓN",
+          "bloquesTeoria": [
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "-",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 600,
+                  "horaFin": 720,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "electiva",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1802"
+      "prerrequisitosConfirmados": false
     },
     {
-      "codigo": "6111803",
+      "codigo": "6110803",
+      "nombre": "Electiva Complementaria II",
+      "semestre": 8,
+      "naturaleza": "T",
+      "creditos": null,
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "SOLIDWORKS 2",
+          "bloquesTeoria": [
+            {
+              "dia": "JUEVES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "B2-1",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": []
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
+    },
+    {
+      "codigo": "6110804",
       "nombre": "Diseño de Procesos",
       "semestre": 8,
-      "grupos": [],
-      "creditos": 3,
-      "area": "profesional",
       "naturaleza": "TP",
-      "relacion": "1:1",
+      "creditos": null,
       "equivalencias": [],
-      "prerrequisitos": [
-        "6111703"
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "JUEVES",
+              "horaInicio": 960,
+              "horaFin": 1080,
+              "salonSiau": "E5-202 (DA VINCI 2)",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 960,
+                  "horaFin": 1080,
+                  "salonSiau": "E5-201 (DA VINCI 1)",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
       ],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1803"
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
     },
     {
-      "codigo": "6111804",
+      "codigo": "6110805",
       "nombre": "Metodología de la Investigación",
       "semestre": 8,
-      "grupos": [],
-      "creditos": 3,
-      "area": "profesional",
       "naturaleza": "TP",
-      "relacion": "1:2",
+      "creditos": null,
       "equivalencias": [],
-      "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1804"
-    },
-    {
-      "codigo": "6111805",
-      "nombre": "Formulación y Evaluación de Proyectos",
-      "semestre": 8,
-      "grupos": [],
-      "creditos": 3,
-      "area": "profesional",
-      "naturaleza": "TP",
-      "relacion": "1:1",
-      "equivalencias": [],
-      "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1805"
-    },
-    {
-      "codigo": "6111806",
-      "nombre": "Curso Profundización II",
-      "semestre": 8,
-      "grupos": [],
-      "creditos": 4,
-      "area": "profundizacion",
-      "naturaleza": "TP",
-      "relacion": "1:1",
-      "equivalencias": [],
-      "prerrequisitos": [
-        "6111706"
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "-",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 960,
+                  "horaFin": 1080,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
       ],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1806"
-    },
-    {
-      "codigo": "6111901",
-      "nombre": "Electiva Complementaria II",
-      "semestre": 9,
-      "grupos": [],
-      "creditos": 2,
-      "area": "complementaria",
-      "naturaleza": "T",
-      "relacion": "1:2",
-      "equivalencias": [],
       "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "electiva",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1901"
+      "prerrequisitosConfirmados": false
     },
     {
-      "codigo": "6111902",
+      "codigo": "6110901",
+      "nombre": "Curso de Profundización II",
+      "semestre": 9,
+      "naturaleza": "TP",
+      "creditos": null,
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "USO RACIONAL Y EFICIENTE DE LA ENERGÍA",
+          "bloquesTeoria": [
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "B2-1",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "JUEVES",
+              "horaInicio": 600,
+              "horaFin": 720,
+              "salonSiau": "B54-1 POSGRADOS",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 720,
+                  "horaFin": 840,
+                  "salonSiau": "E5-202 (DA VINCI 2)",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "descripcion": "FACILIDADES DE SUPERFICIE",
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 480,
+              "horaFin": 600,
+              "salonSiau": "E5-201 (DA VINCI 1)",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "VIERNES",
+              "horaInicio": 600,
+              "horaFin": 720,
+              "salonSiau": "E5-201 (DA VINCI 1)",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 720,
+                  "horaFin": 840,
+                  "salonSiau": "E5-201 (DA VINCI 1)",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
+    },
+    {
+      "codigo": "6110902",
       "nombre": "Electiva Profesional III",
       "semestre": 9,
-      "grupos": [],
-      "creditos": 3,
-      "area": "profesional",
       "naturaleza": "TP",
-      "relacion": "1:1",
+      "creditos": null,
       "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "SEGURIDAD INDUSTRIAL",
+          "bloquesTeoria": [
+            {
+              "dia": "LUNES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "E5-202 (DA VINCI 2)",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 360,
+                  "horaFin": 480,
+                  "salonSiau": "E5-201 (DA VINCI 1)",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "electiva",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1902"
+      "prerrequisitosConfirmados": false
     },
     {
-      "codigo": "6111903",
+      "codigo": "6110903",
+      "nombre": "Formulación y Evaluación de Proyectos",
+      "semestre": 9,
+      "naturaleza": "TP",
+      "creditos": null,
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "E5-202 (DA VINCI 2)",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 480,
+                  "horaFin": 600,
+                  "salonSiau": "E5-201 (DA VINCI 1)",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
+    },
+    {
+      "codigo": "6110904",
       "nombre": "Simulación y Optimización de Procesos",
       "semestre": 9,
-      "grupos": [],
-      "creditos": 3,
-      "area": "profesional",
       "naturaleza": "TP",
-      "relacion": "1:1",
+      "creditos": null,
       "equivalencias": [],
-      "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1903"
-    },
-    {
-      "codigo": "6111904",
-      "nombre": "Trabajo de Grado",
-      "semestre": 9,
-      "grupos": [],
-      "creditos": 4,
-      "area": "profesional",
-      "naturaleza": "TP",
-      "relacion": "1:2",
-      "equivalencias": [],
-      "prerrequisitos": [],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1904"
-    },
-    {
-      "codigo": "6111905",
-      "nombre": "Curso Profundización III",
-      "semestre": 9,
-      "grupos": [],
-      "creditos": 4,
-      "area": "profundizacion",
-      "naturaleza": "TP",
-      "relacion": "1:1",
-      "equivalencias": [],
-      "prerrequisitos": [
-        "6111806"
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 960,
+              "horaFin": 1080,
+              "salonSiau": "E5-202 (DA VINCI 2)",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 960,
+                  "horaFin": 1080,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
       ],
-      "prerrequisitosConfirmados": true,
-      "tipo": "obligatoria",
-      "ciclo": "no_aplica",
-      "codigoPlan": "1905"
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
+    },
+    {
+      "codigo": "6110905",
+      "nombre": "Logística Industrial",
+      "semestre": 9,
+      "naturaleza": "TP",
+      "creditos": null,
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "MIERCOLES",
+              "horaInicio": 360,
+              "horaFin": 480,
+              "salonSiau": "E5-201 (DA VINCI 1)",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 480,
+                  "horaFin": 540,
+                  "salonSiau": "E5-201 (DA VINCI 1)",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
+    },
+    {
+      "codigo": "6110001",
+      "nombre": "Curso de Profundización III",
+      "semestre": 10,
+      "naturaleza": "TP",
+      "creditos": null,
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "REGULACIÓN ENERGÉTICA",
+          "bloquesTeoria": [
+            {
+              "dia": "JUEVES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "B52-2 (POSG 2)",
+              "fuenteSalon": "siau"
+            },
+            {
+              "dia": "VIERNES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "E5-202 (DA VINCI 2)",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 720,
+                  "horaFin": 840,
+                  "salonSiau": "E5-202 (DA VINCI 2)",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
+    },
+    {
+      "codigo": "6110002",
+      "nombre": "Electiva Profesional IV",
+      "semestre": 10,
+      "naturaleza": "TP",
+      "creditos": null,
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "TECNOLOGIA DEL GAS",
+          "bloquesTeoria": [
+            {
+              "dia": "MARTES",
+              "horaInicio": 720,
+              "horaFin": 840,
+              "salonSiau": "B52-1 (POSG 1)",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "VIERNES",
+                  "horaInicio": 480,
+                  "horaFin": 600,
+                  "salonSiau": "E5-202 (DA VINCI 2)",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
+    },
+    {
+      "codigo": "6110003",
+      "nombre": "Trabajo de Grado",
+      "semestre": 10,
+      "naturaleza": "TP",
+      "creditos": null,
+      "equivalencias": [],
+      "grupos": [
+        {
+          "numero": 1,
+          "descripcion": "",
+          "bloquesTeoria": [
+            {
+              "dia": "VIERNES",
+              "horaInicio": 840,
+              "horaFin": 960,
+              "salonSiau": "-",
+              "fuenteSalon": "siau"
+            }
+          ],
+          "subgrupos": [
+            {
+              "numero": 1,
+              "bloques": [
+                {
+                  "dia": "MIERCOLES",
+                  "horaInicio": 840,
+                  "horaFin": 960,
+                  "salonSiau": "-",
+                  "fuenteSalon": "siau"
+                },
+                {
+                  "dia": "JUEVES",
+                  "horaInicio": 840,
+                  "horaFin": 960,
+                  "salonSiau": "E5-202 (DA VINCI 2)",
+                  "fuenteSalon": "siau"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
+    },
+    {
+      "codigo": "6110999",
+      "nombre": "Trámite de Grado",
+      "semestre": 10,
+      "naturaleza": "T",
+      "creditos": null,
+      "equivalencias": [],
+      "grupos": [],
+      "prerrequisitos": [],
+      "prerrequisitosConfirmados": false
     }
   ],
-  "avisoPrerrequisitos": "Prerrequisitos no incorporados todavía."
+  "avisoPrerrequisitos": "Prerrequisitos de los semestres II a X no incorporados todavía."
 }

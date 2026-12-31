@@ -2,7 +2,7 @@
   "programa": "Ingeniería de Procesos",
   "periodo": "2027-1",
   "ultimaActualizacion": "2026-12-20",
-  "aviso": "Catálogo de Ingeniería de Procesos para 2027-1 actualizado con los cursos, grupos, descripciones y horarios SIAU de los semestres II a X. El primer semestre se conserva. Los créditos de los semestres II a X están pendientes de confirmar, excepto Álgebra Lineal (6110303), registrada con 4 créditos. Las equivalencias se definirán cuando se integren las demás carreras.",
+  "aviso": "Catálogo de Ingeniería de Procesos para 2027-1 actualizado con los cursos, grupos, descripciones y horarios SIAU de los semestres II a X. El primer semestre se conserva. Los créditos se completaron con el plan de estudios oficial publicado por el programa; Álgebra Lineal (6110303) se registra con 4 créditos por corrección del estudiante. Las asignaturas sin correspondencia clara en el plan publicado conservan créditos pendientes. Las equivalencias se definirán cuando se integren las demás carreras.",
   "lugares": [],
   "materias": [
     {
@@ -427,7 +427,7 @@
       "nombre": "Cálculo Integral",
       "semestre": 2,
       "naturaleza": "T",
-      "creditos": null,
+      "creditos": 4,
       "equivalencias": [],
       "grupos": [
         {
@@ -467,7 +467,7 @@
       "nombre": "Física Mecánica",
       "semestre": 2,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 4,
       "equivalencias": [],
       "grupos": [
         {
@@ -576,7 +576,7 @@
       "nombre": "Química Orgánica",
       "semestre": 2,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 3,
       "equivalencias": [],
       "grupos": [
         {
@@ -627,7 +627,7 @@
       "nombre": "Química Analítica e Instrumental",
       "semestre": 2,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 3,
       "equivalencias": [],
       "grupos": [
         {
@@ -717,7 +717,7 @@
       "nombre": "Cálculo Multivariado",
       "semestre": 3,
       "naturaleza": "T",
-      "creditos": null,
+      "creditos": 4,
       "equivalencias": [],
       "grupos": [
         {
@@ -757,7 +757,7 @@
       "nombre": "Electricidad y Magnetismo",
       "semestre": 3,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 3,
       "equivalencias": [],
       "grupos": [
         {
@@ -848,7 +848,7 @@
       "nombre": "Química Inorgánica",
       "semestre": 3,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 3,
       "equivalencias": [],
       "grupos": [
         {
@@ -899,7 +899,7 @@
       "nombre": "Termodinámica",
       "semestre": 3,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 3,
       "equivalencias": [],
       "grupos": [
         {
@@ -950,7 +950,7 @@
       "nombre": "Ecuaciones Diferenciales",
       "semestre": 4,
       "naturaleza": "T",
-      "creditos": null,
+      "creditos": 3,
       "equivalencias": [],
       "grupos": [
         {
@@ -1029,7 +1029,7 @@
       "nombre": "Balance de Materia y Energía",
       "semestre": 4,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 3,
       "equivalencias": [],
       "grupos": [
         {
@@ -1068,7 +1068,7 @@
       "nombre": "Fisicoquímica",
       "semestre": 4,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 3,
       "equivalencias": [],
       "grupos": [
         {
@@ -1197,7 +1197,7 @@
       "nombre": "Probabilidad y Estadística",
       "semestre": 4,
       "naturaleza": "T",
-      "creditos": null,
+      "creditos": 3,
       "equivalencias": [],
       "grupos": [
         {
@@ -1230,7 +1230,7 @@
       "nombre": "Ciencia, Tecnología y Desarrollo",
       "semestre": 5,
       "naturaleza": "T",
-      "creditos": null,
+      "creditos": 2,
       "equivalencias": [],
       "grupos": [
         {
@@ -1256,7 +1256,7 @@
       "nombre": "Métodos Numéricos",
       "semestre": 5,
       "naturaleza": "T",
-      "creditos": null,
+      "creditos": 3,
       "equivalencias": [],
       "grupos": [
         {
@@ -1282,7 +1282,7 @@
       "nombre": "Mecánica de Fluidos",
       "semestre": 5,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 3,
       "equivalencias": [],
       "grupos": [
         {
@@ -1360,7 +1360,7 @@
       "nombre": "Diseño de Experimentos",
       "semestre": 5,
       "naturaleza": "T",
-      "creditos": null,
+      "creditos": 2,
       "equivalencias": [],
       "grupos": [
         {
@@ -1425,7 +1425,7 @@
       "nombre": "Economía para Ingenieros",
       "semestre": 5,
       "naturaleza": "T",
-      "creditos": null,
+      "creditos": 3,
       "equivalencias": [],
       "grupos": [
         {
@@ -1451,7 +1451,7 @@
       "nombre": "Ingeniería de las Reacciones",
       "semestre": 6,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 3,
       "equivalencias": [],
       "grupos": [
         {
@@ -1490,7 +1490,7 @@
       "nombre": "Operaciones Unitarias",
       "semestre": 6,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 3,
       "equivalencias": [],
       "grupos": [
         {
@@ -1529,7 +1529,7 @@
       "nombre": "Procesos Industriales",
       "semestre": 6,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 3,
       "equivalencias": [],
       "grupos": [
         {
@@ -1568,7 +1568,7 @@
       "nombre": "Gestión de Producción",
       "semestre": 6,
       "naturaleza": "T",
-      "creditos": null,
+      "creditos": 3,
       "equivalencias": [],
       "grupos": [
         {
@@ -1594,7 +1594,7 @@
       "nombre": "Transferencia de Masa y Energía",
       "semestre": 6,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 3,
       "equivalencias": [],
       "grupos": [
         {
@@ -1633,7 +1633,7 @@
       "nombre": "Manejo de Sólidos",
       "semestre": 6,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 3,
       "equivalencias": [],
       "grupos": [
         {
@@ -1672,7 +1672,7 @@
       "nombre": "Electiva Profesional I",
       "semestre": 7,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 3,
       "equivalencias": [],
       "grupos": [
         {
@@ -1711,7 +1711,7 @@
       "nombre": "Electiva Complementaria I",
       "semestre": 7,
       "naturaleza": "T",
-      "creditos": null,
+      "creditos": 2,
       "equivalencias": [],
       "grupos": [
         {
@@ -1737,7 +1737,7 @@
       "nombre": "Ciencia de los Materiales",
       "semestre": 7,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 3,
       "equivalencias": [],
       "grupos": [
         {
@@ -1828,7 +1828,7 @@
       "nombre": "Diseño de Productos",
       "semestre": 7,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 2,
       "equivalencias": [],
       "grupos": [
         {
@@ -1867,7 +1867,7 @@
       "nombre": "Curso de Profundización I",
       "semestre": 8,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 4,
       "equivalencias": [],
       "grupos": [
         {
@@ -1947,7 +1947,7 @@
       "nombre": "Electiva Profesional II",
       "semestre": 8,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 3,
       "equivalencias": [],
       "grupos": [
         {
@@ -1986,7 +1986,7 @@
       "nombre": "Electiva Complementaria II",
       "semestre": 8,
       "naturaleza": "T",
-      "creditos": null,
+      "creditos": 2,
       "equivalencias": [],
       "grupos": [
         {
@@ -2012,7 +2012,7 @@
       "nombre": "Diseño de Procesos",
       "semestre": 8,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 3,
       "equivalencias": [],
       "grupos": [
         {
@@ -2051,7 +2051,7 @@
       "nombre": "Metodología de la Investigación",
       "semestre": 8,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 3,
       "equivalencias": [],
       "grupos": [
         {
@@ -2090,7 +2090,7 @@
       "nombre": "Curso de Profundización II",
       "semestre": 9,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 4,
       "equivalencias": [],
       "grupos": [
         {
@@ -2170,7 +2170,7 @@
       "nombre": "Electiva Profesional III",
       "semestre": 9,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 3,
       "equivalencias": [],
       "grupos": [
         {
@@ -2209,7 +2209,7 @@
       "nombre": "Formulación y Evaluación de Proyectos",
       "semestre": 9,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 3,
       "equivalencias": [],
       "grupos": [
         {
@@ -2248,7 +2248,7 @@
       "nombre": "Simulación y Optimización de Procesos",
       "semestre": 9,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 3,
       "equivalencias": [],
       "grupos": [
         {
@@ -2287,7 +2287,7 @@
       "nombre": "Logística Industrial",
       "semestre": 9,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 3,
       "equivalencias": [],
       "grupos": [
         {
@@ -2326,7 +2326,7 @@
       "nombre": "Curso de Profundización III",
       "semestre": 10,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 4,
       "equivalencias": [],
       "grupos": [
         {
@@ -2411,7 +2411,7 @@
       "nombre": "Trabajo de Grado",
       "semestre": 10,
       "naturaleza": "TP",
-      "creditos": null,
+      "creditos": 4,
       "equivalencias": [],
       "grupos": [
         {

@@ -7,20 +7,22 @@ permalink: /tramites/segundo-calificador/
 
 # Segundo calificador y revisión de notas
 
-El segundo calificador es el nombre común de la revisión de una nota por otros docentes. Se suele pedir cuando un estudiante está inconforme con una calificación y cree que merecía más. Es un derecho que busca dar objetividad a la evaluación.
+El segundo calificador es el nombre común de la revisión de una nota por otros docentes. Se suele pedir cuando un estudiante no está conforme con una calificación y cree que merecía más. Es un derecho que busca dar objetividad a la evaluación.
 
-Los plazos de esta página son los del artículo 56 del [Reglamento Estudiantil de pregrado (Acuerdo Superior 020 de 2021)](https://unillanos.edu.co/docus/Acuerdo%20Superior%20No.%20020%20de%202021%20-%20REGLAMENTO%20ESTUDIANTIL%20PROGRAMA%20PREGRADOS.pdf), complementados con la experiencia de estudiantes.
+Los pasos y plazos están en el artículo 56 del [Acuerdo Superior 020 de 2021](https://unillanos.edu.co/docus/Acuerdo%20Superior%20No.%20020%20de%202021%20-%20REGLAMENTO%20ESTUDIANTIL%20PROGRAMA%20PREGRADOS.pdf), el reglamento estudiantil de pregrado.
 
-## Antes de pedirlo
+## ¿Cuándo conviene pedirlo?
 
-Es un trámite formal, con filtros y plazos, porque no es un simple reconteo de puntos:
+Es un trámite formal, con filtros y plazos, porque no es un simple reconteo de puntos: primero se revisa con el docente, se deben conseguir revisores del área con disponibilidad y cambiar una nota deja registro.
 
-- **Debido proceso:** primero hay que agotar la revisión con el docente titular.
-- **Autonomía docente:** se evita que se convierta en una forma de buscar una segunda opinión cada vez que no gusta un resultado.
-- **Disponibilidad de revisores:** se necesitan docentes del área con tiempo, algo difícil al cierre del semestre.
-- **Trazabilidad:** cambiar una nota deja registros y puede requerir trámites en el sistema.
+Por eso suele reservarse para:
 
-Por eso conviene reservarlo para evaluaciones o proyectos con un peso considerable, o para cuando la definitiva quedó muy cerca de aprobar y de esa nota depende la materia. En quices o actividades pequeñas suele ser desproporcionado: genera demoras y puede crear tensión en clase.
+- Evaluaciones o proyectos finales con un peso considerable en la materia.
+- Definitivas muy cercanas a aprobar, cuando de esa nota depende ganar o perder la materia.
+
+Para quices o actividades pequeñas normalmente no compensa, por las demoras que genera.
+
+Ten presente también el momento: radicarlo a mitad de semestre, sea cual sea la evaluación, puede generar tensión con el docente durante el resto del curso. Al final del semestre eso pesa mucho menos.
 
 ## Pasos y plazos
 
@@ -34,35 +36,32 @@ Por eso conviene reservarlo para evaluaciones o proyectos con un peso considerab
 
 ### 1. Conducto regular con el docente
 
-Pide la revisión al docente que puso la nota.
+Pide la revisión al docente que puso la nota. Cuenta los 3 días desde que el docente la dio a conocer y haz todo por escrito.
 
-Cuenta los 3 días desde la fecha en que el docente dio a conocer la nota, y haz todo por escrito.
+### 2. Cuándo pasar a la Dirección de Programa
 
-### 2. Cuándo puedes pasar a la Dirección de Programa
-
-- Si el docente respondió y consideras injusta la respuesta (incluye que no haya acuerdo o que se niegue a revisar).
-- Si no atendió la revisión dentro del plazo. Su silencio también te habilita, algo que pasa más al final del semestre.
+- Si el docente respondió, pero consideras injusta la respuesta, no hubo acuerdo o se negó a revisar.
+- Si no respondió dentro del plazo. Su silencio también te habilita, algo común al final del semestre.
 
 La apelación se hace una sola vez.
 
 ### 3. Cómo radicar la solicitud
 
-Escribe un correo a la Dirección de tu Programa con el asunto de solicitud de segundo calificador e incluye:
+Escribe un correo a la Dirección de tu Programa solicitando segundo calificador, con:
 
 1. Tu nombre y código estudiantil.
 2. Nombre y código del curso.
-3. Si es un trabajo grupal, nombre y código de todos los integrantes, indicando quiénes participan en la solicitud y quiénes no.
-4. Evaluación, nota y fecha en que el docente la dio a conocer.
-5. La situación.
-6. Por qué el trabajo merecía más nota (recomendado).
-7. Prueba de que agotaste el conducto regular: tus mensajes al docente y su respuesta, si la hubo.
-8. La evaluación que se va a revisar, **exactamente como la entregaste**.
+3. La evaluación, la nota y la fecha en que el docente la dio a conocer.
+4. La situación.
+5. Por qué el trabajo merecía más nota (recomendado).
+6. La prueba de que agotaste el conducto regular: tus mensajes al docente y su respuesta, si la hubo.
+7. La evaluación que se va a revisar, **exactamente como la entregaste**. Cualquier cambio puede anular el trámite.
 
-**No modifiques nada del trabajo.** Un cambio, por pequeño que sea, puede hacer que se anule el trámite.
+Si el trabajo es grupal, incluye el nombre y código de **todos los integrantes** e indica quiénes participan y quiénes no.
 
 ### 4. Qué pasa después
 
-La Dirección de Programa verifica los plazos y el conducto regular y confirma que recibió la solicitud. Desde ahí el trámite queda en sus manos y normalmente no vuelves a saber nada hasta que haya resultado, a menos que preguntes.
+La Dirección verifica los plazos y el conducto regular y confirma que recibió la solicitud. Desde ahí el trámite queda en sus manos, y normalmente no vuelves a saber nada hasta que haya resultado, a menos que preguntes.
 
 La Dirección designa **dos docentes del área, distintos del titular**, de planta u ocasionales (no catedráticos) y con disponibilidad para revisar. Si cuesta conseguirlos, el trámite se alarga, sobre todo a fin de semestre.
 
@@ -70,45 +69,41 @@ En lo posible, la revisión es ciega: los revisores no saben quién es el estudi
 
 ## ¿Qué nota queda?
 
-La nueva nota es el **promedio de las dos que asignen los revisores**. La del docente titular no entra en la cuenta.
+El promedio de las **dos notas de los revisores**. La del docente titular no entra en la cuenta.
 
 - La nota puede **subir, quedar igual o bajar**.
-- Es **definitiva**: no admite más reclamaciones, aunque haya bajado. El docente titular tampoco puede reclamar si subió.
-- No existe un tercer calificador, posiblemente por eso son dos revisores desde el comienzo.
+- Es **definitiva**: ni el estudiante puede reclamar si baja o se mantiene, ni el docente si sube.
+- No hay tercer calificador. En otras universidades puede asignarse uno cuando la diferencia entre el titular y el revisor es grande; en Unillanos no, y por eso son dos revisores desde el comienzo.
 
-## Casos especiales
+## Trabajos en grupo
 
-### Trabajos en grupo
-
-El cambio de nota aplica a todo el grupo, aunque solo un integrante lo haya pedido. Quien no quiera participar debe escribir a la Dirección de Programa excluyéndose.
+El cambio de nota aplica a todo el grupo, aunque solo un integrante lo haya pedido. Quien no quiera participar debe enviar **su propio correo** a la Dirección de Programa excluyéndose, incluso si la solicitud ya lo menciona.
 
 **¿Participar o excluirte?**
 
-- **Si tienes la materia perdida por muy poco:** te conviene participar. Para aprobarla no tienes nada que perder si la nota se mantiene o baja, y sí mucho que ganar si sube.
-- **Si ya aprobaste:** es mejor excluirte, para que la revisión no te baje la nota y, en el peor caso, termines perdiendo la materia.
+- **Si estás muy cerca de aprobar**, conviene participar: en la materia tienes poco que perder y mucho que ganar.
+- **Si ya aprobaste**, es mejor excluirte: una nota más baja podría, en el peor de los casos, hacerte perder la materia.
 
-### Evaluaciones con sustentación
+## Evaluaciones con sustentación
 
-No se sustenta ante los revisores: califican únicamente lo que se adjuntó, más aún si el semestre ya terminó.
+No se sustenta ante los revisores: califican únicamente lo que se adjuntó.
 
-### Fin de semestre y cierre del SIAU
+## Fin de semestre y cierre del SIAU
 
-Si es la semana 17, la definitiva quedó en 2.8 o 2.9 y el docente no aparece, no responde o dice que ya cerró el sistema y las notas quedan así, actúa de inmediato sobre la evaluación de más peso que todavía esté dentro de los plazos. **Que el docente haya cerrado sus notas no impide tramitar el segundo calificador ante la Dirección.**
+Si es la semana 17, la definitiva quedó en 2.8 o 2.9 y el docente no aparece, no responde o dice que ya cerró el sistema, actúa de inmediato sobre la evaluación de más peso que todavía esté dentro de los plazos. **Que el docente haya cerrado sus notas no impide el trámite ante la Dirección.**
 
-Si el cierre de notas en el SIAU está encima, no esperes: radica a más tardar el último día de cierre. Esperar a que cierre puede complicar el trámite, y es posible que quede suspendido hasta que se reanuden labores el siguiente semestre.
+Si el cierre de notas en el SIAU está encima, radica a más tardar ese último día, aunque al docente todavía no se le hayan vencido sus 2 días para responder, y explícalo en la solicitud. La Dirección conoce esta dificultad y suele aceptarla. Si esperas a que el sistema cierre, el trámite puede complicarse y quedar suspendido hasta el siguiente semestre.
 
-El docente tiene 2 días hábiles para responder. Si el sistema cierra antes de que se venzan, radica de todas formas y explícalo en la solicitud: la Dirección conoce esta dificultad y suele aceptarla, aunque el reglamento no prevé esa excepción.
-
-#### Ejemplo
+### Ejemplo
 
 En 2027-1 el cierre de notas es el miércoles 9 de junio:
 
 1. **Viernes 4 de junio:** entregas el proyecto a un docente que califica muy duro.
-2. **Martes 8** (primer día hábil, porque el lunes 7 es festivo): descubres que ya subió las definitivas sin avisar, no lo encuentras y quedaste en 2.9. Ese mismo día le pides revisión del proyecto por correo o WhatsApp.
-3. **Miércoles 9:** no ha respondido y el sistema cierra hoy. Radicas el segundo calificador ante la Dirección sin esperar los 2 días, y lo explicas en la solicitud.
+2. **Martes 8** (el lunes 7 es festivo): el docente ya subió las definitivas sin avisar, no lo encuentras y quedaste en 2.9. Ese día le pides revisión del proyecto por correo o WhatsApp.
+3. **Miércoles 9:** no ha respondido y el sistema cierra. Radicas el segundo calificador ante la Dirección y explicas por qué no esperaste.
 4. La Dirección confirma la recepción.
-5. Esperas, quizá hasta casi el siguiente semestre. La nota del proyecto sube, la definitiva llega a 3.0 y apruebas. (Es el mejor escenario: la nota también podría quedar igual o bajar.)
+5. Esperas, quizá hasta casi el siguiente semestre. La nota del proyecto sube, la definitiva llega a 3.0 y apruebas la materia.
 
 ---
 
-*Página hecha por estudiantes; no es un canal oficial de la universidad. Última revisión: 2026-12-30.*
+*Página hecha por estudiantes, a partir del reglamento y de la experiencia con el trámite. No representa a la universidad. Última revisión: 2026-12-30.*
